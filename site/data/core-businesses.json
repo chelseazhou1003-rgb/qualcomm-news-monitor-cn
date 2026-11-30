@@ -1,10 +1,45 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T22:31:44.688Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T06:01:34.928Z",
   "section": "core-businesses",
   "sectionTitle": "核心业务",
-  "count": 2,
+  "count": 3,
   "articles": [
+    {
+      "title": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
+      "description": "IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元（IT之家注：现汇率约合 13.33 亿元人民币）资金，估值来到 22 亿美元（现汇率约合 146.61 亿元人民币）。\n\nNuvacore 表示，此次融资得到的资金将用于招聘员工、组建团队，负责芯片知识产权和设计工作，未来将开发面向 AI 数据中心的新型 CPU。\n该公司首席执行官 Gerard Williams 在接受路透社采访时表示，他们将在两年内完成芯片设计并实现制造。\nNuvacore 计划首先开发一款基于 Arm 架构的芯片，采用最先进的半导体制造工艺，目前考虑的代工厂包括英特尔、三星和台积电。\n\n延伸阅读\nNuvacore 首席执行官 Gerard Williams 是芯片设计领域的资深人物。他曾在 Arm 工作 12 年，担任 Cortex-A8 的技术负责人，这是 Arm 首个超标量核心，后被用于 iPhone 3GS，他还参与了 Cortex-A15 等关键架构的研发。2010 年前后，他转投苹果，此后近十年担任平台架构高级总监，负责 CPU 与 SoC 开发，主导了从 A7 到 A12X 等多代自研芯片的设计，是 60 余项苹果专利的发明人。其中 A7 是苹果首颗 64 位移动芯片，首发于 iPhone 5S。\n2019 年 2 月，Williams 离开苹果，与 John Bruno 等人共同创立了 Nuvia，目标是研发服务器用的高性能 Arm CPU 核心。Nuvia 累计融资 2.93 亿美元，并于 2021 年 3 月被高通以 14 亿美元现金完成收购，其设计后来成为高通 Oryon 架构的基础，Williams 也随之加入高通，出任工程高级副总裁。\n2022 年，Arm 就 Nuvia 授权在收购后如何使用起诉高通。2024 年 12 月的陪审团裁定高通未违反与 Nuvia 的授权协议，2025 年 10 月，美国特拉华州联邦地区法院驳回 Arm 剩余的诉求，判决高通与 Nuvia 全面胜诉。\n2026 年初，Williams 宣布离开高通。随后他与两位老搭档 John Bruno、Ram Srinivasan 重新集结，于 2026 年 4 月成立 Nuvacore，公司位于美国加州圣克拉拉。其中 John Bruno 职业生涯始于 ATI，随 ATI 被 AMD 收购而加入 AMD，后又在苹果平台架构团队工作五年，并在谷歌担任系统架构师；Ram Srinivasan 曾在英特尔担任七年性能架构师，此后在苹果负责系统性能架构，再加入 Nuvia。Nuvacore 此前已完成一轮由红杉资本领投的种子轮融资。\nNuvacore 本轮融资由投资机构 Coatue 领投，Arm Holdings 也进行了战略投资。据此前报道，Nuvacore 曾就以约 25 亿美元（约合人民币 167 亿元）的估值融资数亿美元进行谈判。公司计划用部分资金招聘约 200 名员工，以完成芯片知识产权和设计工作。",
+      "content": "<p data-vmark=\"1062\">IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 13.33 亿元人民币）</span>资金，估值来到 22 亿美元<span class=\"exch-money-value\">（现汇率约合 146.61 亿元人民币）</span>。</p><p style=\"text-align: center;\" data-vmark=\"b7b2\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/9254b1d9-9110-49d4-b526-92576f8de45b.jpg\" w=\"609\" h=\"463\" data-weibo=\"0\" class=\"nowebp no-alt-img\"  data-vmark=\"2834\"></p><p data-vmark=\"40d7\">Nuvacore 表示，此次融资得到的资金将用于招聘员工、组建团队，负责芯片知识产权和设计工作，未来将开发面向 AI 数据中心的新型 CPU。</p><p data-vmark=\"1803\">该公司首席执行官 Gerard Williams 在接受路透社采访时表示，他们将在两年内完成芯片设计并实现制造。</p><p data-vmark=\"4585\">Nuvacore 计划首先开发一款基于 Arm 架构的芯片，采用最先进的半导体制造工艺，目前考虑的代工厂包括英特尔、三星和台积电。</p><blockquote class=\"ai-point\" data-ai-task=\"41954641-d289-4d76-8ba6-04e27a675330\" data-ai-tip=\"延伸阅读内容由 AI 生成，仅供参考。\" data-refs=\"JTVCJTIyaHR0cHMlM0ElMkYlMkZtLmh1eGl1LmNvbSUyRmFydGljbGUlMkY0OTAzNzUyLmh0bWwlMjIlMkMlMjJodHRwJTNBJTJGJTJGbS5pdGJlYXIuY29tLmNuJTJGaHRtbCUyRjIwMjYtMDIlMkYxMTI3MzY1Lmh0bWwlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy5xdWFsY29tbS5jbiUyRm5ld3MlMkZyZWxlYXNlcyUyRjIwMjElMkYwMyUyRnJlbGVhc2VzLTIwMjEtMDMtMTYlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy5xdWFsY29tbS5jb20lMkZuZXdzJTJGcmVsZWFzZXMlMkYyMDI1JTJGMDklMkZxdWFsY29tbS1hY2hpZXZlcy1jb21wbGV0ZS12aWN0b3J5LW92ZXItYXJtLWluLWxpdGlnYXRpb24tY2hhbGxlJTIyJTJDJTIyaHR0cHMlM0ElMkYlMkZkZWFscm9vbS5jbyUyRm5ld3MlMkYxNzcxMjktZXgtYXBwbGUtY2hpcC10ZWFtLXMtbnV2YWNvcmUtcmFpc2VzLTIwMG0tYXQtMi0yYi12YWx1YXRpb24lMkYlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy50aGVzdGFyLmNvbS5teSUyRnRlY2glMkZ0ZWNoLW5ld3MlMkYyMDI2JTJGMTElMkYzMCUyRmNoaXAtc3RhcnR1cC1udXZhY29yZS1yYWlzZXMtbW9yZS10aGFuLTIwMC1taWxsaW9uLWF0LTIyLWJpbGxpb24tdmFsdWF0aW9uLXRvLWJ1aWxkLW5ldy1jcHUlMjIlNUQ=\"><h3 data-vmark=\"c6af\">延伸阅读</h3><p data-vmark=\"3821\"><span data-ref-ids=\"\" data-ref-urls=\"0,1\">Nuvacore 首席执行官 Gerard Williams 是芯片设计领域的资深人物。他曾在 Arm 工作 12 年，担任 Cortex-A8 的技术负责人，这是 Arm 首个超标量核心，后被用于 iPhone 3GS，他还参与了 Cortex-A15 等关键架构的研发。2010 年前后，他转投苹果，此后近十年担任平台架构高级总监，负责 CPU 与 SoC 开发，主导了从 A7 到 A12X 等多代自研芯片的设计，是 60 余项苹果专利的发明人。其中 A7 是苹果首颗 64 位移动芯片，首发于 iPhone 5S。</span></p><p data-vmark=\"bab4\"><span data-ref-ids=\"\" data-ref-urls=\"0,2\">2019 年 2 月，Williams 离开苹果，与 John Bruno 等人共同创立了 Nuvia，目标是研发服务器用的高性能 Arm CPU 核心。Nuvia 累计融资 2.93 亿美元，并于 2021 年 3 月被高通以 14 亿美元现金完成收购，其设计后来成为高通 Oryon 架构的基础，Williams 也随之加入高通，出任工程高级副总裁。</span></p><p data-vmark=\"e1b5\"><span data-ref-ids=\"\" data-ref-urls=\"3\">2022 年，Arm 就 Nuvia 授权在收购后如何使用起诉高通。2024 年 12 月的陪审团裁定高通未违反与 Nuvia 的授权协议，2025 年 10 月，美国特拉华州联邦地区法院驳回 Arm 剩余的诉求，判决高通与 Nuvia 全面胜诉。</span></p><p data-vmark=\"1678\"><span data-ref-ids=\"\" data-ref-urls=\"0,1\">2026 年初，Williams 宣布离开高通。随后他与两位老搭档 John Bruno、Ram Srinivasan 重新集结，于 2026 年 4 月成立 Nuvacore，公司位于美国加州圣克拉拉。其中 John Bruno 职业生涯始于 ATI，随 ATI 被 AMD 收购而加入 AMD，后又在苹果平台架构团队工作五年，并在谷歌担任系统架构师；Ram Srinivasan 曾在英特尔担任七年性能架构师，此后在苹果负责系统性能架构，再加入 Nuvia。Nuvacore 此前已完成一轮由红杉资本领投的种子轮融资。</span></p><p data-vmark=\"2884\"><span data-ref-ids=\"\" data-ref-urls=\"4,5\">Nuvacore 本轮融资由投资机构 Coatue 领投，Arm Holdings 也进行了战略投资。据此前报道，Nuvacore 曾就以约 25 亿美元（约合人民币 167 亿元）的估值融资数亿美元进行谈判。公司计划用部分资金招聘约 200 名员工，以完成芯片知识产权和设计工作。</span></p></blockquote>",
+      "url": "https://www.ithome.com/1/034/733.htm",
+      "link": "https://www.ithome.com/1/034/733.htm",
+      "pubDate": "Mon, 30 Nov 2026 15:20:16 GMT",
+      "isoDate": "2026-11-30T15:20:16.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "tagScore": 16,
+      "crossTags": [
+        {
+          "type": "competitor",
+          "id": "apple"
+        },
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        },
+        {
+          "type": "stakeholder",
+          "id": "foundry"
+        },
+        {
+          "type": "stakeholder",
+          "id": "platform-partner"
+        }
+      ]
+    },
     {
       "title": "realme 真我 17 Ultra 手机参数曝光：全金属机身 + 主动散热 +9000mAh 大电池",
       "description": "IT之家 11 月 30 日消息，X 平台消息人士 Abhishek Yadav 近日发文，曝光 realme 真我 17 Ultra 手机的详细参数。该机预计将采用全金属机身，背板也将使用金属材料。\n\n\nIT之家注意到，这款手机或将提供银色、红色两种配色。搭载高通骁龙处理器，配备 12GB 内存，以及 256GB 或 512GB 存储空间，并具备主动散热风扇，即使长时间运行游戏，也有望保持较高的性能表现。\n同时，该手机将具备 9000mAh 大电池，支持 100W 有线充电。后置主摄预计为 2 亿像素，可拍摄 4K 120FPS 视频，同时支持片门全开录像。此外，该机还将配备一颗 5000 万像素长焦摄像头和一颗超广角摄像头。结合数码变焦功能最高可实现 120 倍混合变焦。\n此外，该手机预计将配备 OLED 面板，刷新率可达 165Hz。",

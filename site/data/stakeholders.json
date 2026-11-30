@@ -1,10 +1,147 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T22:31:44.688Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T06:01:34.928Z",
   "section": "stakeholders",
   "sectionTitle": "关键利益相关方",
-  "count": 1,
+  "count": 5,
   "articles": [
+    {
+      "title": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
+      "description": "IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元（IT之家注：现汇率约合 13.33 亿元人民币）资金，估值来到 22 亿美元（现汇率约合 146.61 亿元人民币）。\n\nNuvacore 表示，此次融资得到的资金将用于招聘员工、组建团队，负责芯片知识产权和设计工作，未来将开发面向 AI 数据中心的新型 CPU。\n该公司首席执行官 Gerard Williams 在接受路透社采访时表示，他们将在两年内完成芯片设计并实现制造。\nNuvacore 计划首先开发一款基于 Arm 架构的芯片，采用最先进的半导体制造工艺，目前考虑的代工厂包括英特尔、三星和台积电。\n\n延伸阅读\nNuvacore 首席执行官 Gerard Williams 是芯片设计领域的资深人物。他曾在 Arm 工作 12 年，担任 Cortex-A8 的技术负责人，这是 Arm 首个超标量核心，后被用于 iPhone 3GS，他还参与了 Cortex-A15 等关键架构的研发。2010 年前后，他转投苹果，此后近十年担任平台架构高级总监，负责 CPU 与 SoC 开发，主导了从 A7 到 A12X 等多代自研芯片的设计，是 60 余项苹果专利的发明人。其中 A7 是苹果首颗 64 位移动芯片，首发于 iPhone 5S。\n2019 年 2 月，Williams 离开苹果，与 John Bruno 等人共同创立了 Nuvia，目标是研发服务器用的高性能 Arm CPU 核心。Nuvia 累计融资 2.93 亿美元，并于 2021 年 3 月被高通以 14 亿美元现金完成收购，其设计后来成为高通 Oryon 架构的基础，Williams 也随之加入高通，出任工程高级副总裁。\n2022 年，Arm 就 Nuvia 授权在收购后如何使用起诉高通。2024 年 12 月的陪审团裁定高通未违反与 Nuvia 的授权协议，2025 年 10 月，美国特拉华州联邦地区法院驳回 Arm 剩余的诉求，判决高通与 Nuvia 全面胜诉。\n2026 年初，Williams 宣布离开高通。随后他与两位老搭档 John Bruno、Ram Srinivasan 重新集结，于 2026 年 4 月成立 Nuvacore，公司位于美国加州圣克拉拉。其中 John Bruno 职业生涯始于 ATI，随 ATI 被 AMD 收购而加入 AMD，后又在苹果平台架构团队工作五年，并在谷歌担任系统架构师；Ram Srinivasan 曾在英特尔担任七年性能架构师，此后在苹果负责系统性能架构，再加入 Nuvia。Nuvacore 此前已完成一轮由红杉资本领投的种子轮融资。\nNuvacore 本轮融资由投资机构 Coatue 领投，Arm Holdings 也进行了战略投资。据此前报道，Nuvacore 曾就以约 25 亿美元（约合人民币 167 亿元）的估值融资数亿美元进行谈判。公司计划用部分资金招聘约 200 名员工，以完成芯片知识产权和设计工作。",
+      "content": "<p data-vmark=\"1062\">IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 13.33 亿元人民币）</span>资金，估值来到 22 亿美元<span class=\"exch-money-value\">（现汇率约合 146.61 亿元人民币）</span>。</p><p style=\"text-align: center;\" data-vmark=\"b7b2\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/9254b1d9-9110-49d4-b526-92576f8de45b.jpg\" w=\"609\" h=\"463\" data-weibo=\"0\" class=\"nowebp no-alt-img\"  data-vmark=\"2834\"></p><p data-vmark=\"40d7\">Nuvacore 表示，此次融资得到的资金将用于招聘员工、组建团队，负责芯片知识产权和设计工作，未来将开发面向 AI 数据中心的新型 CPU。</p><p data-vmark=\"1803\">该公司首席执行官 Gerard Williams 在接受路透社采访时表示，他们将在两年内完成芯片设计并实现制造。</p><p data-vmark=\"4585\">Nuvacore 计划首先开发一款基于 Arm 架构的芯片，采用最先进的半导体制造工艺，目前考虑的代工厂包括英特尔、三星和台积电。</p><blockquote class=\"ai-point\" data-ai-task=\"41954641-d289-4d76-8ba6-04e27a675330\" data-ai-tip=\"延伸阅读内容由 AI 生成，仅供参考。\" data-refs=\"JTVCJTIyaHR0cHMlM0ElMkYlMkZtLmh1eGl1LmNvbSUyRmFydGljbGUlMkY0OTAzNzUyLmh0bWwlMjIlMkMlMjJodHRwJTNBJTJGJTJGbS5pdGJlYXIuY29tLmNuJTJGaHRtbCUyRjIwMjYtMDIlMkYxMTI3MzY1Lmh0bWwlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy5xdWFsY29tbS5jbiUyRm5ld3MlMkZyZWxlYXNlcyUyRjIwMjElMkYwMyUyRnJlbGVhc2VzLTIwMjEtMDMtMTYlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy5xdWFsY29tbS5jb20lMkZuZXdzJTJGcmVsZWFzZXMlMkYyMDI1JTJGMDklMkZxdWFsY29tbS1hY2hpZXZlcy1jb21wbGV0ZS12aWN0b3J5LW92ZXItYXJtLWluLWxpdGlnYXRpb24tY2hhbGxlJTIyJTJDJTIyaHR0cHMlM0ElMkYlMkZkZWFscm9vbS5jbyUyRm5ld3MlMkYxNzcxMjktZXgtYXBwbGUtY2hpcC10ZWFtLXMtbnV2YWNvcmUtcmFpc2VzLTIwMG0tYXQtMi0yYi12YWx1YXRpb24lMkYlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy50aGVzdGFyLmNvbS5teSUyRnRlY2glMkZ0ZWNoLW5ld3MlMkYyMDI2JTJGMTElMkYzMCUyRmNoaXAtc3RhcnR1cC1udXZhY29yZS1yYWlzZXMtbW9yZS10aGFuLTIwMC1taWxsaW9uLWF0LTIyLWJpbGxpb24tdmFsdWF0aW9uLXRvLWJ1aWxkLW5ldy1jcHUlMjIlNUQ=\"><h3 data-vmark=\"c6af\">延伸阅读</h3><p data-vmark=\"3821\"><span data-ref-ids=\"\" data-ref-urls=\"0,1\">Nuvacore 首席执行官 Gerard Williams 是芯片设计领域的资深人物。他曾在 Arm 工作 12 年，担任 Cortex-A8 的技术负责人，这是 Arm 首个超标量核心，后被用于 iPhone 3GS，他还参与了 Cortex-A15 等关键架构的研发。2010 年前后，他转投苹果，此后近十年担任平台架构高级总监，负责 CPU 与 SoC 开发，主导了从 A7 到 A12X 等多代自研芯片的设计，是 60 余项苹果专利的发明人。其中 A7 是苹果首颗 64 位移动芯片，首发于 iPhone 5S。</span></p><p data-vmark=\"bab4\"><span data-ref-ids=\"\" data-ref-urls=\"0,2\">2019 年 2 月，Williams 离开苹果，与 John Bruno 等人共同创立了 Nuvia，目标是研发服务器用的高性能 Arm CPU 核心。Nuvia 累计融资 2.93 亿美元，并于 2021 年 3 月被高通以 14 亿美元现金完成收购，其设计后来成为高通 Oryon 架构的基础，Williams 也随之加入高通，出任工程高级副总裁。</span></p><p data-vmark=\"e1b5\"><span data-ref-ids=\"\" data-ref-urls=\"3\">2022 年，Arm 就 Nuvia 授权在收购后如何使用起诉高通。2024 年 12 月的陪审团裁定高通未违反与 Nuvia 的授权协议，2025 年 10 月，美国特拉华州联邦地区法院驳回 Arm 剩余的诉求，判决高通与 Nuvia 全面胜诉。</span></p><p data-vmark=\"1678\"><span data-ref-ids=\"\" data-ref-urls=\"0,1\">2026 年初，Williams 宣布离开高通。随后他与两位老搭档 John Bruno、Ram Srinivasan 重新集结，于 2026 年 4 月成立 Nuvacore，公司位于美国加州圣克拉拉。其中 John Bruno 职业生涯始于 ATI，随 ATI 被 AMD 收购而加入 AMD，后又在苹果平台架构团队工作五年，并在谷歌担任系统架构师；Ram Srinivasan 曾在英特尔担任七年性能架构师，此后在苹果负责系统性能架构，再加入 Nuvia。Nuvacore 此前已完成一轮由红杉资本领投的种子轮融资。</span></p><p data-vmark=\"2884\"><span data-ref-ids=\"\" data-ref-urls=\"4,5\">Nuvacore 本轮融资由投资机构 Coatue 领投，Arm Holdings 也进行了战略投资。据此前报道，Nuvacore 曾就以约 25 亿美元（约合人民币 167 亿元）的估值融资数亿美元进行谈判。公司计划用部分资金招聘约 200 名员工，以完成芯片知识产权和设计工作。</span></p></blockquote>",
+      "url": "https://www.ithome.com/1/034/733.htm",
+      "link": "https://www.ithome.com/1/034/733.htm",
+      "pubDate": "Mon, 30 Nov 2026 15:20:16 GMT",
+      "isoDate": "2026-11-30T15:20:16.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "tagScore": 16,
+      "crossTags": [
+        {
+          "type": "competitor",
+          "id": "apple"
+        },
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        },
+        {
+          "type": "stakeholder",
+          "id": "foundry"
+        },
+        {
+          "type": "stakeholder",
+          "id": "platform-partner"
+        }
+      ],
+      "isCrossTag": true,
+      "crossTagId": "oem"
+    },
+    {
+      "title": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
+      "description": "IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元（IT之家注：现汇率约合 13.33 亿元人民币）资金，估值来到 22 亿美元（现汇率约合 146.61 亿元人民币）。\n\nNuvacore 表示，此次融资得到的资金将用于招聘员工、组建团队，负责芯片知识产权和设计工作，未来将开发面向 AI 数据中心的新型 CPU。\n该公司首席执行官 Gerard Williams 在接受路透社采访时表示，他们将在两年内完成芯片设计并实现制造。\nNuvacore 计划首先开发一款基于 Arm 架构的芯片，采用最先进的半导体制造工艺，目前考虑的代工厂包括英特尔、三星和台积电。\n\n延伸阅读\nNuvacore 首席执行官 Gerard Williams 是芯片设计领域的资深人物。他曾在 Arm 工作 12 年，担任 Cortex-A8 的技术负责人，这是 Arm 首个超标量核心，后被用于 iPhone 3GS，他还参与了 Cortex-A15 等关键架构的研发。2010 年前后，他转投苹果，此后近十年担任平台架构高级总监，负责 CPU 与 SoC 开发，主导了从 A7 到 A12X 等多代自研芯片的设计，是 60 余项苹果专利的发明人。其中 A7 是苹果首颗 64 位移动芯片，首发于 iPhone 5S。\n2019 年 2 月，Williams 离开苹果，与 John Bruno 等人共同创立了 Nuvia，目标是研发服务器用的高性能 Arm CPU 核心。Nuvia 累计融资 2.93 亿美元，并于 2021 年 3 月被高通以 14 亿美元现金完成收购，其设计后来成为高通 Oryon 架构的基础，Williams 也随之加入高通，出任工程高级副总裁。\n2022 年，Arm 就 Nuvia 授权在收购后如何使用起诉高通。2024 年 12 月的陪审团裁定高通未违反与 Nuvia 的授权协议，2025 年 10 月，美国特拉华州联邦地区法院驳回 Arm 剩余的诉求，判决高通与 Nuvia 全面胜诉。\n2026 年初，Williams 宣布离开高通。随后他与两位老搭档 John Bruno、Ram Srinivasan 重新集结，于 2026 年 4 月成立 Nuvacore，公司位于美国加州圣克拉拉。其中 John Bruno 职业生涯始于 ATI，随 ATI 被 AMD 收购而加入 AMD，后又在苹果平台架构团队工作五年，并在谷歌担任系统架构师；Ram Srinivasan 曾在英特尔担任七年性能架构师，此后在苹果负责系统性能架构，再加入 Nuvia。Nuvacore 此前已完成一轮由红杉资本领投的种子轮融资。\nNuvacore 本轮融资由投资机构 Coatue 领投，Arm Holdings 也进行了战略投资。据此前报道，Nuvacore 曾就以约 25 亿美元（约合人民币 167 亿元）的估值融资数亿美元进行谈判。公司计划用部分资金招聘约 200 名员工，以完成芯片知识产权和设计工作。",
+      "content": "<p data-vmark=\"1062\">IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 13.33 亿元人民币）</span>资金，估值来到 22 亿美元<span class=\"exch-money-value\">（现汇率约合 146.61 亿元人民币）</span>。</p><p style=\"text-align: center;\" data-vmark=\"b7b2\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/9254b1d9-9110-49d4-b526-92576f8de45b.jpg\" w=\"609\" h=\"463\" data-weibo=\"0\" class=\"nowebp no-alt-img\"  data-vmark=\"2834\"></p><p data-vmark=\"40d7\">Nuvacore 表示，此次融资得到的资金将用于招聘员工、组建团队，负责芯片知识产权和设计工作，未来将开发面向 AI 数据中心的新型 CPU。</p><p data-vmark=\"1803\">该公司首席执行官 Gerard Williams 在接受路透社采访时表示，他们将在两年内完成芯片设计并实现制造。</p><p data-vmark=\"4585\">Nuvacore 计划首先开发一款基于 Arm 架构的芯片，采用最先进的半导体制造工艺，目前考虑的代工厂包括英特尔、三星和台积电。</p><blockquote class=\"ai-point\" data-ai-task=\"41954641-d289-4d76-8ba6-04e27a675330\" data-ai-tip=\"延伸阅读内容由 AI 生成，仅供参考。\" data-refs=\"JTVCJTIyaHR0cHMlM0ElMkYlMkZtLmh1eGl1LmNvbSUyRmFydGljbGUlMkY0OTAzNzUyLmh0bWwlMjIlMkMlMjJodHRwJTNBJTJGJTJGbS5pdGJlYXIuY29tLmNuJTJGaHRtbCUyRjIwMjYtMDIlMkYxMTI3MzY1Lmh0bWwlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy5xdWFsY29tbS5jbiUyRm5ld3MlMkZyZWxlYXNlcyUyRjIwMjElMkYwMyUyRnJlbGVhc2VzLTIwMjEtMDMtMTYlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy5xdWFsY29tbS5jb20lMkZuZXdzJTJGcmVsZWFzZXMlMkYyMDI1JTJGMDklMkZxdWFsY29tbS1hY2hpZXZlcy1jb21wbGV0ZS12aWN0b3J5LW92ZXItYXJtLWluLWxpdGlnYXRpb24tY2hhbGxlJTIyJTJDJTIyaHR0cHMlM0ElMkYlMkZkZWFscm9vbS5jbyUyRm5ld3MlMkYxNzcxMjktZXgtYXBwbGUtY2hpcC10ZWFtLXMtbnV2YWNvcmUtcmFpc2VzLTIwMG0tYXQtMi0yYi12YWx1YXRpb24lMkYlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy50aGVzdGFyLmNvbS5teSUyRnRlY2glMkZ0ZWNoLW5ld3MlMkYyMDI2JTJGMTElMkYzMCUyRmNoaXAtc3RhcnR1cC1udXZhY29yZS1yYWlzZXMtbW9yZS10aGFuLTIwMC1taWxsaW9uLWF0LTIyLWJpbGxpb24tdmFsdWF0aW9uLXRvLWJ1aWxkLW5ldy1jcHUlMjIlNUQ=\"><h3 data-vmark=\"c6af\">延伸阅读</h3><p data-vmark=\"3821\"><span data-ref-ids=\"\" data-ref-urls=\"0,1\">Nuvacore 首席执行官 Gerard Williams 是芯片设计领域的资深人物。他曾在 Arm 工作 12 年，担任 Cortex-A8 的技术负责人，这是 Arm 首个超标量核心，后被用于 iPhone 3GS，他还参与了 Cortex-A15 等关键架构的研发。2010 年前后，他转投苹果，此后近十年担任平台架构高级总监，负责 CPU 与 SoC 开发，主导了从 A7 到 A12X 等多代自研芯片的设计，是 60 余项苹果专利的发明人。其中 A7 是苹果首颗 64 位移动芯片，首发于 iPhone 5S。</span></p><p data-vmark=\"bab4\"><span data-ref-ids=\"\" data-ref-urls=\"0,2\">2019 年 2 月，Williams 离开苹果，与 John Bruno 等人共同创立了 Nuvia，目标是研发服务器用的高性能 Arm CPU 核心。Nuvia 累计融资 2.93 亿美元，并于 2021 年 3 月被高通以 14 亿美元现金完成收购，其设计后来成为高通 Oryon 架构的基础，Williams 也随之加入高通，出任工程高级副总裁。</span></p><p data-vmark=\"e1b5\"><span data-ref-ids=\"\" data-ref-urls=\"3\">2022 年，Arm 就 Nuvia 授权在收购后如何使用起诉高通。2024 年 12 月的陪审团裁定高通未违反与 Nuvia 的授权协议，2025 年 10 月，美国特拉华州联邦地区法院驳回 Arm 剩余的诉求，判决高通与 Nuvia 全面胜诉。</span></p><p data-vmark=\"1678\"><span data-ref-ids=\"\" data-ref-urls=\"0,1\">2026 年初，Williams 宣布离开高通。随后他与两位老搭档 John Bruno、Ram Srinivasan 重新集结，于 2026 年 4 月成立 Nuvacore，公司位于美国加州圣克拉拉。其中 John Bruno 职业生涯始于 ATI，随 ATI 被 AMD 收购而加入 AMD，后又在苹果平台架构团队工作五年，并在谷歌担任系统架构师；Ram Srinivasan 曾在英特尔担任七年性能架构师，此后在苹果负责系统性能架构，再加入 Nuvia。Nuvacore 此前已完成一轮由红杉资本领投的种子轮融资。</span></p><p data-vmark=\"2884\"><span data-ref-ids=\"\" data-ref-urls=\"4,5\">Nuvacore 本轮融资由投资机构 Coatue 领投，Arm Holdings 也进行了战略投资。据此前报道，Nuvacore 曾就以约 25 亿美元（约合人民币 167 亿元）的估值融资数亿美元进行谈判。公司计划用部分资金招聘约 200 名员工，以完成芯片知识产权和设计工作。</span></p></blockquote>",
+      "url": "https://www.ithome.com/1/034/733.htm",
+      "link": "https://www.ithome.com/1/034/733.htm",
+      "pubDate": "Mon, 30 Nov 2026 15:20:16 GMT",
+      "isoDate": "2026-11-30T15:20:16.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "tagScore": 16,
+      "crossTags": [
+        {
+          "type": "competitor",
+          "id": "apple"
+        },
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        },
+        {
+          "type": "stakeholder",
+          "id": "foundry"
+        },
+        {
+          "type": "stakeholder",
+          "id": "platform-partner"
+        }
+      ],
+      "isCrossTag": true,
+      "crossTagId": "foundry"
+    },
+    {
+      "title": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
+      "description": "IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元（IT之家注：现汇率约合 13.33 亿元人民币）资金，估值来到 22 亿美元（现汇率约合 146.61 亿元人民币）。\n\nNuvacore 表示，此次融资得到的资金将用于招聘员工、组建团队，负责芯片知识产权和设计工作，未来将开发面向 AI 数据中心的新型 CPU。\n该公司首席执行官 Gerard Williams 在接受路透社采访时表示，他们将在两年内完成芯片设计并实现制造。\nNuvacore 计划首先开发一款基于 Arm 架构的芯片，采用最先进的半导体制造工艺，目前考虑的代工厂包括英特尔、三星和台积电。\n\n延伸阅读\nNuvacore 首席执行官 Gerard Williams 是芯片设计领域的资深人物。他曾在 Arm 工作 12 年，担任 Cortex-A8 的技术负责人，这是 Arm 首个超标量核心，后被用于 iPhone 3GS，他还参与了 Cortex-A15 等关键架构的研发。2010 年前后，他转投苹果，此后近十年担任平台架构高级总监，负责 CPU 与 SoC 开发，主导了从 A7 到 A12X 等多代自研芯片的设计，是 60 余项苹果专利的发明人。其中 A7 是苹果首颗 64 位移动芯片，首发于 iPhone 5S。\n2019 年 2 月，Williams 离开苹果，与 John Bruno 等人共同创立了 Nuvia，目标是研发服务器用的高性能 Arm CPU 核心。Nuvia 累计融资 2.93 亿美元，并于 2021 年 3 月被高通以 14 亿美元现金完成收购，其设计后来成为高通 Oryon 架构的基础，Williams 也随之加入高通，出任工程高级副总裁。\n2022 年，Arm 就 Nuvia 授权在收购后如何使用起诉高通。2024 年 12 月的陪审团裁定高通未违反与 Nuvia 的授权协议，2025 年 10 月，美国特拉华州联邦地区法院驳回 Arm 剩余的诉求，判决高通与 Nuvia 全面胜诉。\n2026 年初，Williams 宣布离开高通。随后他与两位老搭档 John Bruno、Ram Srinivasan 重新集结，于 2026 年 4 月成立 Nuvacore，公司位于美国加州圣克拉拉。其中 John Bruno 职业生涯始于 ATI，随 ATI 被 AMD 收购而加入 AMD，后又在苹果平台架构团队工作五年，并在谷歌担任系统架构师；Ram Srinivasan 曾在英特尔担任七年性能架构师，此后在苹果负责系统性能架构，再加入 Nuvia。Nuvacore 此前已完成一轮由红杉资本领投的种子轮融资。\nNuvacore 本轮融资由投资机构 Coatue 领投，Arm Holdings 也进行了战略投资。据此前报道，Nuvacore 曾就以约 25 亿美元（约合人民币 167 亿元）的估值融资数亿美元进行谈判。公司计划用部分资金招聘约 200 名员工，以完成芯片知识产权和设计工作。",
+      "content": "<p data-vmark=\"1062\">IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 13.33 亿元人民币）</span>资金，估值来到 22 亿美元<span class=\"exch-money-value\">（现汇率约合 146.61 亿元人民币）</span>。</p><p style=\"text-align: center;\" data-vmark=\"b7b2\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/9254b1d9-9110-49d4-b526-92576f8de45b.jpg\" w=\"609\" h=\"463\" data-weibo=\"0\" class=\"nowebp no-alt-img\"  data-vmark=\"2834\"></p><p data-vmark=\"40d7\">Nuvacore 表示，此次融资得到的资金将用于招聘员工、组建团队，负责芯片知识产权和设计工作，未来将开发面向 AI 数据中心的新型 CPU。</p><p data-vmark=\"1803\">该公司首席执行官 Gerard Williams 在接受路透社采访时表示，他们将在两年内完成芯片设计并实现制造。</p><p data-vmark=\"4585\">Nuvacore 计划首先开发一款基于 Arm 架构的芯片，采用最先进的半导体制造工艺，目前考虑的代工厂包括英特尔、三星和台积电。</p><blockquote class=\"ai-point\" data-ai-task=\"41954641-d289-4d76-8ba6-04e27a675330\" data-ai-tip=\"延伸阅读内容由 AI 生成，仅供参考。\" data-refs=\"JTVCJTIyaHR0cHMlM0ElMkYlMkZtLmh1eGl1LmNvbSUyRmFydGljbGUlMkY0OTAzNzUyLmh0bWwlMjIlMkMlMjJodHRwJTNBJTJGJTJGbS5pdGJlYXIuY29tLmNuJTJGaHRtbCUyRjIwMjYtMDIlMkYxMTI3MzY1Lmh0bWwlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy5xdWFsY29tbS5jbiUyRm5ld3MlMkZyZWxlYXNlcyUyRjIwMjElMkYwMyUyRnJlbGVhc2VzLTIwMjEtMDMtMTYlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy5xdWFsY29tbS5jb20lMkZuZXdzJTJGcmVsZWFzZXMlMkYyMDI1JTJGMDklMkZxdWFsY29tbS1hY2hpZXZlcy1jb21wbGV0ZS12aWN0b3J5LW92ZXItYXJtLWluLWxpdGlnYXRpb24tY2hhbGxlJTIyJTJDJTIyaHR0cHMlM0ElMkYlMkZkZWFscm9vbS5jbyUyRm5ld3MlMkYxNzcxMjktZXgtYXBwbGUtY2hpcC10ZWFtLXMtbnV2YWNvcmUtcmFpc2VzLTIwMG0tYXQtMi0yYi12YWx1YXRpb24lMkYlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy50aGVzdGFyLmNvbS5teSUyRnRlY2glMkZ0ZWNoLW5ld3MlMkYyMDI2JTJGMTElMkYzMCUyRmNoaXAtc3RhcnR1cC1udXZhY29yZS1yYWlzZXMtbW9yZS10aGFuLTIwMC1taWxsaW9uLWF0LTIyLWJpbGxpb24tdmFsdWF0aW9uLXRvLWJ1aWxkLW5ldy1jcHUlMjIlNUQ=\"><h3 data-vmark=\"c6af\">延伸阅读</h3><p data-vmark=\"3821\"><span data-ref-ids=\"\" data-ref-urls=\"0,1\">Nuvacore 首席执行官 Gerard Williams 是芯片设计领域的资深人物。他曾在 Arm 工作 12 年，担任 Cortex-A8 的技术负责人，这是 Arm 首个超标量核心，后被用于 iPhone 3GS，他还参与了 Cortex-A15 等关键架构的研发。2010 年前后，他转投苹果，此后近十年担任平台架构高级总监，负责 CPU 与 SoC 开发，主导了从 A7 到 A12X 等多代自研芯片的设计，是 60 余项苹果专利的发明人。其中 A7 是苹果首颗 64 位移动芯片，首发于 iPhone 5S。</span></p><p data-vmark=\"bab4\"><span data-ref-ids=\"\" data-ref-urls=\"0,2\">2019 年 2 月，Williams 离开苹果，与 John Bruno 等人共同创立了 Nuvia，目标是研发服务器用的高性能 Arm CPU 核心。Nuvia 累计融资 2.93 亿美元，并于 2021 年 3 月被高通以 14 亿美元现金完成收购，其设计后来成为高通 Oryon 架构的基础，Williams 也随之加入高通，出任工程高级副总裁。</span></p><p data-vmark=\"e1b5\"><span data-ref-ids=\"\" data-ref-urls=\"3\">2022 年，Arm 就 Nuvia 授权在收购后如何使用起诉高通。2024 年 12 月的陪审团裁定高通未违反与 Nuvia 的授权协议，2025 年 10 月，美国特拉华州联邦地区法院驳回 Arm 剩余的诉求，判决高通与 Nuvia 全面胜诉。</span></p><p data-vmark=\"1678\"><span data-ref-ids=\"\" data-ref-urls=\"0,1\">2026 年初，Williams 宣布离开高通。随后他与两位老搭档 John Bruno、Ram Srinivasan 重新集结，于 2026 年 4 月成立 Nuvacore，公司位于美国加州圣克拉拉。其中 John Bruno 职业生涯始于 ATI，随 ATI 被 AMD 收购而加入 AMD，后又在苹果平台架构团队工作五年，并在谷歌担任系统架构师；Ram Srinivasan 曾在英特尔担任七年性能架构师，此后在苹果负责系统性能架构，再加入 Nuvia。Nuvacore 此前已完成一轮由红杉资本领投的种子轮融资。</span></p><p data-vmark=\"2884\"><span data-ref-ids=\"\" data-ref-urls=\"4,5\">Nuvacore 本轮融资由投资机构 Coatue 领投，Arm Holdings 也进行了战略投资。据此前报道，Nuvacore 曾就以约 25 亿美元（约合人民币 167 亿元）的估值融资数亿美元进行谈判。公司计划用部分资金招聘约 200 名员工，以完成芯片知识产权和设计工作。</span></p></blockquote>",
+      "url": "https://www.ithome.com/1/034/733.htm",
+      "link": "https://www.ithome.com/1/034/733.htm",
+      "pubDate": "Mon, 30 Nov 2026 15:20:16 GMT",
+      "isoDate": "2026-11-30T15:20:16.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "tagScore": 16,
+      "crossTags": [
+        {
+          "type": "competitor",
+          "id": "apple"
+        },
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        },
+        {
+          "type": "stakeholder",
+          "id": "foundry"
+        },
+        {
+          "type": "stakeholder",
+          "id": "platform-partner"
+        }
+      ],
+      "isCrossTag": true,
+      "crossTagId": "platform-partner"
+    },
+    {
+      "title": "英伟达收紧服务器供货，东南亚数据中心建设热潮预计降温",
+      "description": "一位长期关注东南亚投资的业内资深人士11月28日告诉第一财经记者，有互联网公司海外算力中心向其确认，英伟达已通知合作伙伴暂缓向泰国、马来西亚、新加坡、印尼四个国家运送服务器。他预计东南亚数据中心建设热潮可能将会有所降温。\n近两年，中资企业在泰国、马来西亚等东南亚国家掀起建设数据中心的热潮。比如，今年字节跳动旗下TikTok在泰国的数字基础设施项目获BOI（泰国投资促进委员会）批准，投资额将达8420亿泰铢（约1700亿人民币），拟在曼谷、北榄府及北柳府增加服务器。此外，阿里云、华为云、腾讯云也在泰国搭建了本地公有云AI可用区。\n中国信息通信研究院2026年5月发布的分析报告曾预计，2026年东南亚重点算力中心服务市场规模有望突破100亿美元规模，年复合增长率高于全球平均水平。\n在数据中心产业链上的液冷、光伏等相关环节，也有中资企业加大在东南亚投资布局的力度，以抢食东南亚数据中心产业快速发展的红利。\nIDC行业专家陈经纬认为，东南亚本地有庞大的电商产业需求，中美博弈导致部分产业转移东南亚，此前美国对中国的AI芯片禁令迫使部分算力中心外迁。东南亚多国政府趁势出台了鼓励政策，带来了2024年-2026年东南亚数据中心的建设热潮。\n然而，这股热潮如今遇到障碍。美国工业与安全局（BIS）11月发布新规要求，向印尼、马来西亚、新加坡、泰国或巴西出口先进AI芯片和服务器需要申请美国出口许可，收货方母公司在美国的可豁免；海外数据中心如果向中国提供大量算力，需要获得许可证，如果海外数据中心在新规发布前已向中国提供大量算力、希望继续提供服务，需在90天内取得许可证。不过，许可证要求不适用于商业推荐系统，如在线零售商和社交媒体公司所使用的系统。\n英伟达通知戴尔、超微等AI制造服务器整机厂商暂缓向上述东南亚四国供应服务器，正是在BIS新规颁布实施的背景下采取的行动。\n这意味着，中国云服务厂商租用东南亚AI数据中心的算力、用于国内大模型训练和推理的路被“卡住”了。\n一位AI芯片行业的从业者认为，如果没办法把算力卖给中国，东南亚市场不可能消耗当地数据中心产生的那么多Token，因此东南亚数据中心的建设热潮将会降温。同时，由于不能再做简单卖算力的生意，当地数据中心必须提升运营效率才能存活。\n融资领域先感到寒意。近日有数据中心公司寻求扩大贷款，部分贷款方以尽调为由推迟相关事宜，该数据中心公司在马亚西亚柔佛有数据中心，客户包括中资企业。\n“美国新规对东南亚在建的大型AI数据中心会有一些影响，东南亚数据中心产业会寻找自己的出路。”陈经纬认为，预计会拓展中资企业之外的客户，或者会用其他AI芯片和服务器方案，包括用中国国产AI芯片。当然，国产AI芯片的成熟尚需时日。\n从地理位置看，东南亚是中美之间博弈的缓冲带。而在美国BIS新规实施的情况下，陈经纬认为，不排除部分AI数据中心建设项目回流国内的可能性。\n能否转移到欧洲、中东等其他地方建设海外数据中心，来弥补国内AI算力需求的缺口？上述从业者认为，这样做不仅需要周期，涉及选土地、建机房、做环评、获英伟达认可等环节，也会面临美国BIS扩大新规监管覆盖区域范围的风险，因此有诸多不确定性。\n这位从业者预计，明年国内还是会用国产AI服务器，建设新的算力中心，哪怕这样做慢一点、收益低一点，因为任何互联网大厂都不敢在AI竞赛中掉队。这会倒逼国产AI芯片、AI服务器加快推进产业化进程，尽管前行的道路仍然充满艰辛。",
+      "content": "<p>一位长期关注东南亚投资的业内资深人士11月28日告诉第一财经记者，有互联网公司海外算力中心向其确认，英伟达已通知合作伙伴暂缓向泰国、马来西亚、新加坡、印尼四个国家运送服务器。他预计东南亚数据中心建设热潮可能将会有所降温。</p>\n\n<p>近两年，中资企业在泰国、马来西亚等东南亚国家掀起建设数据中心的热潮。比如，今年字节跳动旗下TikTok在泰国的数字基础设施项目获BOI（泰国投资促进委员会）批准，投资额将达8420亿泰铢（约1700亿人民币），拟在曼谷、北榄府及北柳府增加服务器。此外，阿里云、华为云、腾讯云也在泰国搭建了本地公有云AI可用区。</p>\n\n<p>中国信息通信研究院2026年5月发布的分析报告曾预计，2026年东南亚重点算力中心服务市场规模有望突破100亿美元规模，年复合增长率高于全球平均水平。</p>\n\n<p>在数据中心产业链上的液冷、光伏等相关环节，也有中资企业加大在东南亚投资布局的力度，以抢食东南亚数据中心产业快速发展的红利。</p>\n\n<p>IDC行业专家陈经纬认为，东南亚本地有庞大的电商产业需求，中美博弈导致部分产业转移东南亚，此前美国对中国的AI芯片禁令迫使部分算力中心外迁。东南亚多国政府趁势出台了鼓励政策，带来了2024年-2026年东南亚数据中心的建设热潮。</p>\n\n<p>然而，这股热潮如今遇到障碍。美国工业与安全局（BIS）11月发布新规要求，向印尼、马来西亚、新加坡、泰国或巴西出口先进AI芯片和服务器需要申请美国出口许可，收货方母公司在美国的可豁免；海外数据中心如果向中国提供大量算力，需要获得许可证，如果海外数据中心在新规发布前已向中国提供大量算力、希望继续提供服务，需在90天内取得许可证。不过，许可证要求不适用于商业推荐系统，如在线零售商和社交媒体公司所使用的系统。</p>\n\n<p>英伟达通知戴尔、超微等AI制造服务器整机厂商暂缓向上述东南亚四国供应服务器，正是在BIS新规颁布实施的背景下采取的行动。</p>\n\n<p>这意味着，中国云服务厂商租用东南亚AI数据中心的算力、用于国内大模型训练和推理的路被“卡住”了。</p>\n\n<p>一位AI芯片行业的从业者认为，如果没办法把算力卖给中国，东南亚市场不可能消耗当地数据中心产生的那么多Token，因此东南亚数据中心的建设热潮将会降温。同时，由于不能再做简单卖算力的生意，当地数据中心必须提升运营效率才能存活。</p>\n\n<p>融资领域先感到寒意。近日有数据中心公司寻求扩大贷款，部分贷款方以尽调为由推迟相关事宜，该数据中心公司在马亚西亚柔佛有数据中心，客户包括中资企业。</p>\n\n<p>“美国新规对东南亚在建的大型AI数据中心会有一些影响，东南亚数据中心产业会寻找自己的出路。”陈经纬认为，预计会拓展中资企业之外的客户，或者会用其他AI芯片和服务器方案，包括用中国国产AI芯片。当然，国产AI芯片的成熟尚需时日。</p>\n\n<p>从地理位置看，东南亚是中美之间博弈的缓冲带。而在美国BIS新规实施的情况下，陈经纬认为，不排除部分AI数据中心建设项目回流国内的可能性。</p>\n\n<p>能否转移到欧洲、中东等其他地方建设海外数据中心，来弥补国内AI算力需求的缺口？上述从业者认为，这样做不仅需要周期，涉及选土地、建机房、做环评、获英伟达认可等环节，也会面临美国BIS扩大新规监管覆盖区域范围的风险，因此有诸多不确定性。</p>\n\n<p>这位从业者预计，明年国内还是会用国产AI服务器，建设新的算力中心，哪怕这样做慢一点、收益低一点，因为任何互联网大厂都不敢在AI竞赛中掉队。这会倒逼国产AI芯片、AI服务器加快推进产业化进程，尽管前行的道路仍然充满艰辛。</p>\n",
+      "url": "https://www.yicai.com/news/103460949.html",
+      "link": "https://www.yicai.com/news/103460949.html",
+      "pubDate": "Mon, 30 Nov 2026 14:42:44 GMT",
+      "isoDate": "2026-11-30T14:42:44.000Z",
+      "author": "王珍",
+      "sourceId": "yicai",
+      "sourceName": "第一财经",
+      "sourceGroup": "finance",
+      "fetchStrategy": "rsshub",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "tagScore": 22,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        }
+      ],
+      "isCrossTag": true,
+      "crossTagId": "oem"
+    },
     {
       "title": "A股国产算力链狂飙，百万级缺口待国产芯填补",
       "description": "连续两个交易日放量上涨，A股市场人气明显修复。\n11月30日，在稳市政策落地、昇腾芯片放量在即等多重利好下，A股放量普涨。其中，上证指数上涨1.89%；创业板指、科创50分别大涨4.02%和5.63%。沪深两市总成交额达2.32万亿元、较上一个交易日放量超3200亿元，235只个股涨停、无一跌停。\n相较于大盘普涨，结构分化更值得关注：半导体设备、先进封装、存储、华为昇腾算力等“国产算力链”全天领涨。以光模块为代表的“海外算力链”则由外生叙事驱动，受海外利率环境、英伟达业绩兑现节奏等因素约束，当日表现弱于“国产算力链”。\n“国产算力链”强于“海外算力链”，表面是股价涨幅之差，背后是定价逻辑、产业叙事存在差异。政策托底叠加产业催化，逻辑不断强化的“国产算力链”更受到资金力捧，国产替代的空间正一步步打开。\n“国产算力链”跑赢“海外算力链”\n11月最后一个交易日，开盘不到1小时，两市成交额便已突破1万亿元，为近两个月来首次。14时15分，整体成交额突破2万亿元，超过上周五全天成交额。截至收盘，全天成交额达2.32万亿元，环比上一交易日放量超3200亿元，市场交投情绪与信心显著提升。\n盘面上，前期超跌的科技股领涨市场，并把上周五启动的反弹延续成了连续两日的逼空行情，创业板指、科创50两日累计涨幅分别达16.1%和21.5%。“国产算力链”一马当先，上午11时不到，就有6只半导体设备ETF揽下涨停板。截至收盘，Wind半导体设备指数收涨10.88%居首，相关主题ETF批量涨停。\n个股层面，华海诚科（688535.SH）、芯碁微装（688630.SH）、盛合晶微（688820.SH）等“20厘米”涨停。先进封装是提升芯片综合性能的重要路径，国产先进制程受限倒逼先进封装与设备环节加速迭代，拉动测试机、曝光机等设备需求。资金也优先流入这些方向，晶圆级先进封测企业盛合晶微近期披露硅桥互连高性能运算封装产品完成验证。\n华为昇腾产业链是“国产算力链”的另一主线，个股批量爆发，华丰科技（688629.SH）、拓维信息（002261.SZ）等多只股涨停。此外，存储、国家大基金等方向集体活跃。\n“海外算力链”并非不强，但上涨节奏明显滞后。早盘，光模块三龙头表现相对滞后，中际旭创（300308.SZ）盘中涨幅不足1%，新易盛（300502.SZ）在2.6%附近徘徊。午后，随着资金惯性上冲，两者收盘分别涨3.11%、5.98%，天孚通信（300394.SZ）涨1.71%。板块内涨幅居前的是腾景科技（688195.SH）、长光华芯（688048.SH）等中小市值二线标的，一线龙头涨幅不及二线，表明资金对海外链的预期仍偏谨慎。\n从性价比角度，国联民生策略团队构建的“海外算力链”（36家光模块、PCB、光纤光缆龙头）与“国产算力链”（36家半导体、存储龙头）指数显示，11月以来国产链因受外部影响较小、明年景气具备独立逻辑，反弹阻力更小；“海外算力链”受外部扰动更大、涨幅暂时落后，但两者比价已回落至去年6月以来低位，相对性价比正在抬升。\n本轮A股强劲反弹，政策底夯实是核心支撑。11月27日召开的国务院常务会议明确，资本市场事关经济发展大局，提出加力发挥“国家队”稳市作用，优化中央汇金公司类“平准基金”功能，提供充足流动性保障。此外，11月30日，融资保证金比例下限由100%降至80%正式生效，新老合约同步适用，中信建投测算可释放近4000亿元增量资金。\nAI算力赛道的两套定价逻辑\n海外AI硬件的叙事高度外生，包括全球AI资本开支趋势、英伟达业绩兑现、美联储利率路径，乃至日韩市场的风险偏好等等，任何一环变化都会传导至A股光模块、光器件板块。近期多家机构提示，当前市场“基本已反映了对美联储12月加息的预期”。这意味着“海外算力链”的上行更依赖预期的边际改善，下行则受制于流动性风险。\n“国产算力链”的逻辑是内生的，在海外供给约束趋严的情形下，市场对“国模配国芯”（国产大模型搭配国产AI芯片）协同发展的关注程度提升至前所未有的高度。尤其是本土训练、推理及工具链的自主需求提升，这些环节的国产自主化正在被外部约束不断强化。\n近期外部政策与产业催化密集落地。据央视新闻11月26日报道，英伟达通知合作方，暂停向马来西亚、新加坡、泰国、印度尼西亚发运搭载其芯片的服务器，国内企业借道东南亚租用海外算力的通道进一步收窄。12月中旬，美国国会拟将限制中国先进算力的法案纳入《国防授权法案》（NDAA），叠加美国商务部工业与安全局（BIS）新规落地。有统计显示，此前国内企业提交的50余笔H200卡采购申请，合计涉及340万张，仅21笔获批且尚未发货；2026年国内AI芯片需求超400万颗，实际交付约300万颗，百万级缺口需要国产芯片填补。\n上海英昊资产管理有限公司投资总监赵袭在接受记者采访时表示，当前“国产算力链”的催化可归纳为三方面，一是美国收紧对华先进芯片出口，并把管制延伸至东南亚国家的先进GPU与AI算力芯片，显著增强了国产替代逻辑；二是美国收紧对中国大陆先进制程代工的限制；三是市场预期华为昇腾950、960芯片的产能，将从每月几万片提升到十几万片乃至几十万片。\n东方证券11月29日发布的研报也指出，远程使用先进芯片新规生效后，头部模型企业表态加快采用华为、阿里AI芯片，替代由被动适配转向主动提速；智谱发布循环架构旗舰模型，在不增加参数量前提下提升计算深度，迭代重心从后训练回到基座改造。研报同时认为，戴尔AI服务器收入与在手订单创历史新高，海外需求仍在高位兑现，但管制收紧正重塑全球算力供给格局，国产芯片替代节奏加快。\n在此背景下，资金集中流入“国产算力链”，产业链传导路径清晰：先进制程受限倒逼先进封装技术迭代，拉动测试机、曝光机等设备需求放量，进而向上传导至半导体材料环节。\n也要客观看到“国产算力链”现存短板：高端训练场景仍是系统性瓶颈，国产GPU单卡算力和英伟达产品仍有差距。在海外算力获取渠道持续收窄的背景下，国产芯片正依靠存储、互联能力弥补单卡算力短板；国模和国芯适配，也从单点适配走向系统性协同，供给端国产化落地持续推进。公开信息显示，昇腾超节点已在370多家客户部署超过1000套；昇腾950超节点2026年实现商用，9月发布的昇腾960超节点依托灵衢协议实现内存统一编址，可扩展至4096卡，提供8EFLOPS FP8算力。\n连续两日大涨后，科技板块后续持续性成为市场焦点。赵袭从筹码结构角度分析，新入场的大资金参与意愿上更谨慎，不愿承接前期高位老标的。“但也要看到，华为产业链上市公司基本面分化明显，不少概念股缺少业绩支撑，实操层面，三季报业绩扎实、具备增长预期的科技标的更值得关注。”\n机构对反弹的持续性总体偏积极，但都留了余地。广发证券统计历史上55个典型景气赛道的见顶路径，见顶4个月后一年内出现20%以上反弹的概率为96%、30%以上为91%，并提示“物理AI、AI4S（AI for Science，科学智能）、AI视频”等新技术方向在反弹中更易领跑。\n摩根资产管理对记者表示，科技创新仍是A股增长的核心主线，市场仍存在精选优质科技公司的机会，重点受益方向包括AI基建、技术迭代，以及“反内卷”带来利润率修复的细分赛道。但外部不确定性仍高，行情反复波动的可能性存在，建议在持续跟踪盈利兑现型科技标的之外，适度布局存在预期差的细分消费、医药板块。",
