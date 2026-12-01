@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T13:11:07.471Z",
-  "totalArticles": 9,
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T06:01:22.306Z",
+  "totalArticles": 4,
   "sections": [
     {
       "id": "core-businesses",
@@ -21,7 +21,7 @@
     {
       "id": "macro-environment",
       "title": "宏观环境",
-      "count": 8
+      "count": 3
     },
     {
       "id": "competitors",
@@ -31,7 +31,7 @@
     {
       "id": "stakeholders",
       "title": "关键利益相关方",
-      "count": 6
+      "count": 1
     }
   ]
 }
