@@ -1,34 +1,85 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T06:05:39.039Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:50:40.505Z",
   "section": "stakeholders",
   "sectionTitle": "关键利益相关方",
-  "count": 1,
+  "count": 3,
   "articles": [
     {
-      "title": "传高通拟于 2027 年骁龙峰会发布下代骁龙 X PC 处理器，采用台积电 2nm 节点",
-      "description": "IT之家 12 月 2 日消息，外媒 Notebookcheck 稍早前报道称，根据一位匿名爆料者的消息，Qualcomm（高通）计划延续其 PC 处理器产品线“两年一代”的更新节奏。\n这意味着下代骁龙 X 产品将同骁龙 8 Elite Extreme Gen 7 (SM8A75) 一道在明年秋季的 2027 年骁龙峰会上发布。\n\n据称这款旗舰 PC 芯片代号 \"Kydal\"，型号 \"SC8580\"，基于台积电 2nm 家族制程节点。消息人士宣称 \"Kydal\" 在当前阶段面临散热问题，不过高通尚有足够的改进优化时间。\nIT之家注意到，初代骁龙 X Elite 芯片代号 \"Hamoa\"，型号 \"SC8380XP\"；骁龙 X2 Elite 芯片代号 \"Glymur\"，型号 \"SC8480XP\"。\n参考\n\nhttps://www.notebookcheck.net/Exclusive-Qualcomm-s-next-flagship-PC-chip-is-reportedly-running-hot.1464942.0.html",
-      "content": "<p data-vmark=\"6896\">IT之家 12 月 2 日消息，外媒 Notebookcheck 稍早前报道称，根据一位匿名爆料者的消息，<strong>Qualcomm（高通）计划延续其 PC 处理器产品线“两年一代”的更新节奏</strong>。</p><p data-vmark=\"ad62\">这意味着下代骁龙 X 产品将同骁龙 8 Elite Extreme Gen 7 (<a href=\"https://www.ithome.com/1/034/360.htm\" target=\"_blank\">SM8A75</a>) 一道在明年秋季的 2027 年骁龙峰会上发布。</p><p data-vmark=\"e264\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f4c512cd-c92b-4904-9fdf-946bbdb24e7d.jpg\" w=\"1440\" h=\"810\" data-vmark=\"fe30\" data-weibo=\"0\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"bd72\">据称<strong>这款旗舰 PC 芯片代号 \"Kydal\"，型号 \"SC8580\"</strong>，基于台积电 2nm 家族制程节点。消息人士宣称 \"Kydal\" 在当前阶段面临散热问题，不过高通尚有足够的改进优化时间。</p><p data-vmark=\"c1d5\">IT之家注意到，初代骁龙 X Elite 芯片代号 \"Hamoa\"，型号 \"SC8380XP\"；骁龙 X2 Elite 芯片代号 \"Glymur\"，型号 \"SC8480XP\"。</p><p data-vmark=\"ada4\"><span class=\"referenceTitle \">参考</span></p><ul class=\"custom_reference list-paddingleft-1\"><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"d4bc\"><a target=\"_blank\" href=\"https://www.notebookcheck.net/Exclusive-Qualcomm-s-next-flagship-PC-chip-is-reportedly-running-hot.1464942.0.html\"><span class=\"link-text-start-with-http\">https://www.notebookcheck.net/Exclusive-Qualcomm-s-next-flagship-PC-chip-is-reportedly-running-hot.1464942.0.html</span></a></p></li></ul>",
-      "url": "https://www.ithome.com/1/035/981.htm",
-      "link": "https://www.ithome.com/1/035/981.htm",
-      "pubDate": "Wed, 02 Dec 2026 12:43:44 GMT",
-      "isoDate": "2026-12-02T12:43:44.000Z",
+      "title": "小米旗舰智能手表开启全渠道预定，预计近期上市",
+      "description": "IT之家 12 月 3 日消息，小米智能生态今日宣布，小米旗舰智能手表新品现已开启全渠道预定，用户可前往「小米商城」App 或者微信搜索「小米 Lite」小程序参与预定。\n\n博主 @数码闲聊站 上个月曾在微博发文称，Xiaomi Watch6 大概率和小米 18 标准版一同登场，这是一款 eSIM 全智能手表，有灰色 / 绿色 / 蓝色等配色，目前这几个产品已经完成备案。\n\nIT之家了解到，小米 Watch 5 于去年 12 月正式发布，标准版定价 1999 元，eSIM 版定价 2299 元。该产品采用双面人工蓝宝石玻璃，不锈钢表壳一体锻造，配备一块 1.54 英寸 AMOLED 面板（全局亮度 1500 尼特），匹配 2.6mm 超窄边框。使用触点充电。可选卡其绿氟橡胶 / 黑色氟橡胶 / 真皮 / 3D 打印钛金属等表带。\n该机采用双芯双系统架构，搭载骁龙 W5 穿戴处理器（IT之家注：4nm 工艺 4 核 A53）+ BES2800 低功耗芯片，可独立运行支付宝 / 地图等多款 App，性能模式提供至高 6 天续航、省电模式至高 18 天。\n\n▲ IT之家评测室：小米 Watch 5 上手体验",
+      "content": "<p data-vmark=\"8fdb\">IT之家 12 月 3 日消息，小米智能生态今日宣布，小米旗舰智能手表新品现已开启全渠道预定，用户可前往「小米商城」App 或者微信搜索「小米 Lite」小程序参与预定。</p><p data-vmark=\"d13f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/07c94f50-514b-47c3-88ed-77f103db5e96.png\" w=\"638\" h=\"708\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2Fu%2F5836533026%22%2C%22qualityMode%22%3A%22auto%22%2C%22link%22%3A%22https%3A%2F%2Fweibo.com%2F5836533026%2FRucw5nsKC%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d131915687a18b6e28094f4398df244406f4c271b20b96b1e925e652e98cb9f622bcbe0e64c099da9c\" data-vmark=\"b850\"></p><p data-vmark=\"38d8\">博主 @数码闲聊站 上个月曾在微博发文称，Xiaomi Watch6 大概率和小米 18 标准版一同登场，这是一款 eSIM 全智能手表，有灰色 / 绿色 / 蓝色等配色，目前这几个产品已经完成备案。</p><p data-vmark=\"bebf\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/51dfcc54-dc07-45e3-9728-d436355db5fa.png\" w=\"958\" h=\"199\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F6048569942%2FRrN9SjZZG%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"1\" data-mpos=\"2,0\"  data-vmark=\"ef31\"></p><p data-vmark=\"2b45\">IT之家了解到，<strong>小米 Watch 5 于去年 12 月正式发布</strong>，标准版定价 1999 元，eSIM 版定价 2299 元。该产品采用双面人工蓝宝石玻璃，不锈钢表壳一体锻造，配备一块 1.54 英寸 AMOLED 面板（全局亮度 1500 尼特），匹配 2.6mm 超窄边框。使用触点充电。可选卡其绿氟橡胶 / 黑色氟橡胶 / 真皮 / 3D 打印钛金属等表带。</p><p data-vmark=\"bcc2\">该机采用双芯双系统架构，搭载骁龙 W5 穿戴处理器（IT之家注：4nm 工艺 4 核 A53）+ BES2800 低功耗芯片，可独立运行支付宝 / 地图等多款 App，性能模式提供至高 6 天续航、省电模式至高 18 天。</p><p data-vmark=\"63a7\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2025/12/cba2aedc-21a6-4ef7-bc80-88b42f5caad1.jpg?x-bce-process=image/auto-orient,o_1\" w=\"1440\" h=\"960\" data-vmark=\"6042\" class=\"lazy nowebp no-alt-img\" title=\"消息称小米 Watch6 大概率与小米 18 标准版一同登场，eSIM 全智能手表\" data-weibo=\"2\"></p><figcaption>▲ IT之家评测室：小米 Watch 5 上手体验</figcaption>",
+      "url": "https://www.ithome.com/1/036/640.htm",
+      "link": "https://www.ithome.com/1/036/640.htm",
+      "pubDate": "Thu, 03 Dec 2026 15:06:35 GMT",
+      "isoDate": "2026-12-03T15:06:35.000Z",
       "author": "",
       "sourceId": "ithome",
       "sourceName": "IT之家",
       "sourceGroup": "tech",
       "fetchStrategy": "rss",
       "section": "core-businesses",
-      "subCategory": "pc-chips-computing",
-      "tagScore": 20,
+      "subCategory": "iot-xr",
+      "tagScore": 11,
       "crossTags": [
         {
           "type": "stakeholder",
-          "id": "foundry"
+          "id": "oem"
         }
       ],
       "isCrossTag": true,
-      "crossTagId": "foundry"
+      "crossTagId": "oem"
+    },
+    {
+      "title": "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望 12 月 10 日发布",
+      "description": "IT之家 12 月 3 日消息，据微信公众号“XR Vision”今日爆料，小米 AI 眼镜二代将于 12 月 10 日发布，定名为小米 AI 眼镜 Pro，外观与一代产品差别不大。\n\n据介绍，该产品支持 4 阵列麦克风 + 骨传导麦克风，采用 USB Type-C 接口充电。\n结合该公众号此前爆料，这款智能眼镜的升级核心是影像能力提升，搭载眼动追踪及 5000 万像素的摄像头。主控芯片或为 BES2800 及高通 AR1+，相比一代产品有望改进镜腿厚度、电池续航以及佩戴舒适度。\n据IT之家此前报道，小米 AI 眼镜旗舰新品今日在官网开启 1 元预定，并推出好礼三选一活动，包括 Xiaomi Tag UWB、20 英寸米家多彩旅行箱、爱奇艺黄金 VIP 会员月卡。\n\n▲ 小米首款 AI 眼镜\n作为参考，小米首款 AI 眼镜于去年 6 月发布，定价 1999 元起。该产品重量 40g，可选三种镜框，支持线下和线上配镜。该眼镜支持第一人称相机，搭载 12MP 镜头，可用于录制视频，搭配第三方 App 可视频通话、视频直播。小米 AI 眼镜还搭载开放式耳机，配有立体声双单元、五麦克风系统。",
+      "content": "<p data-vmark=\"97f2\">IT之家 12 月 3 日消息，据微信公众号“XR Vision”今日爆料，小米 AI 眼镜二代将于 12 月 10 日发布，定名为小米 AI 眼镜 Pro，外观与一代产品差别不大。</p><p style=\"text-align: center;\" data-vmark=\"ed0a\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f1148492-4be1-4ee3-9b75-ab67a8e6dd5e.jpg?x-bce-process=image/format,f_auto\" w=\"1200\" h=\"2388\" data-weibo=\"0\" data-vmark=\"e122\" class=\"no-alt-img\"></p><p data-vmark=\"f8fa\">据介绍，该产品支持 4 阵列麦克风 + 骨传导麦克风，采用 USB Type-C 接口充电。</p><p data-vmark=\"0016\">结合该公众号此前爆料，这款智能眼镜的升级核心是影像能力提升，搭载眼动追踪及 5000 万像素的摄像头。主控芯片或为 BES2800 及高通 AR1+，相比一代产品有望改进镜腿厚度、电池续航以及佩戴舒适度。</p><p data-vmark=\"57a6\"><a href=\"https://www.ithome.com/1/036/594.htm\" target=\"_blank\">据IT之家此前报道</a>，小米 AI 眼镜旗舰新品今日在官网开启 1 元预定，并推出好礼三选一活动，包括 Xiaomi Tag UWB、20 英寸米家多彩旅行箱、爱奇艺黄金 VIP 会员月卡。</p><p data-vmark=\"66dd\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2025/12/56c34626-21a3-4616-9956-b9448c459d30.png?x-bce-process=image/auto-orient,o_1\" w=\"813\" h=\"541\" data-vmark=\"5af7\" class=\"lazy nowebp no-alt-img\" title=\"小米预告 AI 眼镜旗舰新品，预计近期发布\" data-weibo=\"1\"></p><figcaption>▲ 小米首款 AI 眼镜</figcaption><p data-vmark=\"4086\">作为参考，<a target=\"_blank\" href=\"https://www.ithome.com/0/863/956.htm\">小米首款 AI 眼镜于去年 6 月发布</a>，定价 1999 元起。该产品重量 40g，可选三种镜框，支持线下和线上配镜。该眼镜支持第一人称相机，搭载 12MP 镜头，可用于录制视频，搭配第三方 App 可视频通话、视频直播。小米 AI 眼镜还搭载开放式耳机，配有立体声双单元、五麦克风系统。</p>",
+      "url": "https://www.ithome.com/1/036/621.htm",
+      "link": "https://www.ithome.com/1/036/621.htm",
+      "pubDate": "Thu, 03 Dec 2026 13:45:40 GMT",
+      "isoDate": "2026-12-03T13:45:40.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "tagScore": 7,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        }
+      ],
+      "isCrossTag": true,
+      "crossTagId": "oem"
+    },
+    {
+      "title": "八家科技巨头联合声明，事关后量子密码学",
+      "description": "当地时间12月2日，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文八家科技公司发表联合声明，表示支持美国政府关于采用美国国家标准与技术研究院（NIST）后量子密码学（PQC）标准的指导意见，并呼吁各类组织尽快加快迁移进程。\n声明称，八家公司正努力支持各组织和政府在互联网范围内实施这一转变，但未公布具体迁移时间表。\n此次联合表态前，Anthropic披露的一项AI辅助密码学研究引发关注，美国国家安全机构随后发布了有关密码安全和PQC迁移的声明。\n11月30日，Anthropic公开四篇理论密码学论文及配套的形式化证明材料，称其尚未公开的Claude研究模型帮助研究人员发现了新的数学成果。其中一项研究提出针对特定结构化格问题的理论量子算法。\n格问题是部分后量子密码算法的重要数学基础，NIST的ML-KEM和ML-DSA两项标准均采用基于模块格的数学方法。Anthropic此次研究并非直接破解上述标准。\n同日，密码学事件审查小组（CIRG）发布初步评估称，相关算法涉及特定类型的格问题，但应用于NIST现行标准所采用的参数时，所需计算量仍远超目前已知攻击方法，尚不足以对现行标准构成实际威胁。CIRG同时指出，这项研究值得密码学界进一步关注。\n也就是说，相关成果暂时局限于理论层面，用它去攻破现在在用的标准，计算成本高到现阶段无法做到。\n\n但在相关理论传开后，美国国家安全局（NSA）、网络安全和基础设施安全局（CISA）等机构先后表态，称虽然当下没有大范围、紧急的风险，但长期看密码安全的不确定性在上升，需要尽早向后量子密码切换。\n12月2日，NSA发布公告，建议国家安全系统所有者、运营方及供应商立即加快PQC迁移。\n同日，NSA、CISA及白宫国家网络主任办公室联合声明称，美国政府已与相关科技企业就近期AI研究发现开展沟通。经与企业协商评估，近期AI进展尚未对相关密码技术构成“即时且广泛的威胁”，但前沿AI模型解决复杂数学问题的能力已对数字安全系统产生影响，政府和产业界需要加快基础设施升级。\n声明还表示，美国政府将加强与AI开发商、云服务商、半导体企业及关键基础设施运营商的合作。\n八家科技公司的联合声明随后发布，内容与上述政府指导意见相呼应，即推动组织采用NIST已经制定的PQC算法，并加快迁移。\n八家公司涵盖AI模型、云计算、终端设备和互联网基础设施等领域，迁移涉及的技术环节包括通信协议、数字证书、密钥交换、数字签名及相关软硬件系统。\n事实上，美国的PQC迁移工作早已启动。NIST于2024年8月正式发布首批三项后量子密码标准，包括用于密钥建立的ML-KEM，以及用于数字签名的ML-DSA和SLH-DSA。\n另一个推动迁移的原因是“先收集、后解密”风险，即攻击者现在截获并保存加密数据，待未来具备足够量子计算能力后再尝试解密。由于政府信息、金融记录和医疗数据等可能需要长期保密，相关机构需要提前规划密码体系更新。\n迁移也并非简单替换算法。NSA表示，设备固件签名和硬件信任根等机制可能难以在设备采购后升级，机构需要在采购阶段考虑后量子兼容性，并盘点现有密码依赖、制定系统改造计划。\n开源证券研报分析称，Anthropic提出针对结构化格的量子算法，表明AI正挑战新一代后量子密码标准，密码安全重要性凸显。后续随着AI渗透率提升，全球AI安全市场或将实现高速增长。",
+      "content": "<p>当地时间12月2日，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文八家科技公司发表联合声明，表示支持美国政府关于采用美国国家标准与技术研究院（NIST）后量子密码学（PQC）标准的指导意见，并呼吁各类组织尽快加快迁移进程。</p><p>声明称，八家公司正努力支持各组织和政府在互联网范围内实施这一转变，但未公布具体迁移时间表。</p><p>此次联合表态前，Anthropic披露的一项AI辅助密码学研究引发关注，美国国家安全机构随后发布了有关密码安全和PQC迁移的声明。</p><p>11月30日，Anthropic公开四篇理论密码学论文及配套的形式化证明材料，称其尚未公开的Claude研究模型帮助研究人员发现了新的数学成果。其中一项研究提出针对特定结构化格问题的理论量子算法。</p><p>格问题是部分后量子密码算法的重要数学基础，NIST的ML-KEM和ML-DSA两项标准均采用基于模块格的数学方法。Anthropic此次研究并非直接破解上述标准。</p><p>同日，密码学事件审查小组（CIRG）发布初步评估称，相关算法涉及特定类型的格问题，但应用于NIST现行标准所采用的参数时，所需计算量仍远超目前已知攻击方法，尚不足以对现行标准构成实际威胁。CIRG同时指出，这项研究值得密码学界进一步关注。</p><p>也就是说，相关成果暂时局限于理论层面，用它去攻破现在在用的标准，计算成本高到现阶段无法做到。</p><p class=\"image-blot\"><img src=\"https://imgcdn.yicai.com/uppics/images/2026/12/d40f07bfbb329aaab38df51c331b45dc.jpg\" alt=\"\" referrerpolicy=\"no-referrer\"></p><p>但在相关理论传开后，美国国家安全局（NSA）、网络安全和基础设施安全局（CISA）等机构先后表态，称虽然当下没有大范围、紧急的风险，但长期看密码安全的不确定性在上升，需要尽早向后量子密码切换。</p><p>12月2日，NSA发布公告，建议国家安全系统所有者、运营方及供应商立即加快PQC迁移。</p><p>同日，NSA、CISA及白宫国家网络主任办公室联合声明称，美国政府已与相关科技企业就近期AI研究发现开展沟通。经与企业协商评估，近期AI进展尚未对相关密码技术构成“即时且广泛的威胁”，但前沿AI模型解决复杂数学问题的能力已对数字安全系统产生影响，政府和产业界需要加快基础设施升级。</p><p>声明还表示，美国政府将加强与AI开发商、云服务商、半导体企业及关键基础设施运营商的合作。</p><p>八家科技公司的联合声明随后发布，内容与上述政府指导意见相呼应，即推动组织采用NIST已经制定的PQC算法，并加快迁移。</p><p>八家公司涵盖AI模型、云计算、终端设备和互联网基础设施等领域，迁移涉及的技术环节包括通信协议、数字证书、密钥交换、数字签名及相关软硬件系统。</p><p>事实上，美国的PQC迁移工作早已启动。NIST于2024年8月正式发布首批三项后量子密码标准，包括用于密钥建立的ML-KEM，以及用于数字签名的ML-DSA和SLH-DSA。</p><p>另一个推动迁移的原因是“先收集、后解密”风险，即攻击者现在截获并保存加密数据，待未来具备足够量子计算能力后再尝试解密。由于政府信息、金融记录和医疗数据等可能需要长期保密，相关机构需要提前规划密码体系更新。</p><p>迁移也并非简单替换算法。NSA表示，设备固件签名和硬件信任根等机制可能难以在设备采购后升级，机构需要在采购阶段考虑后量子兼容性，并盘点现有密码依赖、制定系统改造计划。</p><p>开源证券研报分析称，Anthropic提出针对结构化格的量子算法，表明AI正挑战新一代后量子密码标准，密码安全重要性凸显。后续随着AI渗透率提升，全球AI安全市场或将实现高速增长。</p>",
+      "url": "https://www.yicai.com/news/103467052.html",
+      "link": "https://www.yicai.com/news/103467052.html",
+      "pubDate": "Thu, 03 Dec 2026 12:48:52 GMT",
+      "isoDate": "2026-12-03T12:48:52.000Z",
+      "author": "吕倩",
+      "sourceId": "yicai",
+      "sourceName": "第一财经",
+      "sourceGroup": "finance",
+      "fetchStrategy": "rsshub",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "tagScore": 12,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "platform-partner"
+        }
+      ],
+      "isCrossTag": true,
+      "crossTagId": "platform-partner"
     }
   ]
 }
