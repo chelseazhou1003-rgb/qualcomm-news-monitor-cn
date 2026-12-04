@@ -1,45 +1,8 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T06:01:28.255Z",
+  "generatedAt": "2026-12-04T19:18:18.806Z",
   "section": "growth-areas",
   "sectionTitle": "增长领域",
-  "count": 2,
-  "articles": [
-    {
-      "title": "消息称字节跳动旗下头显 PICO Space Pro 由歌尔股份代工",
-      "description": "IT之家 12 月 3 日消息，12 月 2 日，字节旗下 PICO 发布空间计算头显 PICO Space Pro。蓝鲸科技记者从多个产业链人士处获悉，该产品由歌尔股份负责整机组装及光学模组配套。\n\nIT之家注意到，该产品主打轻量化设计，16GB+256GB 版本售价 15999 元。这款头显的头戴部分仅重 264g，相比 PICO 4 Ultra 减重一半。机身采用镁铝合金一体化中框、碳纤维前盖 + 凯夫拉结构件，号称支持“舒适佩戴 2 小时”。\n规格方面，该头显搭载双眼 8K 级 Micro-OLED 屏幕，单眼分辨率 3840*3552，PPI 可达 3875，覆盖 95% P3 广色域，刷新率 90Hz，峰值亮度 9000nits。支持 105° FOV 以及眼动追踪、注视点渲染。\n同时，该眼镜的单次对焦时长为 1ms，配备 13 颗摄像头，覆盖头部定位、手部、手柄、体感和眼动全追踪。搭载高通骁龙至尊空间计算处理器，CPU 性能对比骁龙 8 至尊版提升 20%，配合 PICO Luna 处理器，VST 端到端延时小于 10ms。",
-      "content": "<p data-vmark=\"1950\">IT之家 12 月 3 日消息，12 月 2 日，字节旗下 PICO 发布空间计算头显 PICO Space Pro。蓝鲸科技记者从多个产业链人士处获悉，该产品由歌尔股份负责整机组装及光学模组配套。</p><p style=\"text-align: center;\" data-vmark=\"6249\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d3d92f5d-6342-4196-9e96-b9dec6de80d0.jpg\" w=\"680\" h=\"1057\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\"  data-vmark=\"c2f0\"></p><p data-vmark=\"008a\">IT之家注意到，该产品主打轻量化设计，16GB+256GB 版本售价 15999 元。这款头显的头戴部分仅重 264g，相比 PICO 4 Ultra 减重一半。机身采用镁铝合金一体化中框、碳纤维前盖 + 凯夫拉结构件，号称支持“舒适佩戴 2 小时”。</p><p data-vmark=\"d5cd\">规格方面，该头显搭载<strong>双眼 8K 级 Micro-OLED 屏幕</strong>，单眼分辨率 3840*3552，PPI 可达 3875，覆盖 95% P3 广色域，刷新率 90Hz，峰值亮度 9000nits。支持 105° FOV 以及眼动追踪、注视点渲染。</p><p data-vmark=\"8c1a\">同时，该眼镜的单次对焦时长为 1ms，<strong>配备 13 颗摄像头</strong>，覆盖头部定位、手部、手柄、体感和眼动全追踪。搭载高通骁龙至尊空间计算处理器，CPU 性能对比骁龙 8 至尊版提升 20%，配合 PICO Luna 处理器，VST 端到端延时小于 10ms。</p>",
-      "url": "https://www.ithome.com/1/036/644.htm",
-      "link": "https://www.ithome.com/1/036/644.htm",
-      "pubDate": "Thu, 03 Dec 2026 15:22:25 GMT",
-      "isoDate": "2026-12-03T15:22:25.000Z",
-      "author": "",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "sourceGroup": "tech",
-      "fetchStrategy": "rss",
-      "section": "growth-areas",
-      "subCategory": "xr-spatial-computing",
-      "tagScore": 4,
-      "crossTags": []
-    },
-    {
-      "title": "WPS 官宣适配 PICO Space Pro 头显，支持全新「空间演讲」功能",
-      "description": "IT之家 12 月 3 日消息，WPS 官方今日宣布适配 PICO Space Pro，带来了全新「空间演讲」功能。\n\n据介绍，通过 XR 演讲者视图，用户可进入沉浸式演讲厅，在空间中播放演示文稿、查看提词并完成彩排。同时，结合 WPS AI 一键生成专业文档的能力，WPS 可将内容创作、演讲准备与沉浸式彩排连成一体。\n据IT之家昨日报道，PICO 正式发布了 Space Pro 头显。产品主打轻量化设计，头戴仅重 264g，拥有双眼 8K 级 Micro-OLED 屏幕，16GB+256GB 版本售价 15,999 元。\n显示方面，该头显的双眼 8K 级 Micro-OLED 屏幕单眼分辨率 3840*3552，PPI 可达 3,875，覆盖 95% P3 广色域，刷新率 90Hz，峰值亮度 9000nits。支持 105° FOV 以及眼动追踪、注视点渲染。\n性能方面，PICO Space Pro 头显搭载高通骁龙至尊空间计算处理器，CPU 性能对比骁龙 8 至尊版提升 20%，配合 PICO Luna 处理器，VST 端到端延时小于 10ms。\n\n相关阅读：\n\n《15999 元：PICO Space Pro 头显发布，头戴仅重 264g、双眼 8K 级 Micro-OLED 屏幕》",
-      "content": "<p data-vmark=\"7b56\">IT之家 12 月 3 日消息，WPS 官方今日宣布适配 PICO Space Pro，<strong>带来了全新「空间演讲」功能</strong>。</p><p style=\"text-align: center;\" data-vmark=\"dd77\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8639a80a-12c5-44e4-90a9-b92889f51b1e.png\" w=\"690\" h=\"920\" data-vmark=\"ad80\" data-weibo=\"0\" class=\"no-alt-img\"></p><p data-vmark=\"ff05\">据介绍，通过 XR 演讲者视图，用户可进入沉浸式演讲厅，<strong>在空间中播放演示文稿、查看提词并完成彩排</strong>。同时，结合 WPS AI 一键生成专业文档的能力，WPS 可将内容创作、演讲准备与沉浸式彩排连成一体。</p><p data-vmark=\"4070\">据IT之家昨日报道，<a target=\"_blank\" href=\"https://www.ithome.com/1/035/779.htm\">PICO 正式发布了 Space Pro 头显</a>。产品主打轻量化设计，头戴仅重 264g，拥有双眼 8K 级 Micro-OLED 屏幕，<strong>16GB+256GB 版本售价 15,999 元</strong>。</p><p data-vmark=\"6585\">显示方面，<strong>该头显的双眼 8K 级 Micro-OLED 屏幕单眼分辨率 3840*3552</strong>，PPI 可达 3,875，覆盖 95% P3 广色域，刷新率 90Hz，峰值亮度 9000nits。支持 105° FOV 以及眼动追踪、注视点渲染。</p><p data-vmark=\"6cae\">性能方面，<strong>PICO Space Pro 头显搭载高通骁龙至尊空间计算处理器</strong>，CPU 性能对比骁龙 8 至尊版提升 20%，配合 PICO Luna 处理器，VST 端到端延时小于 10ms。</p><p style=\"text-align: center;\" data-vmark=\"df1d\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/916140bf-7f25-42bd-973e-225b91442521.png\" w=\"1440\" h=\"1440\" data-vmark=\"60c5\" class=\"no-alt-img\"></p><p data-vmark=\"c30e\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"a2f0\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/035/779.htm\">15999 元：PICO Space Pro 头显发布，头戴仅重 264g、双眼 8K 级 Micro-OLED 屏幕</a>》</p></li></ul>",
-      "url": "https://www.ithome.com/1/036/591.htm",
-      "link": "https://www.ithome.com/1/036/591.htm",
-      "pubDate": "Thu, 03 Dec 2026 12:09:33 GMT",
-      "isoDate": "2026-12-03T12:09:33.000Z",
-      "author": "",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "sourceGroup": "tech",
-      "fetchStrategy": "rss",
-      "section": "growth-areas",
-      "subCategory": "xr-spatial-computing",
-      "tagScore": 4,
-      "crossTags": []
-    }
-  ]
+  "count": 0,
+  "articles": []
 }
