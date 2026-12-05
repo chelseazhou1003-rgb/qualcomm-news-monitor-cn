@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T06:01:28.142Z",
-  "count": 3,
+  "generatedAt": "2026-12-05T10:41:35.003Z",
+  "count": 6,
   "articles": [
     {
       "title": "骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了",
@@ -19,6 +19,65 @@
       "section": "macro-environment",
       "subCategory": "customers-partners",
       "tagScore": 1,
+      "crossTags": []
+    },
+    {
+      "title": "“美国史上最大的单笔工业投资”：台积电美国第五座芯片厂动工",
+      "description": "IT之家 12 月 5 日消息，科技媒体 The Verge 今天（12 月 5 日）发布博文，报道称台积电在美国亚利桑那州凤凰城开始动工建设第五座芯片工厂，标志着台积电进一步扩大美国制造布局。\n\n报道称在本次工厂奠基仪式中，美国总统特朗普在活动上发表讲话，称其为“美国历史上最大的单笔工业投资”。IT之家附上相关视频如下：\n\n苹果董事会执行主席蒂姆 · 库克（Tim Cook）、AMD 首席执行官苏姿丰以及高通首席执行官克里斯蒂亚诺 · 阿蒙（Cristiano Amon）等共同出席本次活动。\n\n\n该园区此前已规划四座晶圆厂，首座工厂于 2024 年开始生产美国境内最先进的 AI 芯片。新增的第五座工厂将进一步扩大先进制程产能，园区还将建设至少两座先进封装厂，以补足芯片制造后的封装环节。\n台积电首席执行官魏哲家表示，亚利桑那园区预计创造 1.8 万个直接就业岗位，并在当地带动约 2 万个间接就业岗位。魏哲家调侃表示，当前 AI 芯片需求紧张，公司晶圆产能有限，已无法再向客户分配更多晶圆。",
+      "content": "<p data-vmark=\"a976\">IT之家 12 月 5 日消息，科技媒体 The Verge 今天（12 月 5 日）发布博文，<strong>报道称台积电在美国亚利桑那州凤凰城开始动工建设第五座芯片工厂，标志着台积电进一步扩大美国制造布局。</strong></p><p data-vmark=\"15c6\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fca8eeb4-49ce-4738-9ee4-192fa9423cf5.png\" w=\"1123\" h=\"1271\" data-snap-from=\"%7B%22from%22%3A%22x%22%2C%22url%22%3A%22https%3A%2F%2Fx.com%2FCNBC%2Fstatus%2F2128931006790918352%22%2C%22qualityMode%22%3A%22auto%22%2C%22link%22%3A%22https%3A%2F%2Fx.com%2FCNBC%2Fstatus%2F2128931006790918352%22%2C%22qualityValue%22%3A%22png256%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d1aa166b9a61af023718caea29efa626c82d649dc1df1e97992a7d0442adf05dbeb7cbd07754694d5f\" data-vmark=\"c13c\"></p><p data-vmark=\"f0b1\">报道称在本次工厂奠基仪式中，美国总统特朗普在活动上发表讲话，称其为“美国历史上最大的单笔工业投资”。IT之家附上相关视频如下：</p><p data-vmark=\"9b7d\" style=\"text-align: center;\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV1qMk8zqERy&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\"></iframe></p><p data-vmark=\"69a2\">苹果董事会执行主席蒂姆 · 库克（Tim Cook）、AMD 首席执行官苏姿丰以及高通首席执行官克里斯蒂亚诺 · 阿蒙（Cristiano Amon）等共同出席本次活动。</p><p data-vmark=\"2d7d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/666d505e-5598-445f-a3e1-23bc0b6191cc.png\" w=\"1123\" h=\"1496\" data-mpos=\"2,0\" data-weibo=\"1\" data-marks=\"1931fd9d012eb6d14f8ec708a6d6f6cfb1f5e2b7f25bb1c1c0a9f16ef3967ddd5268309d77c6f6325d76cec3c1b0c239\" data-snap-from=\"%7B%22from%22%3A%22x%22%2C%22url%22%3A%22https%3A%2F%2Fx.com%2FAMD%2Fstatus%2F2128920187894444453%22%2C%22qualityMode%22%3A%22auto%22%2C%22link%22%3A%22https%3A%2F%2Fx.com%2FAMD%2Fstatus%2F2128920187894444453%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"8f56\" class=\"no-alt-img\"></p><p data-vmark=\"b816\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b39a0897-ee51-4670-8b3d-cc6dbd258f7a.jpg\" w=\"1116\" h=\"1433\" data-mpos=\"2,2\" data-weibo=\"2\"  data-vmark=\"f15f\" class=\"no-alt-img\"></p><p data-vmark=\"6033\">该园区此前已规划四座晶圆厂，首座工厂于 2024 年开始生产美国境内最先进的 AI 芯片。新增的第五座工厂将进一步扩大先进制程产能，园区还将建设至少两座先进封装厂，以补足芯片制造后的封装环节。</p><p data-vmark=\"82f9\">台积电首席执行官魏哲家表示，亚利桑那园区预计创造 1.8 万个直接就业岗位，并在当地带动约 2 万个间接就业岗位。魏哲家调侃表示，当前 AI 芯片需求紧张，公司晶圆产能有限，已无法再向客户分配更多晶圆。</p>",
+      "url": "https://www.ithome.com/1/037/358.htm",
+      "link": "https://www.ithome.com/1/037/358.htm",
+      "pubDate": "Sat, 05 Dec 2026 01:25:12 GMT",
+      "isoDate": "2026-12-05T01:25:12.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "tagScore": 23,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "foundry"
+        }
+      ]
+    },
+    {
+      "title": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器",
+      "description": "IT之家 12 月 5 日消息，科技媒体 Android Headline 昨日（12 月 4 日）发布博文，报道称高通有望在明年 3 月召开的世界移动通信大会（MWC 2027）上，面向手机和平板电脑推出专用 AI 协处理器。\nIT之家援引博文介绍，在瑞银全球科技与人工智能大会上，高通首席执行官克里斯蒂亚诺 · 阿蒙（Cristiano Amon）表示，公司希望到 2028 年，手机可在本地运行 1000 亿参数规模的 AI 模型，并实现全天候电池续航。\n而这颗专用 AI 协处理器就是为了该目标而构建，主要作为辅助计算单元，专门承接繁重的 AI 运算任务。高通将采用高带宽计算技术，此外为了缩短数据传输路径、提升响应速度、降低延迟和功耗，处理核心部署会更靠近内存。\n阿蒙指出，本地 AI 芯片不会完全取代云端 AI，但可让手机在离线状态下处理更复杂的后台任务，例如运行 AI 智能体、执行多步骤工作流等。这意味着未来手机有望承担部分目前需要桌面设备或云端服务才能完成的 AI 任务。",
+      "content": "<p data-vmark=\"1201\">IT之家 12 月 5 日消息，科技媒体 Android Headline 昨日（12 月 4 日）发布博文，报道称高通有望在明年 3 月召开的世界移动通信大会（MWC 2027）上，面向手机和平板电脑推出专用 AI 协处理器。</p><p data-vmark=\"898b\">IT之家援引博文介绍，在瑞银全球科技与人工智能大会上，高通首席执行官克里斯蒂亚诺 · 阿蒙（Cristiano Amon）表示，公司希望到 2028 年，<strong>手机可在本地运行 1000 亿参数规模的 AI 模型，并实现全天候电池续航。</strong></p><p data-vmark=\"9d5a\">而这颗专用 AI 协处理器就是为了该目标而构建，主要作为辅助计算单元，专门承接繁重的 AI 运算任务。高通将采用高带宽计算技术，此外为了缩短数据传输路径、提升响应速度、降低延迟和功耗，处理核心部署会更靠近内存。</p><p data-vmark=\"dbf1\">阿蒙指出，本地 AI 芯片不会完全取代云端 AI，但可让手机在离线状态下处理更复杂的后台任务，例如运行 AI 智能体、执行多步骤工作流等。这意味着未来手机有望承担部分目前需要桌面设备或云端服务才能完成的 AI 任务。</p>",
+      "url": "https://www.ithome.com/1/037/356.htm",
+      "link": "https://www.ithome.com/1/037/356.htm",
+      "pubDate": "Sat, 05 Dec 2026 01:10:45 GMT",
+      "isoDate": "2026-12-05T01:10:45.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "tagScore": 13,
+      "crossTags": []
+    },
+    {
+      "title": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感",
+      "description": "IT之家 12 月 5 日消息，科技媒体 smartprix 昨日（12 月 4 日）发布博文，报道称 iQOO 16s 手机将引入名为“Vector”（矢量）的全新设计语言，关键词是精准、细节与独特性。\n\n根据曝光的渲染图，iQOO 16s 手机采用浅银色机身，背部布满几何图案，摄像头模组位于左上角。\n\n工艺方面，iQOO 16s 手机为了提升耐用性，背板采用一整块冷雕玻璃，历经 33 道精密切割和抛光工序，形成无缝 3D 玻璃结构。玻璃下方的被动式流光层通过丝网印刷露出蓝色 PET 薄膜，视角变化时光效随之流转。三角形马赛克图案由光刻技术制成，包含数千个微米级三维三角形结构，呈现钛金属质感。IT之家附上相关截图如下：\n\n配置方面，据爆料，该机或搭载骁龙 8s Gen 4，配备 6.59 英寸 1.5K AMOLED 屏幕，刷新率 144Hz，峰值亮度 5,000 尼特。后置为 5,000 万像素主摄、5,000 万像素 3 倍潜望长焦和 800 万像素超广角，电池容量 7650mAh，支持 90W 快充。\n\n发布日期方面，iQOO 16s 手机将于 12 月 8 日在马来西亚首发。",
+      "content": "<p data-vmark=\"a2f5\">IT之家 12 月 5 日消息，科技媒体 smartprix 昨日（12 月 4 日）发布博文，<strong>报道称 iQOO 16s 手机将引入名为“Vector”（矢量）的全新设计语言，关键词是精准、细节与独特性。</strong></p><p style=\"text-align: center;\" data-vmark=\"69ec\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/95098b55-9492-4ff0-b080-b543ce9518f2.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"648\" data-weibo=\"0\" data-vmark=\"e922\" class=\"no-alt-img\"></p><p data-vmark=\"1b14\">根据曝光的渲染图，iQOO 16s 手机采用浅银色机身，背部布满几何图案，摄像头模组位于左上角。</p><p style=\"text-align: center;\" data-vmark=\"d161\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/848a478c-bef9-4b03-bd8a-9e0e513e1270.png?x-bce-process=image/format,f_auto\" w=\"728\" h=\"728\" data-weibo=\"1\" data-vmark=\"53a6\" class=\"no-alt-img\"></p><p data-vmark=\"59d9\">工艺方面，iQOO 16s 手机为了提升耐用性，<strong>背板采用一整块冷雕玻璃，历经 33 道精密切割和抛光工序，形成无缝 3D 玻璃结构。</strong>玻璃下方的被动式流光层通过丝网印刷露出蓝色 PET 薄膜，视角变化时光效随之流转。三角形马赛克图案由光刻技术制成，包含数千个微米级三维三角形结构，呈现钛金属质感。IT之家附上相关截图如下：</p><p style=\"text-align: center;\" data-vmark=\"d515\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d59bbb76-f633-44d0-a853-d1204c961ada.png?x-bce-process=image/format,f_auto\" w=\"728\" h=\"728\" data-weibo=\"2\" data-vmark=\"53a3\" class=\"no-alt-img\"></p><p data-vmark=\"4666\">配置方面，据爆料，该机或搭载骁龙 8s Gen 4，配备 6.59 英寸 1.5K AMOLED 屏幕，刷新率 144Hz，峰值亮度 5,000 尼特。后置为 5,000 万像素主摄、5,000 万像素 3 倍潜望长焦和 800 万像素超广角，电池容量 7650mAh，支持 90W 快充。</p><p style=\"text-align: center;\" data-vmark=\"5a51\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9baf3a8a-8af9-4a99-baa3-bcecdc18a292.png?x-bce-process=image/format,f_auto\" w=\"728\" h=\"728\" data-weibo=\"3\" data-vmark=\"8a39\" class=\"no-alt-img\"></p><p data-vmark=\"5611\">发布日期方面，iQOO 16s 手机将于 12 月 8 日在马来西亚首发。</p>",
+      "url": "https://www.ithome.com/1/037/332.htm",
+      "link": "https://www.ithome.com/1/037/332.htm",
+      "pubDate": "Fri, 04 Dec 2026 23:24:39 GMT",
+      "isoDate": "2026-12-04T23:24:39.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "tagScore": 9,
       "crossTags": []
     },
     {
@@ -40,22 +99,22 @@
       "crossTags": []
     },
     {
-      "title": "SK 海力士放弃 450 亿美元 Solidigm 纽约建厂计划，美国出口许可谈判陷入僵局",
-      "description": "IT之家 12 月 4 日消息，据路透社刚刚报道，SK 海力士（SK hynix）旗下 Solidigm 美国子公司已放弃在纽约州北部建设 NAND 闪存芯片工厂的计划。\n纽约州州长凯西 · 霍楚尔（Kathy Hochul）的发言人也证实了该公司撤回投资计划。发言人表示，Solidigm 决定不再考虑扩大其在纽约州的业务，州政府对此感到失望，但尊重公司的决定。\n该发言人还表示，令人遗憾的是，特朗普政府未能为这项投资提供必要支持，而项目原本有望创造数千个高薪工作岗位。\n根据路透社 11 月 3 日的报道，Solidigm 原计划在纽约州马西市（Marcy）建设两座 NAND 闪存芯片工厂，初期投资规模约为 450 亿美元（IT之家注：现汇率约合 3,003.07 亿元人民币），未来投资总额可能达到 1,000 亿美元（现汇率约合 6,673.5 亿元人民币）。\n此次投资计划搁置与美国对华半导体设备出口限制有关。一名知情人士表示，NAND 市场增长放缓，以及公司与美国政府围绕向中国出口芯片制造设备的谈判陷入停滞，共同促使 Solidigm 作出这一决定。\nSK 海力士此前希望获得美国出口许可，以便向其大连工厂引进更多芯片制造设备（指光刻机），并计划利用大连工厂生产和销售 NAND 芯片获得的收入，为美国新工厂提供资金支持。不过，截至 12 月 4 日，相关设备出口许可仍未获批。\n路透社 11 月的报道指出，美国商务部尚未批准 SK 海力士所申请的相关许可，使公司扩大大连工厂生产能力的计划受到阻碍，也进一步影响了其在美国建设新存储芯片工厂的安排。\nSK 海力士此前还面临特朗普政府要求外国芯片制造商扩大美国本土制造业务的压力，否则可能面临关税措施。此次 Solidigm 撤回纽约州工厂计划，也使这项原本规模达数百亿美元的半导体制造投资无法按原计划推进。截至发稿，SK 海力士尚未对此事作出回应。\n相关阅读：\n\n《消息称 SK 海力士大连 NAND 闪存二厂重启建设，将令当地产能提高五成》\n\n《消息称 SK 海力士计划重启大连二厂扩建工程，将生产 238 层 NAND 闪存芯片》\n\n《SK 海力士拟在美新建 NAND 工厂，换取为中国工厂引进更多美国设备的机会》",
-      "content": "<p data-vmark=\"0f82\">IT之家 12 月 4 日消息，据路透社刚刚报道，SK 海力士（SK hynix）旗下 Solidigm 美国子公司已放弃在纽约州北部建设 NAND 闪存芯片工厂的计划。</p><p data-vmark=\"5fde\">纽约州州长凯西 · 霍楚尔（Kathy Hochul）的发言人也证实了该公司撤回投资计划。发言人表示，Solidigm 决定不再考虑扩大其在纽约州的业务，州政府对此感到失望，但尊重公司的决定。</p><p data-vmark=\"e99c\">该发言人还表示，令人遗憾的是，特朗普政府未能为这项投资提供必要支持，而项目原本有望创造数千个高薪工作岗位。</p><p data-vmark=\"e71a\">根据路透社 11 月 3 日的报道，Solidigm 原计划在纽约州马西市（Marcy）建设两座 NAND 闪存芯片工厂，初期投资规模约为 450 亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 3,003.07 亿元人民币）</span>，未来投资总额可能达到 1,000 亿美元<span class=\"exch-money-value \">（现汇率约合 6,673.5 亿元人民币）</span>。</p><p data-vmark=\"fc7c\">此次投资计划搁置与美国对华半导体设备出口限制有关。一名知情人士表示，NAND 市场增长放缓，以及公司与美国政府围绕向中国出口芯片制造设备的谈判陷入停滞，共同促使 Solidigm 作出这一决定。</p><p data-vmark=\"1752\">SK 海力士此前希望获得美国出口许可，以便向其大连工厂引进更多芯片制造设备（指光刻机），并计划利用大连工厂生产和销售 NAND 芯片获得的收入，为美国新工厂提供资金支持。不过，截至 12 月 4 日，相关设备出口许可仍未获批。</p><p data-vmark=\"28c9\">路透社 11 月的报道指出，美国商务部尚未批准 SK 海力士所申请的相关许可，使公司扩大大连工厂生产能力的计划受到阻碍，也进一步影响了其在美国建设新存储芯片工厂的安排。</p><p data-vmark=\"3a8f\">SK 海力士此前还面临特朗普政府要求外国芯片制造商扩大美国本土制造业务的压力，否则可能面临关税措施。此次 Solidigm 撤回纽约州工厂计划，也使这项原本规模达数百亿美元的半导体制造投资无法按原计划推进。截至发稿，SK 海力士尚未对此事作出回应。</p><p data-vmark=\"e675\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"90ba\">《<a target=\"_blank\" href=\"https://www.ithome.com/0/988/485.htm\">消息称 SK 海力士大连 NAND 闪存二厂重启建设，将令当地产能提高五成</a>》</p></li><li><p data-vmark=\"adfe\">《<a target=\"_blank\" href=\"https://www.ithome.com/0/975/210.htm\">消息称 SK 海力士计划重启大连二厂扩建工程，将生产 238 层 NAND 闪存芯片</a>》</p></li><li><p data-vmark=\"fd95\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/013/669.htm\">SK 海力士拟在美新建 NAND 工厂，换取为中国工厂引进更多美国设备的机会</a>》</p></li></ul>",
-      "url": "https://www.ithome.com/1/037/280.htm",
-      "link": "https://www.ithome.com/1/037/280.htm",
-      "pubDate": "Fri, 04 Dec 2026 13:33:32 GMT",
-      "isoDate": "2026-12-04T13:33:32.000Z",
-      "author": "",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "sourceGroup": "tech",
-      "fetchStrategy": "rss",
+      "title": "英伟达延迟提交季度财报10-Q文件，股价跌超7%",
+      "description": "美股12月4日收盘，英伟达（NVDA.O）跌7.81%，市值一夜蒸发超2800亿美元。消息面上，英伟达已于当地时间11月17日公布截至2026年10月25日的2027财年第三季度报告，但该公司宣布延迟提交该季度10-Q报告。\n\n英伟达称，董事会此前启动了独立调查，调查还在进行中，与CEO黄仁勋违反英伟达政策的事项有关，涉及黄仁勋与员工的关系，此外，还在调查前全球现场运营执行副总裁阿贾伊·普里（Ajay K.Puri）违反英伟达政策的事项。阿贾伊·普里与超微电脑前销售负责人存在关联关系。\n此前黄仁勋曾承认与公司医疗业务副总裁金伯利·鲍威尔（Kimberly Powell）有婚外情，做空机构浑水则质疑贾伊·普里与超微电脑相关负责人之间存在关联。英伟达还称，相关调查正在审查是否存在违反出口管制规则的情况。\n英伟达表示，公司发现财务报告内部控制（ICFR）方面存在重大缺陷。例如，未设计并维持有效的控制环境，因为高级管理层未能树立适当的基调。此外，高级管理层未按照英伟达《行为准则》和《利益冲突政策》的要求报告其关联关系。因此，英伟达认为公司未设计并维护有效的控制措施，以确保公司内部适当沟通信息。\n此外，英伟达提到附加审查事项，包括正在评估海外部分地区受控产品出货是否符合美国规则和法规，并根据美国国会委员会最近的听证会重新评估和审查其披露内容。因此，英伟达需要额外时间来完成季度财季表格10-Q的编制工作，计划在延长期内提交10-Q。\n虽然黄仁勋在辞职11天后回归英伟达担任CEO，但市场担忧英伟达仍面临审查。而英伟达的说明，表明了目前该公司可能受到审查的方向。本周黄仁勋参加美国众议院闭门问询和参议院银行委员会的公开听证会后，英伟达管理层动荡风波的余波也还未完全散去。\n在当地时间12月3日的公开听证会上，参议员就多个问题向黄仁勋施压。据新华社报道，黄仁勋在听证会上表示，英伟达在贸易合规方面进行了大量投入，有专门团队聚焦于美国政府的出口管制政策。被参议员质疑他辞职又复职的合法性时，黄仁勋说，过去一个月所汲取的教训，让他成为一名比丑闻爆发前更好的英伟达领导者。\n在预测市场平台Polymarket上，对黄仁勋辞任英伟达CEO的概率预测走高。北京时间12月3日午间，该平台预测黄仁勋于今年12月底、明年3月底、明年6月底和明年12月底辞职的概率分别为4.6%、17%、21%和28%，到北京时间12月4日晚间，概率预测变成9.7%、28%、35%和40%。而到北京时间12月5日上午，上述概率预测进一步上升至17.8%、37%、44%和52%。\n外界也关注美国总统特朗普的表态。特朗普曾于当地时间12月1日表示，若黄仁勋被问询后一切正常，应该让其回到工作中去，并在谈到此前介入英伟达管理层风波时表示，这“阻止了市场崩盘”。不过，有消息称，特朗普随后又向媒体表示，当出现新信息时，他保留撤回对黄仁勋的支持的权利。\n英伟达的市值高点是在今年10月，曾达5.76万亿美元。12月4日收盘，英伟达市值为3.35万亿美元，距离市值高点蒸发超2万亿美元。",
+      "content": "<p>美股12月4日收盘，英伟达（NVDA.O）跌7.81%，市值一夜蒸发超2800亿美元。消息面上，英伟达已于当地时间11月17日公布截至2026年10月25日的2027财年第三季度报告，但该公司宣布延迟提交该季度10-Q报告。</p>\n\n<p><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/6163b73495763d164881515482e06aa1.jpg\" style=\"width: 300px; height: 335px;\" referrerpolicy=\"no-referrer\"></p>\n\n<p>英伟达称，董事会此前启动了独立调查，调查还在进行中，与CEO黄仁勋违反英伟达政策的事项有关，涉及黄仁勋与员工的关系，此外，还在调查前全球现场运营执行副总裁阿贾伊·普里（Ajay K.Puri）违反英伟达政策的事项。阿贾伊·普里与超微电脑前销售负责人存在关联关系。</p>\n\n<p>此前黄仁勋曾承认与公司医疗业务副总裁金伯利·鲍威尔（Kimberly Powell）有婚外情，做空机构浑水则质疑贾伊·普里与超微电脑相关负责人之间存在关联。英伟达还称，相关调查正在审查是否存在违反出口管制规则的情况。</p>\n\n<p>英伟达表示，公司发现财务报告内部控制（ICFR）方面存在重大缺陷。例如，未设计并维持有效的控制环境，因为高级管理层未能树立适当的基调。此外，高级管理层未按照英伟达《行为准则》和《利益冲突政策》的要求报告其关联关系。因此，英伟达认为公司未设计并维护有效的控制措施，以确保公司内部适当沟通信息。</p>\n\n<p>此外，英伟达提到附加审查事项，包括正在评估海外部分地区受控产品出货是否符合美国规则和法规，并根据美国国会委员会最近的听证会重新评估和审查其披露内容。因此，英伟达需要额外时间来完成季度财季表格10-Q的编制工作，计划在延长期内提交10-Q。</p>\n\n<p>虽然黄仁勋在辞职11天后回归英伟达担任CEO，但市场担忧英伟达仍面临审查。而英伟达的说明，表明了目前该公司可能受到审查的方向。本周黄仁勋参加美国众议院闭门问询和参议院银行委员会的公开听证会后，英伟达管理层动荡风波的余波也还未完全散去。</p>\n\n<p>在当地时间12月3日的公开听证会上，参议员就多个问题向黄仁勋施压。据新华社报道，黄仁勋在听证会上表示，英伟达在贸易合规方面进行了大量投入，有专门团队聚焦于美国政府的出口管制政策。被参议员质疑他辞职又复职的合法性时，黄仁勋说，过去一个月所汲取的教训，让他成为一名比丑闻爆发前更好的英伟达领导者。</p>\n\n<p>在预测市场平台Polymarket上，对黄仁勋辞任英伟达CEO的概率预测走高。北京时间12月3日午间，该平台预测黄仁勋于今年12月底、明年3月底、明年6月底和明年12月底辞职的概率分别为4.6%、17%、21%和28%，到北京时间12月4日晚间，概率预测变成9.7%、28%、35%和40%。而到北京时间12月5日上午，上述概率预测进一步上升至17.8%、37%、44%和52%。</p>\n\n<p>外界也关注美国总统特朗普的表态。特朗普曾于当地时间12月1日表示，若黄仁勋被问询后一切正常，应该让其回到工作中去，并在谈到此前介入英伟达管理层风波时表示，这“阻止了市场崩盘”。不过，有消息称，特朗普随后又向媒体表示，当出现新信息时，他保留撤回对黄仁勋的支持的权利。</p>\n\n<p>英伟达的市值高点是在今年10月，曾达5.76万亿美元。12月4日收盘，英伟达市值为3.35万亿美元，距离市值高点蒸发超2万亿美元。</p>\n",
+      "url": "https://www.yicai.com/news/103469292.html",
+      "link": "https://www.yicai.com/news/103469292.html",
+      "pubDate": "Sat, 05 Dec 2026 01:39:48 GMT",
+      "isoDate": "2026-12-05T01:39:48.000Z",
+      "author": "郑栩彤",
+      "sourceId": "yicai",
+      "sourceName": "第一财经",
+      "sourceGroup": "finance",
+      "fetchStrategy": "rsshub",
       "geopoliticalBypass": true,
       "section": "macro-environment",
-      "subCategory": "supply-chain",
-      "tagScore": 8,
+      "subCategory": "market-performance",
+      "tagScore": 18,
       "crossTags": []
     }
   ]
