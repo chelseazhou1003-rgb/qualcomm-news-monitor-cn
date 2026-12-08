@@ -1,27 +1,8 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T06:01:31.447Z",
+  "generatedAt": "2026-12-08T16:37:50.834Z",
   "section": "growth-areas",
   "sectionTitle": "增长领域",
-  "count": 1,
-  "articles": [
-    {
-      "title": "夏普 Poketomo 口袋同萌聊天陪伴 AI 机器人上新，拥有“傲娇嘴硬”个性",
-      "description": "IT之家 12 月 7 日消息，Sharp（夏普）此前在 2025 年的时候推出了狐獴造型的 Poketomo 口袋同萌聊天陪伴 AI 机器人，首发款式 Mia 拥有“天真烂漫”的“个性”。\n而在本月 5 日，夏普正式发售了 Poketomo 第二弹。新的 Armi 款不仅在造型上有所调整，“个性”也是差异化的“傲娇嘴硬”，表达更为直截了当。\n\n夏普还同步推送了多个 Poketomo 间自动聊天的功能，并优化了音量调整的反应速度。\n\nIT之家了解到，Poketomo 高度约 124mm，质量约 194g；配备高通骁龙 662 平台，搭载 3GB 内存、32GB 存储；集成 1100mAh 电池；支持 Wi-Fi 5、蓝牙 5.0 连接；提供 5MP 摄像头、GPS、麦克风、扬声器。",
-      "content": "<p data-vmark=\"6180\">IT之家 12 月 7 日消息，Sharp（夏普）此前在 2025 年的时候推出了狐獴造型的 Poketomo 口袋同萌聊天陪伴 AI 机器人，首发款式 Mia 拥有“天真烂漫”的“个性”。</p><p data-vmark=\"b8b0\">而在本月 5 日，夏普正式发售了 Poketomo 第二弹。新的 Armi 款不仅<strong>在造型上有所调整</strong>，“个性”也是差异化的“傲娇嘴硬”，<strong>表达更为直截了当</strong>。</p><p style=\"text-align: center;\" data-vmark=\"9c15\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1d432295-649d-462f-a594-52784d085b67.jpg\" w=\"1440\" h=\"1080\" data-weibo=\"0\" class=\"nowebp no-alt-img\"  data-vmark=\"dbd3\"></p><p data-vmark=\"1aa7\">夏普还同步推送了<strong>多个 Poketomo 间自动聊天</strong>的功能，并优化了音量调整的反应速度。</p><p style=\"text-align: center;\" data-vmark=\"0ce3\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/68b68218-946b-4e95-a8e5-1e5c563fc8cf.jpg\" w=\"1080\" h=\"1080\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"974f\"></p><p data-vmark=\"691b\">IT之家了解到，Poketomo 高度约 124mm，质量约 194g；配备高通骁龙 662 平台，搭载 3GB 内存、32GB 存储；集成 1100mAh 电池；支持 Wi-Fi 5、蓝牙 5.0 连接；提供 5MP 摄像头、GPS、麦克风、扬声器。</p>",
-      "url": "https://www.ithome.com/1/038/252.htm",
-      "link": "https://www.ithome.com/1/038/252.htm",
-      "pubDate": "Mon, 07 Dec 2026 11:30:51 GMT",
-      "isoDate": "2026-12-07T11:30:51.000Z",
-      "author": "",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "sourceGroup": "tech",
-      "fetchStrategy": "rss",
-      "section": "growth-areas",
-      "subCategory": "embodied-ai-robotics",
-      "tagScore": 3,
-      "crossTags": []
-    }
-  ]
+  "count": 0,
+  "articles": []
 }
