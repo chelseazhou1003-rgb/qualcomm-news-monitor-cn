@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T05:46:02.199Z",
+  "count": 4,
+  "articles": [
+    {
+      "title": "《异环》移动端将实装高通骁龙 Lumen 实时全局光照技术：1.6 版本 12 月 17 日上线，iQOO 16 与 Pad Ultra 首发",
+      "description": "IT之家 12 月 9 日消息，在今日举行的《异环》1.6 版本前瞻节目上，官方宣布移动端 Lumen 实时全局光照将于 12 月 17 日随 1.6 版本“绯愿的终幕曲”正式在高通骁龙平台实装。\niQOO 官方随后发文，宣布 iQOO 16 与 iQOO Pad Ultra 将独家首发支持这一特性。\n\nLumen 是虚幻引擎 5 面向 PC 与主机的高端全局光照系统，能让光线在物体表面实时反射、传播并随场景变化响应，是消除画面“布景感”的关键渲染能力。\niQOO 16 与 iQOO Pad Ultra 共同搭载了第六代骁龙 8 超级至尊版，以及 iQOO 自研电竞芯片 Q4。\n据 iQOO 介绍，Q4 采用三核架构，渲染核、光追核与 AI 核均完成迭代，官方称其为支持“全场景光线追踪 + 游戏超分 + 游戏超帧”三位一体的独立显示芯片。iQOO 在 9 月的技术沟通会上曾披露，基于 Q4 的 Mobile Lumen 预研方案，单帧功耗增量约为原生 PC 管线 Lumen 的三分之一。\n高通介绍称，虚幻引擎 5.8 引入的 Lumen Lite 在保留全局光照效果的同时，性能约为高质量模式的两倍。骁龙游戏工作室进一步针对 Adreno GPU 定制了移动端延迟渲染器上的 Lumen 运行方案，并在半精度计算、管线效率与距离场更新等环节做了针对性调整。高通在 10 月的 Unreal Fest Shanghai 2026 上给出的数据是：在第六代骁龙 8 超级至尊版上，Lumen 可在维持 60FPS 的同时将功耗控制在 5W 以内。\n\n除了 Lumen 视效外，《异环》1.6 版本本身也带来了规模不小的内容更新，包括两位新角色，以及随新角色上线的限定棋盘、时装。\n《异环》1.6 版本上半卡池为新角色妮夏（火属性），下半期为绘莉（咒属性），二者均属“下三环”体系。妮夏的特色是借助长发在楼宇间摆荡穿梭，兼顾跑图与战斗。\n1.6 版本同步新增 Offline 房车、奇迹花车、新越 SW01 RS 三款载具，大世界交互物品“星诞树”与意象竞逐、昔日旧影、鬼外之境等玩法一并上线。\n\nIT之家附《异环》1.6 版本前瞻直播兑换码：\n\nCRAZYPUKALAND\n\nRVRomance\n\nFINALE1217",
+      "content": "<p data-vmark=\"5144\">IT之家 12 月 9 日消息，在今日举行的《异环》1.6 版本前瞻节目上，官方宣布移动端 Lumen 实时全局光照将于 12 月 17 日随 1.6 版本“绯愿的终幕曲”正式在高通骁龙平台实装。</p><p data-vmark=\"67c5\">iQOO 官方随后发文，宣布 <span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/09/30/25fefbf0-6085-4e28-af0e-f7b3ff6611bd.png?x-bce-process=image/format,f_auto\" data-topic-id=\"68330\">iQOO 16</span> 与 <span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/10/14/e2ce6c9e-f773-4cde-9f76-bb631b5c7c9b.png?x-bce-process=image/format,f_auto\" data-topic-id=\"67979\">iQOO Pad Ultra</span> 将独家首发支持这一特性。</p><p data-vmark=\"1fbd\" style=\"text-align: center;\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV13DkZzkEDD&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\" data-subs=\"[{&quot;label&quot;:&quot;中文&quot;,&quot;language&quot;:&quot;zh&quot;,&quot;default&quot;:true,&quot;src&quot;:&quot;2026-12/79b4ff44-09e6-466b-8869-ca5c45097398-b&quot;}]\"></iframe></p><p data-vmark=\"7f84\">Lumen 是虚幻引擎 5 面向 PC 与主机的高端全局光照系统，能让光线在物体表面实时反射、传播并随场景变化响应，是消除画面“布景感”的关键渲染能力。</p><p data-vmark=\"6a16\">iQOO 16 与 iQOO Pad Ultra 共同搭载了第六代骁龙 8 超级至尊版，以及 iQOO 自研电竞芯片 Q4。</p><p data-vmark=\"fecb\">据 iQOO 介绍，Q4 采用三核架构，渲染核、光追核与 AI 核均完成迭代，官方称其为支持“全场景光线追踪 + 游戏超分 + 游戏超帧”三位一体的独立显示芯片。iQOO 在 9 月的技术沟通会上曾披露，基于 Q4 的 Mobile Lumen 预研方案，单帧功耗增量约为原生 PC 管线 Lumen 的三分之一。</p><p data-vmark=\"c4e5\">高通介绍称，虚幻引擎 5.8 引入的 Lumen Lite 在保留全局光照效果的同时，性能约为高质量模式的两倍。骁龙游戏工作室进一步针对 Adreno GPU 定制了移动端延迟渲染器上的 Lumen 运行方案，并在半精度计算、管线效率与距离场更新等环节做了针对性调整。高通在 10 月的 Unreal Fest Shanghai 2026 上给出的数据是：在第六代骁龙 8 超级至尊版上，Lumen 可在维持 60FPS 的同时将功耗控制在 5W 以内。</p><p data-vmark=\"8576\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9e8674cd-036c-4a4a-917a-9e4bbd76be02.png\" w=\"1440\" h=\"1920\" data-weibo=\"0\" data-vmark=\"df22\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"8dbb\">除了 Lumen 视效外，《异环》1.6 版本本身也带来了规模不小的内容更新，包括两位新角色，以及随新角色上线的限定棋盘、时装。</p><p data-vmark=\"bf78\">《异环》1.6 版本上半卡池为新角色妮夏（火属性），下半期为绘莉（咒属性），二者均属“下三环”体系。妮夏的特色是借助长发在楼宇间摆荡穿梭，兼顾跑图与战斗。</p><p data-vmark=\"3183\">1.6 版本同步新增 Offline 房车、奇迹花车、新越 SW01 RS 三款载具，大世界交互物品“星诞树”与意象竞逐、昔日旧影、鬼外之境等玩法一并上线。</p><p data-vmark=\"cdbb\" style=\"text-align: center;\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV13DkZzkE2w&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\" data-subs=\"[{&quot;label&quot;:&quot;中文&quot;,&quot;language&quot;:&quot;zh&quot;,&quot;default&quot;:true,&quot;src&quot;:&quot;2026-12/604524b4-e1e0-4e89-b37c-9c64e4cfa3c8-b&quot;}]\"></iframe></p><p data-vmark=\"55e2\">IT之家附《异环》1.6 版本前瞻直播兑换码：</p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"682a\">CRAZYPUKALAND</p></li><li><p data-vmark=\"bdb3\">RVRomance</p></li><li><p data-vmark=\"10dd\">FINALE1217</p></li></ul><p data-vmark=\"0d32\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f02c6417-d388-4006-8b5f-6c3c5ed7c589.png\" w=\"750\" h=\"6540\" data-weibo=\"1\" data-vmark=\"76c8\" class=\"nowebp no-alt-img\"></p>",
+      "url": "https://www.ithome.com/1/039/547.htm",
+      "link": "https://www.ithome.com/1/039/547.htm",
+      "pubDate": "Wed, 09 Dec 2026 15:42:16 GMT",
+      "isoDate": "2026-12-09T15:42:16.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "tagScore": 13,
+      "crossTags": []
+    },
+    {
+      "title": "中国科学院报告研判 123 个科学研究前沿：AI 成为贯穿性主题",
+      "description": "IT之家 12 月 9 日消息，据新华社，《2026 研究前沿》与《2026 研究前沿热度指数》今日在京发布。该报告由中国科学院科技战略咨询研究院、中国科学院文献情报中心与科睿唯安联合完成，今年是双方连续第 13 年合作发布该系列报告。\n报告从科睿唯安 ESI 数据库的 14337 个研究前沿中，遴选出 110 个热点前沿与 13 个新兴前沿，合计 123 个，覆盖 11 个大学科领域，整体呈现出人工智能赋能科学研究、健康领域精准化、能源领域绿色化、观测设施大型化以及治理方式计算化等特点。\n具体来看，报告覆盖农业科学、植物学和动物学，生态与环境科学，地球科学，临床医学，生物科学，化学与材料科学，物理学，天文学与天体物理学，数学，信息科学，以及经济学、心理学及其他社会科学等 11 个领域。\n根据中国科学院科技战略咨询研究院此前公布的报告介绍，《2026 研究前沿》以文献计量学中的共被引分析方法为基础，对科睿唯安基本科学指标数据库（ESI）中的 14337 个研究前沿进行分析，从中遴选热点前沿和新兴前沿，并评估中国、美国、英国、德国、法国和日本等国家在相关领域的贡献及潜在发展水平。\nAI 是这份报告最突出的线索。科睿唯安在发布材料中将 AI 描述为贯穿科学研究各领域的“定义性主题”，其影响已从计算机学科外溢至农业、医学、材料与环境科学。在具体前沿中，蛋白质语言模型、神经算子学习，以及 AI 安全与治理被列为 AI 与计算方向的代表性进展；空间与地球科学领域出现了 AI 赋能的预报系统；农业领域则涉及基于机器学习的作物基因组预测和 AI 驱动的农业管理系统。\n健康与生命科学的前沿同样密集。个性化癌症疫苗、CAR-T 与 CAR-NK 细胞疗法、针对神经疾病的干细胞治疗、长效 HIV 预防药物以及下一代心血管介入技术，构成了精准医疗方向的主要活跃点。环境领域则聚焦人体组织中的微塑料、生物多样性保护基因组学、塑料废弃物升级回收与生态系统韧性。\n《2026 研究前沿热度指数》在 123 个前沿的基础上，评估了中美英德等国家的研究活跃程度。综合 11 个学科领域，全球基础研究前沿活动呈现中美“双中心”格局：美国蝉联榜首，中国位居第二，两国包揽全部领域的第一名，且中美差距持续缩小。\n分领域看，美国在 6 个领域热度指数领先，中国在 5 个领域排名第一，分别是农业科学、植物学和动物学，生态与环境科学，地球科学，化学与材料科学，以及信息科学（研究前沿指通过共被引分析识别出的、一组高频被引且相互关联的核心论文所代表的活跃研究方向）。中国在生物科学、物理学、数学以及经济学、心理学及其他社会科学领域排名第二，临床医学列第六，天文学与天体物理学列第十。\nIT之家注：该系列报告由中国科学院科技战略咨询研究院、中国科学院文献情报中心与科睿唯安联合发布，自 2014 年首次发布以来已连续 12 年推出，研究方法持续优化，报告内容不断丰富。",
+      "content": "<p data-vmark=\"6c29\">IT之家 12 月 9 日消息，据新华社，《2026 研究前沿》与《2026 研究前沿热度指数》今日在京发布。该报告由中国科学院科技战略咨询研究院、中国科学院文献情报中心与科睿唯安联合完成，今年是双方连续第 13 年合作发布该系列报告。</p><p data-vmark=\"bb1f\">报告从科睿唯安 ESI 数据库的 14337 个研究前沿中，遴选出 110 个热点前沿与 13 个新兴前沿，合计 123 个，覆盖 11 个大学科领域，整体呈现出人工智能赋能科学研究、健康领域精准化、能源领域绿色化、观测设施大型化以及治理方式计算化等特点。</p><p data-vmark=\"a477\">具体来看，报告覆盖农业科学、植物学和动物学，生态与环境科学，地球科学，临床医学，生物科学，化学与材料科学，物理学，天文学与天体物理学，数学，信息科学，以及经济学、心理学及其他社会科学等 11 个领域。</p><p data-vmark=\"e4f3\">根据中国科学院科技战略咨询研究院此前公布的报告介绍，《2026 研究前沿》以文献计量学中的共被引分析方法为基础，对科睿唯安基本科学指标数据库（ESI）中的 14337 个研究前沿进行分析，从中遴选热点前沿和新兴前沿，并评估中国、美国、英国、德国、法国和日本等国家在相关领域的贡献及潜在发展水平。</p><p data-vmark=\"1e04\">AI 是这份报告最突出的线索。科睿唯安在发布材料中将 AI 描述为贯穿科学研究各领域的“定义性主题”，其影响已从计算机学科外溢至农业、医学、材料与环境科学。在具体前沿中，蛋白质语言模型、神经算子学习，以及 AI 安全与治理被列为 AI 与计算方向的代表性进展；空间与地球科学领域出现了 AI 赋能的预报系统；农业领域则涉及基于机器学习的作物基因组预测和 AI 驱动的农业管理系统。</p><p data-vmark=\"960f\">健康与生命科学的前沿同样密集。个性化癌症疫苗、CAR-T 与 CAR-NK 细胞疗法、针对神经疾病的干细胞治疗、长效 HIV 预防药物以及下一代心血管介入技术，构成了精准医疗方向的主要活跃点。环境领域则聚焦人体组织中的微塑料、生物多样性保护基因组学、塑料废弃物升级回收与生态系统韧性。</p><p data-vmark=\"180c\">《2026 研究前沿热度指数》在 123 个前沿的基础上，评估了中美英德等国家的研究活跃程度。综合 11 个学科领域，全球基础研究前沿活动呈现中美“双中心”格局：美国蝉联榜首，中国位居第二，两国包揽全部领域的第一名，且中美差距持续缩小。</p><p data-vmark=\"07fd\">分领域看，美国在 6 个领域热度指数领先，中国在 5 个领域排名第一，分别是农业科学、植物学和动物学，生态与环境科学，地球科学，化学与材料科学，以及信息科学（研究前沿指通过共被引分析识别出的、一组高频被引且相互关联的核心论文所代表的活跃研究方向）。中国在生物科学、物理学、数学以及经济学、心理学及其他社会科学领域排名第二，临床医学列第六，天文学与天体物理学列第十。</p><p data-vmark=\"b3e1\">IT之家注：该系列报告由中国科学院科技战略咨询研究院、中国科学院文献情报中心与科睿唯安联合发布，自 2014 年首次发布以来已连续 12 年推出，研究方法持续优化，报告内容不断丰富。</p>",
+      "url": "https://www.ithome.com/1/039/519.htm",
+      "link": "https://www.ithome.com/1/039/519.htm",
+      "pubDate": "Wed, 09 Dec 2026 13:29:16 GMT",
+      "isoDate": "2026-12-09T13:29:16.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "tagScore": 14,
+      "crossTags": []
+    },
+    {
+      "title": "小鹏集团副总裁于涛回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常",
+      "description": "IT之家 12 月 9 日消息，小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日发文回应了 BIS 新规对于小鹏的影响：\n\n图灵 AI 芯片强大的端侧算力是 AI 大模型实现本地化部署，在复杂多变的物理世界场景中输出可靠决策的基石。\n小鹏率先建立了行业领先的芯片研发设计能力，不仅在芯片设计阶段就充分考虑了合规要求，并且能够根据监管规则动态调整。我们早在一年多前就推进了相关申请，这一代小鹏图灵芯片 T100 以及下一代芯片 T200 都已经获得了 BIS 的 CCATS 分类认证。\n得益于提前规划与合规准备，目前图灵芯片的生产与供应链一切正常，支撑我们的交付量逆势高速增长，为更多车主带来持续升级的智能体验。\n\n\n《晚点 LatePost》昨日报道称，多位汽车供应链人士透露，台积电、三星近期暂停了部分中国客户的先进制程车规芯片项目。受影响的既有在研的新芯片，也有已经进入流片、封装或测试阶段的产品。\n另据IT之家今日早些时候报道，理想汽车首席技术官谢炎在社交媒体上发文称，理想汽车自研芯片马赫 M100 早在一年前就已获得美国商务部的 CCATS 分类认证，目前每月均正常生产和出货，整个生命周期内计划生产超过 200 万颗。此外，理想汽车下一代自研芯片马赫 M200 也已获得 CCATS 认证。\n本月初，小鹏汽车总裁顾宏地（Brian Gu）在接受 CNBC 采访时表示，小鹏目前卖出的每一台汽车，都搭载自家自研芯片；该公司还打算把这项技术对外供给汽车、机器人行业的同行。小鹏正计划把为自研整车配套开发的技术，拓展成覆盖芯片、机器人、自动驾驶的多元化业务。\n\n相关阅读：\n\n《小鹏总裁顾宏地：在售车型全部搭载自研图灵芯片，计划对外向车企、机器人厂商供应该芯片》\n\n《理想汽车谢炎回应自研芯片受限传闻：马赫 M100 目前正常生产和出货，马赫 M200 也已获 CCATS 认证》",
+      "content": "<p data-vmark=\"45bd\">IT之家 12 月 9 日消息，小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日发文回应了 BIS 新规对于小鹏的影响：</p><blockquote><p data-vmark=\"efff\"><strong>图灵 AI 芯片强大的端侧算力是 AI 大模型实现本地化部署</strong>，在复杂多变的物理世界场景中输出可靠决策的基石。</p><p data-vmark=\"3a98\">小鹏率先建立了行业领先的芯片研发设计能力，不仅在芯片设计阶段就充分考虑了合规要求，并且能够根据监管规则动态调整。我们早在一年多前就推进了相关申请，<strong>这一代小鹏图灵芯片 T100 以及下一代芯片 T200 都已经获得了 BIS 的 CCATS 分类认证</strong>。</p><p data-vmark=\"a40f\">得益于提前规划与合规准备，<strong>目前图灵芯片的生产与供应链一切正常</strong>，支撑我们的交付量逆势高速增长，为更多车主带来持续升级的智能体验。</p></blockquote><p data-vmark=\"0a00\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a9f3ba42-3063-4fc4-b581-35ddfac2b35f.png\" w=\"937\" h=\"530\" data-vmark=\"b34d\" data-weibo=\"0\"  data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fm.weibo.cn%2Fdetail%2F5374310180979881%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"f40e\">《晚点 LatePost》昨日报道称，多位汽车供应链人士透露，台积电、三星近期暂停了部分中国客户的先进制程车规芯片项目。受影响的既有在研的新芯片，也有已经进入流片、封装或测试阶段的产品。</p><p data-vmark=\"3fcf\">另据IT之家今日早些时候报道，理想汽车首席技术官谢炎在社交媒体上发文称，<a target=\"_blank\" href=\"https://www.ithome.com/1/039/373.htm\">理想汽车自研芯片马赫 M100 早在一年前就已获得美国商务部的 CCATS 分类认证</a>，目前每月均正常生产和出货，整个生命周期内计划生产超过 200 万颗。此外，理想汽车下一代自研芯片马赫 M200 也已获得 CCATS 认证。</p><p data-vmark=\"9c3c\">本月初，小鹏汽车总裁顾宏地（Brian Gu）在接受 CNBC 采访时表示，小鹏目前卖出的每一台汽车，都搭载自家自研芯片；<a target=\"_blank\" href=\"https://www.ithome.com/1/035/025.htm\">该公司还打算把这项技术对外供给汽车、机器人行业的同行</a>。小鹏正计划把为自研整车配套开发的技术，拓展成覆盖芯片、机器人、自动驾驶的多元化业务。</p><p data-vmark=\"94c5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f39290c2-a552-4ad7-beaf-4ea7aa9b0885.png\" w=\"1440\" h=\"949\" data-vmark=\"705f\" data-weibo=\"1\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"6e64\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"44f1\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/035/025.htm\">小鹏总裁顾宏地：在售车型全部搭载自研图灵芯片，计划对外向车企、机器人厂商供应该芯片</a>》</p></li><li><p data-vmark=\"a67b\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/039/373.htm\">理想汽车谢炎回应自研芯片受限传闻：马赫 M100 目前正常生产和出货，马赫 M200 也已获 CCATS 认证</a>》</p></li></ul>",
+      "url": "https://www.ithome.com/1/039/502.htm",
+      "link": "https://www.ithome.com/1/039/502.htm",
+      "pubDate": "Wed, 09 Dec 2026 12:30:57 GMT",
+      "isoDate": "2026-12-09T12:30:57.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "tagScore": 14,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        },
+        {
+          "type": "stakeholder",
+          "id": "foundry"
+        }
+      ]
+    },
+    {
+      "title": "Linux 7.5 内核将支持高通 Adreno 829、Adreno 753 GPU",
+      "description": "IT之家 12 月 9 日消息，据科技媒体 Phoronix 今天报道，随着 Linux 7.5 内核即将发布，上游高通开源图形与显示驱动代码将新增 Adreno 829 和 Adreno 753 GPU 支持。\n\nIT之家注：Adreno 829 是骁龙 8 Gen 5 处理器的 GPU，Adreno 753 则是高通 Nord SoC 可选用的 GPU 之一。\n据报道，Linux 7.5 的 MSM 驱动代码还进行了部分核心架构调整，更新了设备树（Device Tree）绑定，改进了支持抢占机制的挂起检测处理，并新增对 SM7250 DPU 的支持，以及控制器端的 DP MST（多流传输）支持。此外，更新还包含多项修复和改进。",
+      "content": "<p data-vmark=\"5627\">IT之家 12 月 9 日消息，据科技媒体 Phoronix 今天报道，随着 Linux 7.5 内核即将发布，上游高通开源图形与显示驱动代码将新增 Adreno 829 和 Adreno 753 GPU 支持。</p><p style=\"text-align: center;\" data-vmark=\"151b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4342e8e3-eacf-443e-b3ef-59307777c5a4.png\" w=\"650\" h=\"336\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"33a2\"></p><p data-vmark=\"84de\">IT之家注：Adreno 829 是骁龙 8 Gen 5 处理器的 GPU，Adreno 753 则是高通 Nord SoC 可选用的 GPU 之一。</p><p data-vmark=\"b011\">据报道，Linux 7.5 的 MSM 驱动代码还进行了部分核心架构调整，更新了设备树（Device Tree）绑定，改进了支持抢占机制的挂起检测处理，并新增对 SM7250 DPU 的支持，以及控制器端的 DP MST（多流传输）支持。此外，更新还包含多项修复和改进。</p>",
+      "url": "https://www.ithome.com/1/039/489.htm",
+      "link": "https://www.ithome.com/1/039/489.htm",
+      "pubDate": "Wed, 09 Dec 2026 11:34:18 GMT",
+      "isoDate": "2026-12-09T11:34:18.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "",
+      "tagScore": 0,
+      "crossTags": []
+    }
+  ]
+}
