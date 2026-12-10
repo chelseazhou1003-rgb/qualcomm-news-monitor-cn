@@ -1,18 +1,59 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T06:01:27.685Z",
+  "generatedAt": "2026-12-10T18:50:41.070Z",
   "section": "core-businesses",
   "sectionTitle": "核心业务",
-  "count": 2,
+  "count": 3,
   "articles": [
     {
-      "title": "《异环》移动端将实装高通骁龙 Lumen 实时全局光照技术：1.6 版本 12 月 17 日上线，iQOO 16 与 Pad Ultra 首发",
-      "description": "IT之家 12 月 9 日消息，在今日举行的《异环》1.6 版本前瞻节目上，官方宣布移动端 Lumen 实时全局光照将于 12 月 17 日随 1.6 版本“绯愿的终幕曲”正式在高通骁龙平台实装。\niQOO 官方随后发文，宣布 iQOO 16 与 iQOO Pad Ultra 将独家首发支持这一特性。\n\nLumen 是虚幻引擎 5 面向 PC 与主机的高端全局光照系统，能让光线在物体表面实时反射、传播并随场景变化响应，是消除画面“布景感”的关键渲染能力。\niQOO 16 与 iQOO Pad Ultra 共同搭载了第六代骁龙 8 超级至尊版，以及 iQOO 自研电竞芯片 Q4。\n据 iQOO 介绍，Q4 采用三核架构，渲染核、光追核与 AI 核均完成迭代，官方称其为支持“全场景光线追踪 + 游戏超分 + 游戏超帧”三位一体的独立显示芯片。iQOO 在 9 月的技术沟通会上曾披露，基于 Q4 的 Mobile Lumen 预研方案，单帧功耗增量约为原生 PC 管线 Lumen 的三分之一。\n高通介绍称，虚幻引擎 5.8 引入的 Lumen Lite 在保留全局光照效果的同时，性能约为高质量模式的两倍。骁龙游戏工作室进一步针对 Adreno GPU 定制了移动端延迟渲染器上的 Lumen 运行方案，并在半精度计算、管线效率与距离场更新等环节做了针对性调整。高通在 10 月的 Unreal Fest Shanghai 2026 上给出的数据是：在第六代骁龙 8 超级至尊版上，Lumen 可在维持 60FPS 的同时将功耗控制在 5W 以内。\n\n除了 Lumen 视效外，《异环》1.6 版本本身也带来了规模不小的内容更新，包括两位新角色，以及随新角色上线的限定棋盘、时装。\n《异环》1.6 版本上半卡池为新角色妮夏（火属性），下半期为绘莉（咒属性），二者均属“下三环”体系。妮夏的特色是借助长发在楼宇间摆荡穿梭，兼顾跑图与战斗。\n1.6 版本同步新增 Offline 房车、奇迹花车、新越 SW01 RS 三款载具，大世界交互物品“星诞树”与意象竞逐、昔日旧影、鬼外之境等玩法一并上线。\n\nIT之家附《异环》1.6 版本前瞻直播兑换码：\n\nCRAZYPUKALAND\n\nRVRomance\n\nFINALE1217",
-      "content": "<p data-vmark=\"5144\">IT之家 12 月 9 日消息，在今日举行的《异环》1.6 版本前瞻节目上，官方宣布移动端 Lumen 实时全局光照将于 12 月 17 日随 1.6 版本“绯愿的终幕曲”正式在高通骁龙平台实装。</p><p data-vmark=\"67c5\">iQOO 官方随后发文，宣布 <span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/09/30/25fefbf0-6085-4e28-af0e-f7b3ff6611bd.png?x-bce-process=image/format,f_auto\" data-topic-id=\"68330\">iQOO 16</span> 与 <span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/10/14/e2ce6c9e-f773-4cde-9f76-bb631b5c7c9b.png?x-bce-process=image/format,f_auto\" data-topic-id=\"67979\">iQOO Pad Ultra</span> 将独家首发支持这一特性。</p><p data-vmark=\"1fbd\" style=\"text-align: center;\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV13DkZzkEDD&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\" data-subs=\"[{&quot;label&quot;:&quot;中文&quot;,&quot;language&quot;:&quot;zh&quot;,&quot;default&quot;:true,&quot;src&quot;:&quot;2026-12/79b4ff44-09e6-466b-8869-ca5c45097398-b&quot;}]\"></iframe></p><p data-vmark=\"7f84\">Lumen 是虚幻引擎 5 面向 PC 与主机的高端全局光照系统，能让光线在物体表面实时反射、传播并随场景变化响应，是消除画面“布景感”的关键渲染能力。</p><p data-vmark=\"6a16\">iQOO 16 与 iQOO Pad Ultra 共同搭载了第六代骁龙 8 超级至尊版，以及 iQOO 自研电竞芯片 Q4。</p><p data-vmark=\"fecb\">据 iQOO 介绍，Q4 采用三核架构，渲染核、光追核与 AI 核均完成迭代，官方称其为支持“全场景光线追踪 + 游戏超分 + 游戏超帧”三位一体的独立显示芯片。iQOO 在 9 月的技术沟通会上曾披露，基于 Q4 的 Mobile Lumen 预研方案，单帧功耗增量约为原生 PC 管线 Lumen 的三分之一。</p><p data-vmark=\"c4e5\">高通介绍称，虚幻引擎 5.8 引入的 Lumen Lite 在保留全局光照效果的同时，性能约为高质量模式的两倍。骁龙游戏工作室进一步针对 Adreno GPU 定制了移动端延迟渲染器上的 Lumen 运行方案，并在半精度计算、管线效率与距离场更新等环节做了针对性调整。高通在 10 月的 Unreal Fest Shanghai 2026 上给出的数据是：在第六代骁龙 8 超级至尊版上，Lumen 可在维持 60FPS 的同时将功耗控制在 5W 以内。</p><p data-vmark=\"8576\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9e8674cd-036c-4a4a-917a-9e4bbd76be02.png\" w=\"1440\" h=\"1920\" data-weibo=\"0\" data-vmark=\"df22\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"8dbb\">除了 Lumen 视效外，《异环》1.6 版本本身也带来了规模不小的内容更新，包括两位新角色，以及随新角色上线的限定棋盘、时装。</p><p data-vmark=\"bf78\">《异环》1.6 版本上半卡池为新角色妮夏（火属性），下半期为绘莉（咒属性），二者均属“下三环”体系。妮夏的特色是借助长发在楼宇间摆荡穿梭，兼顾跑图与战斗。</p><p data-vmark=\"3183\">1.6 版本同步新增 Offline 房车、奇迹花车、新越 SW01 RS 三款载具，大世界交互物品“星诞树”与意象竞逐、昔日旧影、鬼外之境等玩法一并上线。</p><p data-vmark=\"cdbb\" style=\"text-align: center;\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV13DkZzkE2w&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\" data-subs=\"[{&quot;label&quot;:&quot;中文&quot;,&quot;language&quot;:&quot;zh&quot;,&quot;default&quot;:true,&quot;src&quot;:&quot;2026-12/604524b4-e1e0-4e89-b37c-9c64e4cfa3c8-b&quot;}]\"></iframe></p><p data-vmark=\"55e2\">IT之家附《异环》1.6 版本前瞻直播兑换码：</p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"682a\">CRAZYPUKALAND</p></li><li><p data-vmark=\"bdb3\">RVRomance</p></li><li><p data-vmark=\"10dd\">FINALE1217</p></li></ul><p data-vmark=\"0d32\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f02c6417-d388-4006-8b5f-6c3c5ed7c589.png\" w=\"750\" h=\"6540\" data-weibo=\"1\" data-vmark=\"76c8\" class=\"nowebp no-alt-img\"></p>",
-      "url": "https://www.ithome.com/1/039/547.htm",
-      "link": "https://www.ithome.com/1/039/547.htm",
-      "pubDate": "Wed, 09 Dec 2026 15:42:16 GMT",
-      "isoDate": "2026-12-09T15:42:16.000Z",
+      "title": "联发科 11 月销售额 715 亿元新台币，同比增长 52.5%",
+      "description": "IT之家 12 月 10 日消息，联发科今日发布公告，2026 年 11 月销售额 715 亿元新台币（IT之家注：现汇率约合 144.64 亿元人民币），同比增长 52.5%。\n\n联发科 2026 年 1~11 月累计销售额 5,959.22 亿元新台币（现汇率约合 1,205.55 亿元人民币），同比增长 9.4%。\n市场调查机构 CounterPoint Research 于 12 月 7 日更新季度追踪报告，称 2026 年第三季度全球智能手机 AP-SoC 芯片市场明显承压，联发科与高通当季芯片出货量均同比下滑超过 30%。\n细分到厂商方面，联发科虽然整体出货量下滑，但仍以 28% 市场份额排名第一。主流与入门级市场受存储短缺冲击，天玑 9000 系列终端销售放缓也拖累高端出货。2026 年第三季度，联发科推出天玑 9600 Pro 与 9600M；天玑 8550 则受 OPPO Reno 16 系列采用带动。",
+      "content": "<p data-vmark=\"4c63\">IT之家 12 月 10 日消息，联发科今日发布公告，2026 年 11 月销售额 715 亿元新台币<span class=\"exch-money-value\">（IT之家注：现汇率约合 144.64 亿元人民币）</span>，<strong>同比增长 52.5%</strong>。</p><p data-vmark=\"3b8f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b0d4565b-5256-40fb-936b-293b529eda6b.jpg\" w=\"1137\" h=\"712\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\"  data-vmark=\"dbbb\"></p><p data-vmark=\"9d25\">联发科 2026 年 1~11 月累计销售额 5,959.22 亿元新台币<span class=\"exch-money-value\">（现汇率约合 1,205.55 亿元人民币）</span>，同比增长 9.4%。</p><p data-vmark=\"6c44\"><a href=\"https://www.ithome.com/1/038/354.htm\" target=\"_blank\">市场调查机构 CounterPoint Research 于 12 月 7 日更新季度追踪报告</a>，称 2026 年第三季度全球智能手机 AP-SoC 芯片市场明显承压，联发科与高通当季芯片出货量均同比下滑超过 30%。</p><p data-vmark=\"8c36\">细分到厂商方面，联发科虽然整体出货量下滑，<strong>但仍以 28% 市场份额排名第一</strong>。主流与入门级市场受存储短缺冲击，天玑 9000 系列终端销售放缓也拖累高端出货。2026 年第三季度，联发科推出天玑 9600 Pro 与 9600M；天玑 8550 则受 OPPO Reno 16 系列采用带动。</p><p data-vmark=\"72db\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/84d1b905-aa2d-45fd-9a0b-b5ba63cc3258.png\" w=\"1200\" h=\"656\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"1ca1\"></p>",
+      "url": "https://www.ithome.com/1/040/079.htm",
+      "link": "https://www.ithome.com/1/040/079.htm",
+      "pubDate": "Thu, 10 Dec 2026 10:27:30 GMT",
+      "isoDate": "2026-12-10T10:27:30.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "tagScore": 8,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        }
+      ]
+    },
+    {
+      "title": "北京越野 BJ40 增程新增 192 线激光雷达版：18.98 万元，城区领航终身免费",
+      "description": "IT之家 12 月 10 日消息，北京越野 BJ40 增程激光雷达版今日正式上市，官方指导价 20.98 万元，叠加 2 万元超级置换补贴后限时焕新价 18.98 万元，与在售的 252 Ultra 版同价。\n其核心变化是在原有增程动力与硬派越野底盘基础上，增加了一颗车顶激光雷达，并将辅助驾驶能力从高速场景延伸至城区，且城市与高速领航辅助驾驶功能终身免费使用。\n\n激光雷达位于前风挡上方中央，凸起体积较为明显，是外观上最直接的识别特征。全车感知硬件由纯视觉版的 26 颗增至 27 颗，包括 1 颗 192 线激光雷达、3 颗毫米波雷达、11 颗高清摄像头和 12 颗超声波雷达。智驾平台方面，此前 BJ40 增程纯视觉版搭载的是地平线 J6M 芯片，算力 128 TOPS。\nIT之家注：激光雷达的“线数”指其垂直方向扫描线束数量，线数越高，对三维空间的点云分辨率越高。\n新车内饰同步新增雾岩冷灰专属配色，车内继续配备 10.25 英寸液晶仪表与双 15.6 英寸中控副驾联屏，车机芯片为高通骁龙 8155，中控台保留实体按键与旋钮，前排座椅支持加热与通风，12 扬声器燕飞利仕音响为标配。放倒第二排后，后备厢拓展容积为 1567L。\n动力与越野部分沿用 252 Ultra 版的完整规格：1.5T 增程器加前后双电机，系统综合功率 391kW、综合扭矩 625N·m，匹配 49.4kWh 宁德时代骁遥电池越野专研版，CLTC 纯电续航 252km，综合续航 1300km，电量从 30% 充至 80% 约 14 分钟。\n其增程器持续发电功率 90kW，最高发电效率 97.5%。底盘为非承载式车身，配备三把锁与智电全时四驱，低速四驱模式下扭矩可放大 1.8 倍，整车综合轮端扭矩 11000N·m。越野参数维持接近角 38°、离去角 37°、最小离地间隙 215mm、最大涉水深度 750mm，并保留 11 种 ATS 驾驶模式。",
+      "content": "<p data-vmark=\"28e6\">IT之家 12 月 10 日消息，北京越野 BJ40 增程激光雷达版今日正式上市，官方指导价 20.98 万元，叠加 2 万元超级置换补贴后限时焕新价 18.98 万元，与在售的 252 Ultra 版同价。</p><p data-vmark=\"4295\">其核心变化是在原有增程动力与硬派越野底盘基础上，增加了一颗车顶激光雷达，并将辅助驾驶能力从高速场景延伸至城区，且城市与高速领航辅助驾驶功能终身免费使用。</p><p style=\"text-align: center;\" data-vmark=\"bf76\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ab152348-c53c-4de4-970e-32e16fc80645.png?x-bce-process=image/format,f_auto\" w=\"1080\" h=\"1287\" data-weibo=\"0\" data-vmark=\"37e2\" class=\"no-alt-img\"></p><p data-vmark=\"00c7\">激光雷达位于前风挡上方中央，凸起体积较为明显，是外观上最直接的识别特征。全车感知硬件由纯视觉版的 26 颗增至 27 颗，包括 1 颗 192 线激光雷达、3 颗毫米波雷达、11 颗高清摄像头和 12 颗超声波雷达。智驾平台方面，此前 BJ40 增程纯视觉版搭载的是地平线 J6M 芯片，算力 128 TOPS。</p><p data-vmark=\"b9c0\">IT之家注：激光雷达的“线数”指其垂直方向扫描线束数量，线数越高，对三维空间的点云分辨率越高。</p><p data-vmark=\"9a2a\">新车内饰同步新增雾岩冷灰专属配色，车内继续配备 10.25 英寸液晶仪表与双 15.6 英寸中控副驾联屏，车机芯片为高通骁龙 8155，中控台保留实体按键与旋钮，前排座椅支持加热与通风，12 扬声器燕飞利仕音响为标配。放倒第二排后，后备厢拓展容积为 1567L。</p><p data-vmark=\"1d9c\">动力与越野部分沿用 252 Ultra 版的完整规格：1.5T 增程器加前后双电机，系统综合功率 391kW、综合扭矩 625N·m，匹配 49.4kWh 宁德时代骁遥电池越野专研版，CLTC 纯电续航 252km，综合续航 1300km，电量从 30% 充至 80% 约 14 分钟。</p><p data-vmark=\"ea2a\">其增程器持续发电功率 90kW，最高发电效率 97.5%。底盘为非承载式车身，配备三把锁与智电全时四驱，低速四驱模式下扭矩可放大 1.8 倍，整车综合轮端扭矩 11000N·m。越野参数维持接近角 38°、离去角 37°、最小离地间隙 215mm、最大涉水深度 750mm，并保留 11 种 ATS 驾驶模式。</p><p style=\"text-align: center;\" data-vmark=\"b5f4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/79368492-e662-49f9-bc2b-4d96af42c3a6.png?x-bce-process=image/format,f_auto\" w=\"1080\" h=\"1661\" data-weibo=\"1\" data-vmark=\"e6e8\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"484f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/43a025a6-cb7c-417c-bca8-7bf731e11dee.png?x-bce-process=image/format,f_auto\" w=\"1080\" h=\"1619\" data-weibo=\"2\" data-vmark=\"fea9\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"7ef5\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ab372ddd-f1d5-45a0-9a65-d1433040212a.png?x-bce-process=image/format,f_auto\" w=\"1080\" h=\"1612\" data-weibo=\"3\" data-vmark=\"736f\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"4fe4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/cba0f04e-4ba0-48aa-a3f3-ba8b534afb9b.png?x-bce-process=image/format,f_auto\" w=\"1080\" h=\"1377\" data-weibo=\"4\" data-vmark=\"947c\" class=\"no-alt-img\"></p>",
+      "url": "https://www.ithome.com/1/040/011.htm",
+      "link": "https://www.ithome.com/1/040/011.htm",
+      "pubDate": "Thu, 10 Dec 2026 09:25:23 GMT",
+      "isoDate": "2026-12-10T09:25:23.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "tagScore": 4,
+      "crossTags": []
+    },
+    {
+      "title": "雷军确认不会出席小米 18 发布会，将在线观看",
+      "description": "IT之家 12 月 10 日消息，小米创办人，董事长兼 CEO 雷军今日发文称，今天在小米汽车工厂开会，来不及赶到小米 18 发布会现场，准备在线观看。\n\nIT之家注意到，小米 18 旗舰新品发布会将于今日 19:00 举行，目前新机的配置信息已经曝光。\n新机采用 6.4 英寸 120Hz LTPO RGB OLED 小直屏，配备 M11 发光材料，支持 BT.2020 色域，0.99mm 四等边。\n该机搭载第六代骁龙 8 至尊版处理器，配备 7250mAh 电池，支持 100W 有线充电、50W 无线充电。后置主摄为 1/1.28 英寸 2 亿像素，3.2X 潜望长焦为 2 亿像素 1/1.56 英寸，超广角为 5000 万像素 17mm。\n\n此外，该手机还拥有 7514 X 轴马达、3D 超声波指纹、IP68 防尘防水等外围配置。黑白配色为玻纤后盖，厚度 8.41mm，重 200g，紫色版为玻璃后盖，厚度 8.53mm，重 205g。",
+      "content": "<p data-vmark=\"d174\">IT之家 12 月 10 日消息，小米创办人，董事长兼 CEO 雷军今日发文称，今天在小米汽车工厂开会，来不及赶到小米 18 发布会现场，准备在线观看。</p><p data-vmark=\"9c5b\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ce14ca2c-9520-4f01-9a4f-a8d8a00bf3b1.png\" w=\"638\" h=\"651\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2Fu%2F1749127163%22%2C%22qualityMode%22%3A%22auto%22%2C%22link%22%3A%22https%3A%2F%2Fweibo.com%2F1749127163%2FRvjfN1tgv%22%2C%22qualityValue%22%3A%22png256%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"2,0\"  data-vmark=\"ac0f\"></p><p data-vmark=\"467f\">IT之家注意到，小米 18 旗舰新品发布会将于<strong>今日 19:00 举行</strong>，目前新机的配置信息已经曝光。</p><p data-vmark=\"c2b1\">新机采用 6.4 英寸 120Hz LTPO RGB OLED 小直屏，配备 M11 发光材料，支持 BT.2020 色域，0.99mm 四等边。</p><p data-vmark=\"9d6e\">该机搭载<strong>第六代骁龙 8 至尊版处理器</strong>，配备 7250mAh 电池，支持 100W 有线充电、50W 无线充电。后置主摄为 1/1.28 英寸 2 亿像素，3.2X 潜望长焦为 2 亿像素 1/1.56 英寸，超广角为 5000 万像素 17mm。</p><p data-vmark=\"d7ed\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/869dc7a3-5a21-4ba5-a087-96899d8ff2b5.png\" w=\"1200\" h=\"1073\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"8ea3\"></p><p data-vmark=\"d8e6\">此外，该手机还拥有 7514 X 轴马达、3D 超声波指纹、IP68 防尘防水等外围配置。黑白配色为玻纤后盖，厚度 8.41mm，重 200g，紫色版为玻璃后盖，厚度 8.53mm，重 205g。</p><p class=\"j_iframe_show ithome-content-placeholder\" style=\"text-align: center;\" data-vmark=\"f815\"><iframe src=\"https://img.ithome.com/app/calendar/event_card.html?id=5340\" frameborder=\"no\"></iframe></p>",
+      "url": "https://www.ithome.com/1/040/007.htm",
+      "link": "https://www.ithome.com/1/040/007.htm",
+      "pubDate": "Thu, 10 Dec 2026 09:21:37 GMT",
+      "isoDate": "2026-12-10T09:21:37.000Z",
       "author": "",
       "sourceId": "ithome",
       "sourceName": "IT之家",
@@ -20,26 +61,13 @@
       "fetchStrategy": "rss",
       "section": "core-businesses",
       "subCategory": "mobile-chips",
-      "tagScore": 13,
-      "crossTags": []
-    },
-    {
-      "title": "Linux 7.5 内核将支持高通 Adreno 829、Adreno 753 GPU",
-      "description": "IT之家 12 月 9 日消息，据科技媒体 Phoronix 今天报道，随着 Linux 7.5 内核即将发布，上游高通开源图形与显示驱动代码将新增 Adreno 829 和 Adreno 753 GPU 支持。\n\nIT之家注：Adreno 829 是骁龙 8 Gen 5 处理器的 GPU，Adreno 753 则是高通 Nord SoC 可选用的 GPU 之一。\n据报道，Linux 7.5 的 MSM 驱动代码还进行了部分核心架构调整，更新了设备树（Device Tree）绑定，改进了支持抢占机制的挂起检测处理，并新增对 SM7250 DPU 的支持，以及控制器端的 DP MST（多流传输）支持。此外，更新还包含多项修复和改进。",
-      "content": "<p data-vmark=\"5627\">IT之家 12 月 9 日消息，据科技媒体 Phoronix 今天报道，随着 Linux 7.5 内核即将发布，上游高通开源图形与显示驱动代码将新增 Adreno 829 和 Adreno 753 GPU 支持。</p><p style=\"text-align: center;\" data-vmark=\"151b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4342e8e3-eacf-443e-b3ef-59307777c5a4.png\" w=\"650\" h=\"336\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"33a2\"></p><p data-vmark=\"84de\">IT之家注：Adreno 829 是骁龙 8 Gen 5 处理器的 GPU，Adreno 753 则是高通 Nord SoC 可选用的 GPU 之一。</p><p data-vmark=\"b011\">据报道，Linux 7.5 的 MSM 驱动代码还进行了部分核心架构调整，更新了设备树（Device Tree）绑定，改进了支持抢占机制的挂起检测处理，并新增对 SM7250 DPU 的支持，以及控制器端的 DP MST（多流传输）支持。此外，更新还包含多项修复和改进。</p>",
-      "url": "https://www.ithome.com/1/039/489.htm",
-      "link": "https://www.ithome.com/1/039/489.htm",
-      "pubDate": "Wed, 09 Dec 2026 11:34:18 GMT",
-      "isoDate": "2026-12-09T11:34:18.000Z",
-      "author": "",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "sourceGroup": "tech",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "",
-      "tagScore": 0,
-      "crossTags": []
+      "tagScore": 6,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        }
+      ]
     }
   ]
 }
