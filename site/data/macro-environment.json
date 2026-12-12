@@ -1,8 +1,28 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T19:59:56.883Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T06:01:22.370Z",
   "section": "macro-environment",
   "sectionTitle": "宏观环境",
-  "count": 0,
-  "articles": []
+  "count": 1,
+  "articles": [
+    {
+      "title": "泰国拟划定数据中心专属区域 储备项目容量达8.7吉瓦",
+      "description": "泰国拟通过开发清洁能源、推动直接购电解决供电难题，但先进芯片采购及跨境算力服务仍面临美国出口管制\n\n\n     资料图：当地时间2026年10月23日，泰国春武里，数据中心建设现场。图：视觉中国\n    \n   \n　　【财新网】东南亚数据中心投资面临美国先进芯片出口管制收紧、电力供应紧张等限制，泰国仍在寻求扩大数据中心投资。12月11日，泰国东部经济走廊办公室（EECO）代表Samita Temphoemphoon在北京举行的中国IDC产业年度大典上表示，泰国计划在东部经济走廊划定专门区域，集中建设数据中心，配套开发约5吉瓦（GW）清洁能源，并推动独立发电、直接购电等机制。\n　　据Samita Temphoemphoon介绍，目前泰国共有57个数据中心，数量在东盟国家中排名第四，储备项目容量达8.7吉瓦。2025年，泰国数据中心牌照申请数量达26个，接近此前十年的总和，投资额近1000亿元人民币，外资项目占比较高，投资者主要来自中国、美国和新加坡。",
+      "content": "<blockquote><p>泰国拟通过开发清洁能源、推动直接购电解决供电难题，但先进芯片采购及跨境算力服务仍面临美国出口管制</p></blockquote><br>\n    <dl class=\"media_pic\">\n     <dt><img data-src=\"https://img.caixin.com/2026-12-12/179708170521296_840_560.jpg\" class=\"cx-img-loader\" src=\"https://img.caixin.com/2026-12-12/179708170521296_840_560.jpg\" referrerpolicy=\"no-referrer\"></dt>\n     <dd>资料图：当地时间2026年10月23日，泰国春武里，数据中心建设现场。图：视觉中国</dd>\n    </dl>\n   <br>\n       <p>　　<b>【财新网】</b>东南亚数据中心投资面临美国先进芯片出口管制收紧、电力供应紧张等限制，泰国仍在寻求扩大数据中心投资。12月11日，泰国东部经济走廊办公室（EECO）代表Samita Temphoemphoon在北京举行的中国IDC产业年度大典上表示，泰国计划在东部经济走廊划定专门区域，集中建设数据中心，配套开发约5吉瓦（GW）清洁能源，并推动独立发电、直接购电等机制。</p>\n<p>　　据Samita Temphoemphoon介绍，目前泰国共有57个数据中心，数量在东盟国家中排名第四，储备项目容量达8.7吉瓦。2025年，泰国数据中心牌照申请数量达26个，接近此前十年的总和，投资额近1000亿元人民币，外资项目占比较高，投资者主要来自中国、美国和新加坡。</p>\n      ",
+      "url": "https://www.caixin.com/2026-12-12/102514899.html",
+      "link": "https://www.caixin.com/2026-12-12/102514899.html",
+      "pubDate": "Sat, 12 Dec 2026 13:21:10 GMT",
+      "isoDate": "2026-12-12T13:21:10.000Z",
+      "author": "",
+      "sourceId": "caixin",
+      "sourceName": "财新网",
+      "sourceGroup": "finance",
+      "fetchStrategy": "rsshub",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "geopolitics-export-controls",
+      "tagScore": 8,
+      "crossTags": []
+    }
+  ]
 }

@@ -1,10 +1,33 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T19:59:56.883Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T06:01:22.370Z",
   "section": "core-businesses",
   "sectionTitle": "核心业务",
-  "count": 5,
+  "count": 4,
   "articles": [
+    {
+      "title": "消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40% ",
+      "description": "IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0  将带来改善：开启防窥后，亮度比上代提高 40%。\n\nIT之家注意到，消息源 Lanzuk 此前爆料称三星 Galaxy S27 Ultra 有望搭载升级版“隐私屏幕 2.0”，而 Galaxy S27 Pro 或将仅配备小幅改进的“隐私屏幕 1.0+”。\n在 Galaxy S26 Ultra 旗舰机型上，三星首次引入了“隐私屏幕”（Privacy Display）功能，通过特殊 OLED 面板控制像素光线的出射方向，从而收窄屏幕侧向可视角度，降低旁人偷看屏幕内容的可能性。不过作为代价，开启该功能后，部分 Galaxy S26 Ultra 用户反馈不仅会收窄可视角度，而且会降低屏幕清晰度。\n\n而最新消息称 2.0 版本有望改善这个屏幕显示问题，Galaxy S27 Ultra 将采用全新硬件方案；而 Galaxy S27 Pro 则可能沿用现有技术，仅进行轻度优化，防窥效果或与当前版本相近。\n据外媒 SAMMobile 透露，三星 Galaxy S27 Ultra 的屏幕峰值亮度将达到 3000 尼特，相比 Galaxy S26 系列的 2600 尼特提升 400 尼特。这一增幅与 Galaxy Z Fold 7 升级至 Galaxy Z Fold 8 系列时的变化相同。",
+      "content": "<p data-vmark=\"db17\">IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0 &nbsp;将带来改善：开启防窥后，亮度比上代提高 40%。</p><p style=\"text-align: center;\" data-vmark=\"6562\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4f251b73-61b9-45f6-9d46-fb8590239eb5.png\" w=\"750\" h=\"244\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fm.weibo.cn%2Fdetail%2F5375406289191337%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"2,0\"  data-vmark=\"b6a9\"></p><p data-vmark=\"1e46\">IT之家注意到，消息源 Lanzuk 此前爆料称三星 Galaxy S27 Ultra 有望搭载升级版<strong>“隐私屏幕 2.0”</strong>，而 Galaxy S27 Pro 或将仅配备小幅改进的“隐私屏幕 1.0+”。</p><p data-vmark=\"58b8\">在 Galaxy S26 Ultra 旗舰机型上，三星首次引入了“隐私屏幕”（Privacy Display）功能，通过特殊 OLED 面板控制像素光线的出射方向，从而收窄屏幕侧向可视角度，降低旁人偷看屏幕内容的可能性。不过作为代价，开启该功能后，部分 Galaxy S26 Ultra 用户反馈不仅会收窄可视角度，而且会降低屏幕清晰度。</p><p style=\"text-align: center;\" data-vmark=\"7c39\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/2/f08ae949-0400-46b6-a0b3-498c1b0de72c.jpg?x-bce-process=image/auto-orient,o_1\" w=\"949\" h=\"658\" data-vmark=\"c37f\" data-mpos=\"2,0\" class=\"lazy nowebp no-alt-img\" title=\"三星首款防窥屏旗舰手机 Galaxy S26 Ultra 发布：第五代骁龙 8 至尊版定制芯片，9999 元起\" data-weibo=\"1\"></p><p data-vmark=\"9afe\">而最新消息称 2.0 版本有望改善这个屏幕显示问题，Galaxy S27 Ultra 将采用全新硬件方案；而 Galaxy S27 Pro 则可能沿用现有技术，仅进行轻度优化，防窥效果或与当前版本相近。</p><p data-vmark=\"f01f\">据外媒 SAMMobile 透露，三星 Galaxy S27 Ultra 的屏幕峰值亮度将达到 3000 尼特，相比 Galaxy S26 系列的 2600 尼特提升 400 尼特。这一增幅与 Galaxy Z Fold 7 升级至 Galaxy Z Fold 8 系列时的变化相同。</p>",
+      "url": "https://www.ithome.com/1/041/042.htm",
+      "link": "https://www.ithome.com/1/041/042.htm",
+      "pubDate": "Sat, 12 Dec 2026 13:07:08 GMT",
+      "isoDate": "2026-12-12T13:07:08.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "tagScore": 5,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        }
+      ]
+    },
     {
       "title": "奇瑞捷途旅行者 7 / 自由者 7 黑武士版上市：原厂哑光黑涂装，焕新价 10.59 万元起",
       "description": "IT之家 12 月 12 日消息，捷途旅行者 7 与自由者 7 的黑武士版已于 12 月 10 日正式上市。旅行者 7 黑武士版官方指导价 16.59 万元起，超级焕新价 15.19 万元起；自由者 7 黑武士版官方指导价 12.99 万元起，超级焕新价 10.59 万元起。IT之家汇总如下：\n\n全新旅行者 7 黑武士版正式上市\n车型上市指导价超级焕新价\n发现16.59 万元15.19 万元\n穿越17.59 万元16.19 万元\n\n\n全新自由者 7 黑武士版正式上市\n车型上市指导价超级焕新价\n舒享12.99 万元10.59 万元\n舒享 +13.59 万元11.19 万元\n\n\n两款黑武士版与对应普通版的基础配置保持一致，官方指导价统一高出 6000 元。\n新车全系采用影武黑哑光车漆，官方数据显示其黑度提升 20%，耐擦洗性提升 50%，哑光质感可维持 10 年，并能在零下 40℃ 环境下抵抗碎石冲击。车标经过熏黑处理，搭配红色制动卡钳，座椅加入 JMK 专属刺绣。\n\n旅行者 7 黑武士版定位于硬派取向的方盒子 SUV。其搭载 2.0TGDI 发动机，最大功率 187 千瓦，峰值扭矩 390 牛 · 米，匹配 7 挡湿式双离合变速箱与 XWD 全自动智能四驱系统，配有智能限滑差速锁，并支持“7+X”一键越野模式。车身采用 81% 高强度钢笼式结构，轴距为 2800 毫米。座舱配备 15.6 英寸 2.5K 中控屏，搭载高通骁龙 8255 芯片，高配车型提供前排座椅加热、通风、按摩及 23 扬声器音响。WLTC 综合油耗为 8.78 升 / 100 公里。\n\n自由者 7 黑武士版则偏向城市通勤与轻户外场景，采用 1.5TD 发动机，最大功率 135 千瓦，峰值扭矩 290 牛 · 米，匹配 7 挡湿式双离合变速箱，全系为前轮驱动。其车身尺寸为 4749（含尾部储物箱）×1967×1840 毫米，轴距同为 2800 毫米，最小离地间隙 185 毫米，接近角 27 度、离去角 28 度。座舱同样配备 15.6 英寸 2.5K 屏幕，搭载骁龙 8155，支持 HiCar 与 CarPlay，高配车型提供前排座椅加热、通风及 9 扬声器音响。WLTC 综合油耗为 7.9 升 / 100 公里。",
@@ -39,60 +62,6 @@
       "section": "core-businesses",
       "subCategory": "mobile-chips",
       "tagScore": 16,
-      "crossTags": [
-        {
-          "type": "stakeholder",
-          "id": "oem"
-        }
-      ]
-    },
-    {
-      "title": "曝高通 SM8A75 改用笔记本电脑式封装：取消内存与处理器堆叠，主板空间压力骤增",
-      "description": "IT之家 12 月 12 日消息，据科技媒体 Notebookcheck 今日报道，高通第七代骁龙 8 超级至尊版（Snapdragon 8 Elite Extreme Gen 7）芯片（SM8A75）将不再采用智能手机沿用多年的 PoP 堆叠封装，而是将采用类似笔记本电脑处理器的封装方案。\n简单来说，高通第七代骁龙 8 超级至尊版平台不会再把运行内存堆叠在处理器上方进行封装，而是将内存作为独立芯片置于手机主板上。\n\nNotebookcheck 此前曾报道称，SM8A75 将取消 LPDDR6 内存支持，仅保留 LPDDR5X。根据其获取到的工程样片信息，RAM 芯片将从堆叠形式改为独立芯片。这一设计与其骁龙 X Elite 的封装逻辑一致：裸片直接暴露在封装表面，内存另行焊接在 PCB 上。\n这也解释了 LPDDR6 为何从 SM8A75 的支持列表中消失。LPDDR6 将内存总线从 64bit 扩展至 96bit，在 Extreme Gen 6 上，仅 LPDDR6 版本的封装顶部就需要 1,295 个引脚（对应的 LPDDR5X 封装方案为 496 引脚）。而当其移至主板上后，这部分就必须经由手机 PCB 重新布线，其工程复杂度远高于将内存芯片直接堆叠在 SoC 之上。而在用户心目中，LPDDR6 对旗舰机型来说可谓是不可或缺的一环，所以手机厂商就只能自己想办法去解决这些困难。\n\n就目前已知信息，SM8A75 的裸片封装尺寸为 14.1×17.5mm。作为参考，骁龙 8 Elite Gen 6 将 SoC 与内存整合在 14.0×15.95mm 的封装内，面积约 223mm²；Extreme Gen 6 将 RAM 偏移至一侧后，封装面积增至 21.2×14.0mm，约 297mm²。小米此前表示，只有机身尺寸更大的小米 18 Pro Max 才能够容纳后者。\n按照 Notebookcheck 估算，若将一颗常见的 12.4×15 毫米 LPDDR5X 芯片与 SM8A75 并排封装，两者合计占用面积约 433mm²（尚未计算用于走线的额外空间），接近 8 Elite Gen 6 的两倍，较 Extreme Gen 6 也多出约 46%。\n很显然，这一变化最直接的影响是将增加手机内部的主板空间压力，内存芯片多占用的部分通常只能从电池或周边组件中挤占。以当前约 950 Wh/L 的能量密度估算，较 8 Elite Gen 6 多出的约 210mm² 面积，相当于挤占 250mAh 的电池容量；若用于马达升级，这部分空间足以容纳小米 18 Pro Max 所采用的 0916C（9×16mm） X 轴线性马达，甚至为 12×16mm 的顶部扬声器留出余量。\n\n除此之外，散热很可能也是高通选择这一封装的首要考量。高通骁龙 X Elite、骁龙 X2 Elite 也采用了裸片位于封装顶部、LPDDR5X 内存单独焊接在主板上的设计。这种布局可以让散热器或 VC 均热板直接接触处理器裸片。对于 SM8A75 来说，取消顶部内存后，处理器裸片也能更直接地接触手机散热系统。\n但相应地，高通压力减小的代价会转移给手机厂商：在旗舰机常见的双层夹心式主板中，通常只有靠近均热板的那一层能够获得直接散热接触。如果处理器和独立内存芯片占据同一层的大量空间，则意味着 UFS 闪存等其他发热组件可能被迫移至内层主板，导致热量滞留在两层板之间。\nNotebookcheck 以 iQOO 16 为例，这类不看重相机模组的机型，原本可以将主芯片集中布置在同一块主板上，从而获得较好的散热条件。而现在，这类厂商恐怕只能在“扩大主板、缩小电池”或“改用双层主板、放弃单层散热优势”之间进行取舍。\n相比之下，苹果与三星则走了另一条路径。苹果 A20 Pro 将 DRAM 与处理器放在同一个封装内，但内存位于处理器一侧；三星据称也计划采用 FOWLP-SbS 方案（FOWLP-SbS 为扇出型晶圆级封装中的并排布局方案，SoC 与 DRAM 水平放置而非垂直堆叠），在 Exynos 2700 上采用类似设计，同时保留 LPDDR6 支持。高通则将内存选型、采购以及随之而来的主板空间分配，留给了手机厂商自行抉择。\n相关阅读：\n\n《高通与华为达成逻辑折叠芯片技术相关专利授权，韬定律加速出海》\n\n《消息称高通下一代旗舰芯片 SM8A75 内存规格倒退：不再支持 LPDDR6》\n\n《高通安蒙预告：将在 MWC 发布采用 HBC 架构的小尺寸芯片》",
-      "content": "<p data-vmark=\"b7ce\">IT之家 12 月 12 日消息，据科技媒体 Notebookcheck 今日报道，高通第七代骁龙 8 超级至尊版（Snapdragon 8 Elite Extreme Gen 7）芯片（SM8A75）将不再采用智能手机沿用多年的 PoP 堆叠封装，而是将采用类似笔记本电脑处理器的封装方案。</p><p data-vmark=\"51df\">简单来说，高通第七代骁龙 8 超级至尊版平台不会再把运行内存堆叠在处理器上方进行封装，而是将内存作为独立芯片置于手机主板上。</p><p data-vmark=\"bb9a\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/81d0545b-16bc-4a48-ae1b-bb8facf8255e.png\" w=\"1440\" h=\"810\" data-weibo=\"0\" data-vmark=\"d2f2\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"7be0\">Notebookcheck 此前曾报道称，SM8A75 将取消 LPDDR6 内存支持，仅保留 LPDDR5X。根据其获取到的工程样片信息，RAM 芯片将从堆叠形式改为独立芯片。这一设计与其骁龙 X Elite 的封装逻辑一致：裸片直接暴露在封装表面，内存另行焊接在 PCB 上。</p><p data-vmark=\"5e68\">这也解释了 LPDDR6 为何从 SM8A75 的支持列表中消失。LPDDR6 将内存总线从 64bit 扩展至 96bit，在 Extreme Gen 6 上，仅 LPDDR6 版本的封装顶部就需要 1,295 个引脚（对应的 LPDDR5X 封装方案为 496 引脚）。而当其移至主板上后，这部分就必须经由手机 PCB 重新布线，其工程复杂度远高于将内存芯片直接堆叠在 SoC 之上。而在用户心目中，LPDDR6 对旗舰机型来说可谓是不可或缺的一环，所以手机厂商就只能自己想办法去解决这些困难。</p><p data-vmark=\"7699\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/cb4b7842-9095-4898-9924-d4cc7d950bd0.jpg\" w=\"1440\" h=\"1080\" data-weibo=\"1\" data-vmark=\"bb5e\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"8eee\">就目前已知信息，SM8A75 的裸片封装尺寸为 14.1×17.5mm。作为参考，骁龙 8 Elite Gen 6 将 SoC 与内存整合在 14.0×15.95mm 的封装内，面积约 223mm²；Extreme Gen 6 将 RAM 偏移至一侧后，封装面积增至 21.2×14.0mm，约 297mm²。小米此前表示，只有机身尺寸更大的小米 18 Pro Max 才能够容纳后者。</p><p data-vmark=\"e686\">按照 Notebookcheck 估算，若将一颗常见的 12.4×15 毫米 LPDDR5X 芯片与 SM8A75 并排封装，两者合计占用面积约 433mm²（尚未计算用于走线的额外空间），接近 8 Elite Gen 6 的两倍，较 Extreme Gen 6 也多出约 46%。</p><p data-vmark=\"1690\">很显然，这一变化最直接的影响是将增加手机内部的主板空间压力，内存芯片多占用的部分通常只能从电池或周边组件中挤占。以当前约 950 Wh/L 的能量密度估算，较 8 Elite Gen 6 多出的约 210mm² 面积，相当于挤占 250mAh 的电池容量；若用于马达升级，这部分空间足以容纳小米 18 Pro Max 所采用的 0916C（9×16mm） X 轴线性马达，甚至为 12×16mm 的顶部扬声器留出余量。</p><p data-vmark=\"e1fa\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d392548f-afd7-470c-832e-67bbb2245df5.png\" w=\"1268\" h=\"1006\" data-weibo=\"2\" data-vmark=\"2b91\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"cde6\">除此之外，散热很可能也是高通选择这一封装的首要考量。高通骁龙 X Elite、骁龙 X2 Elite 也采用了裸片位于封装顶部、LPDDR5X 内存单独焊接在主板上的设计。这种布局可以让散热器或 VC 均热板直接接触处理器裸片。对于 SM8A75 来说，取消顶部内存后，处理器裸片也能更直接地接触手机散热系统。</p><p data-vmark=\"cd9d\">但相应地，高通压力减小的代价会转移给手机厂商：在旗舰机常见的双层夹心式主板中，通常只有靠近均热板的那一层能够获得直接散热接触。如果处理器和独立内存芯片占据同一层的大量空间，则意味着 UFS 闪存等其他发热组件可能被迫移至内层主板，导致热量滞留在两层板之间。</p><p data-vmark=\"fad0\">Notebookcheck 以 <span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/09/30/25fefbf0-6085-4e28-af0e-f7b3ff6611bd.png?x-bce-process=image/format,f_auto\" data-topic-id=\"68330\">iQOO 16</span> 为例，这类不看重相机模组的机型，原本可以将主芯片集中布置在同一块主板上，从而获得较好的散热条件。而现在，这类厂商恐怕只能在“扩大主板、缩小电池”或“改用双层主板、放弃单层散热优势”之间进行取舍。</p><p data-vmark=\"bcb8\">相比之下，苹果与三星则走了另一条路径。苹果 A20 Pro 将 DRAM 与处理器放在同一个封装内，但内存位于处理器一侧；三星据称也计划采用 FOWLP-SbS 方案（FOWLP-SbS 为扇出型晶圆级封装中的并排布局方案，SoC 与 DRAM 水平放置而非垂直堆叠），在 Exynos 2700 上采用类似设计，同时保留 LPDDR6 支持。高通则将内存选型、采购以及随之而来的主板空间分配，留给了手机厂商自行抉择。</p><p data-vmark=\"db4c\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"7a89\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/009/852.htm\">高通与华为达成逻辑折叠芯片技术相关专利授权，韬定律加速出海</a>》</p></li><li><p data-vmark=\"42f5\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/034/360.htm\">消息称高通下一代旗舰芯片 SM8A75 内存规格倒退：不再支持 LPDDR6</a>》</p></li><li><p data-vmark=\"e09f\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/035/977.htm\">高通安蒙预告：将在 MWC 发布采用 HBC 架构的小尺寸芯片</a>》</p></li></ul>",
-      "url": "https://www.ithome.com/1/040/954.htm",
-      "link": "https://www.ithome.com/1/040/954.htm",
-      "pubDate": "Sat, 12 Dec 2026 07:26:06 GMT",
-      "isoDate": "2026-12-12T07:26:06.000Z",
-      "author": "",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "sourceGroup": "tech",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "tagScore": 81,
-      "crossTags": [
-        {
-          "type": "competitor",
-          "id": "apple"
-        },
-        {
-          "type": "competitor",
-          "id": "huawei"
-        },
-        {
-          "type": "stakeholder",
-          "id": "oem"
-        }
-      ]
-    },
-    {
-      "title": "vivo S70 旗舰版配置汇总：骁龙 8s Gen4、6.59 英寸直屏，12 月 14 日发布",
-      "description": "IT之家 12 月 12 日消息，vivo S70 系列手机将于 12 月 14 日 19:00 发布，博主 @数码闲聊站 今日对旗舰版机型的配置进行了爆料汇总。\nIT之家整理如下：\n\n6.59 英寸 1.5K+120Hz LTPS 直屏，1.38mm 四等边，金属中框，玻璃机身；\n\n骁龙 8s Gen4 处理器，8000mAh 电池 +90W 快充；\n\n前置 50Mp 镜头，后置 50Mp 云台级大底主摄 +8Mp 超广角 +64Mp LYTIA 610 74mm 潜望长焦，变焦闪光灯，闪光人像套装；\n\nX 轴马达，超声波指纹，IP68，7.99mm/210g\n\n\nvivo S70 系列新机由田曦薇担任 S70 系列美学大使，提供闪光人像专业套装（需单独购买），分为 vivo S70、S70 旗舰版两款机型。官方现已公布新机三款配色：雪地精灵、晴空蓝、星空黑。\n镜头模组是这款手机背部设计的重点。新机采用横向大矩阵 Deco，模组边缘以圆润的弧线过渡，并带有一圈淡淡的彩色装饰。两颗较大的圆形镜头上下排列，旁边还布置了闪光灯和一颗独立圆形元件，整体布局比较规整。镜头外围的金属质感装饰环，也让整个模组更有层次感。\n\n▲ IT之家开箱：vivo S70 旗舰版",
-      "content": "<p data-vmark=\"ee30\">IT之家 12 月 12 日消息，vivo S70 系列手机将于 12 月 14 日 19:00 发布，博主 @数码闲聊站 今日对旗舰版机型的配置进行了爆料汇总。</p><p data-vmark=\"18f3\"><strong>IT之家整理如下：</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"a0d6\">6.59 英寸 1.5K+120Hz LTPS 直屏，1.38mm 四等边，金属中框，玻璃机身；</p></li><li><p data-vmark=\"cdf2\">骁龙 8s Gen4 处理器，8000mAh 电池 +90W 快充；</p></li><li><p data-vmark=\"a8f5\">前置 50Mp 镜头，后置 50Mp 云台级大底主摄 +8Mp 超广角 +64Mp LYTIA 610 74mm 潜望长焦，变焦闪光灯，闪光人像套装；</p></li><li><p data-vmark=\"27e6\">X 轴马达，超声波指纹，IP68，7.99mm/210g</p></li></ul><p data-vmark=\"3e20\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/11db40ef-2b18-49b5-bc39-f26536565ce9.png\" w=\"750\" h=\"334\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fm.weibo.cn%2Fdetail%2F5375252391264796%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"2,0\"  data-vmark=\"e4bb\"></p><p data-vmark=\"62fb\">vivo S70 系列新机由田曦薇担任 S70 系列美学大使，提供闪光人像专业套装（需单独购买），分为 vivo S70、S70 旗舰版两款机型。官方现已公布新机三款配色：雪地精灵、晴空蓝、星空黑。</p><p data-vmark=\"401a\">镜头模组是这款手机背部设计的重点。新机采用横向大矩阵 Deco，模组边缘以圆润的弧线过渡，并带有一圈淡淡的彩色装饰。两颗较大的圆形镜头上下排列，旁边还布置了闪光灯和一颗独立圆形元件，整体布局比较规整。镜头外围的金属质感装饰环，也让整个模组更有层次感。</p><p data-vmark=\"4e7f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/dbfbaf96-d4c5-4a69-8371-ac1f3e4177c5.jpg\" w=\"1440\" h=\"960\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"5dc9\"></p><figcaption>▲ IT之家开箱：vivo S70 旗舰版</figcaption><p class=\"j_iframe_show ithome-content-placeholder\" data-vmark=\"08e9\" style=\"text-align: center;\"><iframe src=\"https://img.ithome.com/app/calendar/event_card.html?id=5322\" frameborder=\"no\"></iframe></p>",
-      "url": "https://www.ithome.com/1/040/947.htm",
-      "link": "https://www.ithome.com/1/040/947.htm",
-      "pubDate": "Sat, 12 Dec 2026 06:49:34 GMT",
-      "isoDate": "2026-12-12T06:49:34.000Z",
-      "author": "",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "sourceGroup": "tech",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "tagScore": 11,
       "crossTags": [
         {
           "type": "stakeholder",
