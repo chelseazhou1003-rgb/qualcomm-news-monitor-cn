@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T17:11:14.418Z",
-  "totalArticles": 8,
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T06:01:27.316Z",
+  "totalArticles": 7,
   "sections": [
     {
       "id": "core-businesses",
@@ -31,7 +31,7 @@
     {
       "id": "stakeholders",
       "title": "关键利益相关方",
-      "count": 6
+      "count": 2
     }
   ]
 }
