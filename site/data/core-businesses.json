@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T22:55:05.852Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T06:01:21.407Z",
   "section": "core-businesses",
   "sectionTitle": "核心业务",
-  "count": 4,
+  "count": 3,
   "articles": [
     {
       "title": "广汽埃安 Ray7 702 后驱 EMB 宁德版上市：华为智擎全栈技术赋能，限时价 13.47 万元",
@@ -39,24 +39,6 @@
       "section": "core-businesses",
       "subCategory": "mobile-chips",
       "tagScore": 6,
-      "crossTags": []
-    },
-    {
-      "title": "开源模拟器 / 虚拟化工具 QEMU 11.2 发布：支持英特尔 APX 指令模拟、新增安全控制机制",
-      "description": "IT之家 12 月 16 日消息，据科技媒体 Linuxiac 今天报道，开源计算机模拟器及虚拟化软件 QEMU 11.2 现已发布，新增对英特尔 APX 的支持，引入新的安全控制机制，并扩展 ARM 与 RISC-V 的模拟能力。\n\nx86 方面，QEMU 的微型代码生成器（IT之家注：TCG）如今可以模拟英特尔 APX 指令，包含 NCI、NDD 和 NF 等特性。采用 AMD 安全加密虚拟化（SEV）技术的虚拟机也新增了对 debug-swap 和安全时间戳计数器（Secure TSC）功能的支持。\n同时，本次更新在 ARM 模拟方面迎来重大升级，新增 9 项架构特性的支持，引入 Cortex-M85 CPU 模型及两款全新的开发板模型。树莓派 4 Model B 则新增随机数生成器、温度传感器、PCI 控制器及以太网设备的模拟支持。\nRISC-V 方面，新版本新增 Milk-V Duo 和服务器平台参考板的支持，引入新的指令集扩展，并对 KVM 状态管理及迁移功能作出多项改进。高通 Hexagon 模拟能力也得到大幅扩展，新增 5 款 CPU 模型，并支持模拟骁龙 X2 Elite 等多款骁龙平台的 DSP 子系统。\n此外，本次更新移除了面向 32 位 Arm 和 i386 架构的 EDK2 固件构建版本。AF_ALG 加密后端也已被标记为弃用，将在未来的版本中移除。Rust 集成仍处于实验阶段，启用 Rust 的构建现需使用 Meson 1.12。",
-      "content": "<p data-vmark=\"7854\">IT之家 12 月 16 日消息，据科技媒体 Linuxiac 今天报道，开源计算机模拟器及虚拟化软件 QEMU 11.2 现已发布，新增对英特尔 APX 的支持，引入新的安全控制机制，并扩展 ARM 与 RISC-V 的模拟能力。</p><p style=\"text-align: center;\" data-vmark=\"9cae\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9cd2d8fc-4880-48e6-abfe-40b40274e101.png\" w=\"1440\" h=\"810\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"4284\"></p><p data-vmark=\"f96d\">x86 方面，<strong>QEMU 的微型代码生成器（IT之家注：TCG）如今可以模拟英特尔 APX 指令</strong>，包含 NCI、NDD 和 NF 等特性。采用 AMD 安全加密虚拟化（SEV）技术的虚拟机也新增了对 debug-swap 和安全时间戳计数器（Secure TSC）功能的支持。</p><p data-vmark=\"9498\">同时，本次更新在 ARM 模拟方面迎来重大升级，<strong>新增 9 项架构特性的支持</strong>，引入 Cortex-M85 CPU 模型及两款全新的开发板模型。树莓派 4 Model B 则新增随机数生成器、温度传感器、PCI 控制器及以太网设备的模拟支持。</p><p data-vmark=\"8a50\">RISC-V 方面，新版本新增 Milk-V Duo 和服务器平台参考板的支持，引入新的指令集扩展，并对 KVM 状态管理及迁移功能作出多项改进。高通 Hexagon 模拟能力也得到大幅扩展，新增 5 款 CPU 模型，并支持模拟骁龙 X2 Elite 等多款骁龙平台的 DSP 子系统。</p><p data-vmark=\"19ad\">此外，本次更新移除了面向 32 位 Arm 和 i386 架构的 EDK2 固件构建版本。AF_ALG 加密后端也已被标记为弃用，将在未来的版本中移除。Rust 集成仍处于实验阶段，启用 Rust 的构建现需使用 Meson 1.12。</p>",
-      "url": "https://www.ithome.com/1/043/069.htm",
-      "link": "https://www.ithome.com/1/043/069.htm",
-      "pubDate": "Wed, 16 Dec 2026 10:38:48 GMT",
-      "isoDate": "2026-12-16T10:38:48.000Z",
-      "author": "",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "sourceGroup": "tech",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "",
-      "tagScore": 0,
       "crossTags": []
     },
     {
