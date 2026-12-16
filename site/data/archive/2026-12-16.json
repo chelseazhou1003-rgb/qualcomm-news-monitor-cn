@@ -1,8 +1,141 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T06:01:15.946Z",
-  "count": 3,
+  "generatedAt": "2026-12-16T11:13:51.307Z",
+  "count": 8,
   "articles": [
+    {
+      "title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
+      "description": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常\r\n· 国行 Switch 将于 12 月 31 日停止维修\r\n· 问界新 M7 上市，增程版 28.98 万元起\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "content": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常\r\n· 国行 Switch 将于 12 月 31 日停止维修\r\n· 问界新 M7 上市，增程版 28.98 万元起<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+      "url": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
+      "link": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pubDate": "Wed, 16 Dec 2026 00:18:55 +0000",
+      "isoDate": "2026-12-16T00:18:55.000Z",
+      "author": "郑廷旭",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "tagScore": 2,
+      "crossTags": []
+    },
+    {
+      "title": "比前代贵约 25%：曝高通第六代骁龙 8 超级至尊版芯片采购价最高 350 美元",
+      "description": "IT之家 12 月 16 日消息，消息源 Lanzuk（yeux1122）于 12 月 14 日在 Naver 博客发帖，称高通第六代骁龙 8 超级至尊版（Snapdragon 8 Elite Extreme Gen 6，型号 SM8975）芯片采购价约为 320 至 350 美元（IT之家注：现汇率约合 2,146 至 2,348 元人民币）。\n消息源还透露高通第六代骁龙 8 至尊版（Snapdragon 8 Elite Gen 6，型号 SM8950）芯片的采购价格约为 280 至 320 美元（现汇率约合 1,878 至 2,146 元人民币）。\n作为对比，2025 年的高通第五代骁龙 8 至尊版采购成本费用约为 240~280 美元（现汇率约合 1,610 ~ 1,878 元人民币），而 2024 年的高通骁龙 8 至尊版芯片采购成本价格约为 220 美元（现汇率约合 1,476 元人民币）。\n\n如果按照最高采购成本计算，相比较高通第五代骁龙 8 至尊版，高通第六代骁龙 8 超级至尊版采购成本高出 25%。\n科技媒体 PhoneArena 指出，适用于三星 Galaxy 旗舰手机的“for Galaxy”定制芯片，其单颗采购成本最多可以比标准合约价低 16%。\n业内人士透露，高通给出如何丰厚折扣的背后，是担心第六代骁龙 8 超级至尊版定价过高，会促使三星为 Galaxy S27 Ultra 改用性能出色、价格更低的自研 Exynos 2700。\n消息源透露三星 2nm 制程的 Exynos 2700 据称报价为 250 至 280 美元（现汇率约合 1,677 至 1,878 元人民币），低于高通新品，有望成为部分厂商控制成本的备选方案。\n此前有消息称，三星可能在欧洲版 Galaxy S27 和 S27+ 上采用该芯片，而 Galaxy S27 Ultra 会采用高通第六代骁龙 8 超级至尊版芯片。\n制程方面，骁龙 8 Elite Extreme Gen 6 与标准版都将首次采用台积电 2nm 工艺。Galaxy S27 Ultra 搭载的芯片基于台积电 N2P 节点，将成为三星首款搭载 GAA（环绕栅极）架构芯片的 Ultra 机型。\n\n左侧为 FinFET 架构，右侧为环栅架构",
+      "content": "<p data-vmark=\"c57a\">IT之家 12 月 16 日消息，消息源 Lanzuk（yeux1122）于 12 月 14 日在 Naver 博客发帖，<strong>称高通第六代骁龙 8 超级至尊版（Snapdragon 8 Elite Extreme Gen 6，型号 SM8975）芯片采购价约为 320 至 350 美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 2,146 至 2,348 元人民币）</span>。</strong></p><p data-vmark=\"4e75\">消息源还透露高通第六代骁龙 8 至尊版（Snapdragon 8 Elite Gen 6，型号 SM8950）芯片的采购价格约为 280 至 320 美元<span class=\"exch-money-value\">（现汇率约合 1,878 至 2,146 元人民币）</span>。</p><p data-vmark=\"15fb\">作为对比，2025 年的高通第五代骁龙 8 至尊版采购成本费用约为 240~280 美元<span class=\"exch-money-value\">（现汇率约合 1,610 ~ 1,878 元人民币）</span>，而 2024 年的高通骁龙 8 至尊版芯片采购成本价格约为 220 美元<span class=\"exch-money-value\">（现汇率约合 1,476 元人民币）</span>。</p><p style=\"text-align: center;\" data-vmark=\"07ea\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8802921b-596d-4441-bd94-d243e4b2ee4e.png?x-bce-process=image/format,f_auto\" w=\"1123\" h=\"1946\" data-mpos=\"2,2\" data-weibo=\"0\"  data-snap-from=\"%7B%22from%22%3A%22x%22%2C%22url%22%3A%22https%3A%2F%2Fx.com%2Fyabhishekhd%2Fstatus%2F1976628965604553189%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"4279\" class=\"no-alt-img\"></p><p data-vmark=\"505c\">如果按照最高采购成本计算，相比较高通第五代骁龙 8 至尊版，<strong>高通第六代骁龙 8 超级至尊版采购成本高出 25%。</strong></p><p data-vmark=\"8e81\">科技媒体 PhoneArena 指出，适用于三星 Galaxy 旗舰手机的“for Galaxy”定制芯片，<strong>其单颗采购成本最多可以比标准合约价低 16%。</strong></p><p data-vmark=\"ce90\">业内人士透露，高通给出如何丰厚折扣的背后，是担心第六代骁龙 8 超级至尊版定价过高，会促使三星为 Galaxy S27 Ultra 改用性能出色、价格更低的自研 Exynos 2700。</p><p data-vmark=\"a26f\">消息源透露三星 2nm 制程的 Exynos 2700 据称报价为 250 至 280 美元<span class=\"exch-money-value\">（现汇率约合 1,677 至 1,878 元人民币）</span>，低于高通新品，有望成为部分厂商控制成本的备选方案。</p><p data-vmark=\"f85f\">此前有消息称，三星可能在欧洲版 Galaxy S27 和 S27+ 上采用该芯片，而 <strong>Galaxy S27 Ultra 会采用高通第六代骁龙 8 超级至尊版芯片。</strong></p><p data-vmark=\"0daf\">制程方面，骁龙 8 Elite Extreme Gen 6 与标准版都将首次采用台积电 2nm 工艺。Galaxy S27 Ultra 搭载的芯片基于台积电 N2P 节点，将成为三星首款搭载 GAA（环绕栅极）架构芯片的 Ultra 机型。</p><p style=\"text-align: center;\" data-vmark=\"271b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0a7783ae-b7a0-4ec1-b134-f0330fc14590.png?x-bce-process=image/format,f_auto\" w=\"1173\" h=\"599\" data-weibo=\"1\" data-vmark=\"ee54\" class=\"no-alt-img\"></p><figcaption>左侧为 FinFET 架构，右侧为环栅架构</figcaption>",
+      "url": "https://www.ithome.com/1/042/575.htm",
+      "link": "https://www.ithome.com/1/042/575.htm",
+      "pubDate": "Wed, 16 Dec 2026 02:12:12 GMT",
+      "isoDate": "2026-12-16T02:12:12.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "semiconductors",
+      "tagScore": 29,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        },
+        {
+          "type": "stakeholder",
+          "id": "foundry"
+        }
+      ]
+    },
+    {
+      "title": "摩托罗拉首款宽折叠手机 Razr Flex 27 再曝：内 6.92 / 外 4.97 英寸，5000mAh 电池",
+      "description": "IT之家 12 月 16 日消息，科技媒体 WinFuture 昨日（12 月 15 日）发布博文，分享了一组宣传图，展示了摩托罗拉首款宽折叠手机 Razr Flex 27，并曝光了完整规格。\n屏幕方面，这款折叠手机内屏为 6.92 英寸 LTPO 折叠 AMOLED，最高刷新率 165Hz，分辨率 2364×1728。外屏为 4.97 英寸，分辨率 1736×1140，采用康宁大猩猩玻璃 3，原文介绍称发光强度最高为 7,000 坎德拉（Candela），不过配图显示为尼特（nits）。\n\nIT之家注：坎德拉是指发光强度，表示光源在某个方向上的发光能力。而手机行业常用的尼特（nits）是指亮度，即每平方米的发光强度，1 cd/m² 等于 1 尼特，原文和配图介绍存在出入。\n\n芯片方面，这款折叠手机采用高通第五代骁龙 8 芯片，主频最高 3.8GHz，搭配 12GB 内存，存储有 256GB 和 512GB 两种。\n影像方面，后置为两颗 5,000 万像素镜头：主摄采用索尼 LYTIA L910 传感器，光圈 F/1.68；超广角镜头兼顾微距；前置为 3,200 万像素。\n\n\n电池容量 5000mAh，支持 60W 有线和 30W 无线快充。机身支持 Wi-Fi 7、蓝牙 6.0 和 NFC，预装 Android 17，音效由 Bang & Olufsen 调校。机身通过美军标 810H 认证，但没有 IP 防护等级，不具备官方防水防尘能力。\n售价方面，Fnac 西班牙站标价为 1,799 欧元（现汇率约合 12,971 元人民币）（12GB+256GB 版本），提供 Coriander 米色和 Dark Botanical 深绿两种配色。\nCoriander 米色渲染图如下：\n\nDark Botanical 深绿渲染图如下：",
+      "content": "<p data-vmark=\"bd12\">IT之家 12 月 16 日消息，科技媒体 WinFuture 昨日（12 月 15 日）发布博文，分享了一组宣传图，展示了摩托罗拉首款宽折叠手机 Razr Flex 27，并曝光了完整规格。</p><p data-vmark=\"64dc\">屏幕方面，这款折叠手机内屏为 6.92 英寸 LTPO 折叠 AMOLED，最高刷新率 165Hz，分辨率 2364×1728。外屏为 4.97 英寸，分辨率 1736×1140，采用康宁大猩猩玻璃 3，原文介绍称发光强度最高为 7,000 坎德拉（Candela），不过配图显示为尼特（nits）。</p><p data-vmark=\"9fe8\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/283eaa55-984b-491e-af65-30fe4c99361a.png?x-bce-process=image/format,f_auto\" w=\"500\" h=\"500\" data-vmark=\"8a4c\" data-weibo=\"0\" class=\"no-alt-img\"></p><p data-vmark=\"1ee9\">IT之家注：坎德拉是指发光强度，表示光源在某个方向上的发光能力。而手机行业常用的尼特（nits）是指亮度，即每平方米的发光强度，1 cd/m² 等于 1 尼特，<strong>原文和配图介绍存在出入</strong>。</p><p data-vmark=\"8d58\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4ec20b1e-4f8c-41a3-93a6-e09f95c8fa4b.png?x-bce-process=image/format,f_auto\" w=\"660\" h=\"371\" data-vmark=\"8366\" data-weibo=\"1\" class=\"no-alt-img\"></p><p data-vmark=\"8c22\">芯片方面，这款折叠手机采用高通第五代骁龙 8 芯片，主频最高 3.8GHz，搭配 12GB 内存，存储有 256GB 和 512GB 两种。</p><p data-vmark=\"c265\">影像方面，后置为两颗 5,000 万像素镜头：主摄采用索尼 LYTIA L910 传感器，光圈 F/1.68；超广角镜头兼顾微距；前置为 3,200 万像素。</p><p data-vmark=\"21fd\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5dd24f8a-136c-488e-8932-7e141569696c.png?x-bce-process=image/format,f_auto\" w=\"500\" h=\"500\" data-vmark=\"a1be\" data-weibo=\"2\" class=\"no-alt-img\"></p><p data-vmark=\"0144\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/74c4e273-0c07-43ff-8aff-7b4ee513addd.png?x-bce-process=image/format,f_auto\" w=\"500\" h=\"500\" data-vmark=\"5246\" data-weibo=\"3\" class=\"no-alt-img\"></p><p data-vmark=\"a64c\">电池容量 5000mAh，支持 60W 有线和 30W 无线快充。机身支持 Wi-Fi 7、蓝牙 6.0 和 NFC，预装 Android 17，音效由 Bang &amp; Olufsen 调校。机身通过美军标 810H 认证，但没有 IP 防护等级，不具备官方防水防尘能力。</p><p data-vmark=\"d877\">售价方面，Fnac 西班牙站标价为 1,799 欧元<span class=\"exch-money-value \">（现汇率约合 12,971 元人民币）</span>（12GB+256GB 版本），提供 Coriander 米色和 Dark Botanical 深绿两种配色。</p><p data-vmark=\"2aa1\">Coriander 米色渲染图如下：</p><p data-nine-grid=\"1,spread\" data-vmark=\"952f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e1715aa2-14f4-49aa-8cce-db4e655d1654.jpg\" w=\"500\" h=\"500\" data-weibo=\"4\" class=\"nowebp no-alt-img\" data-vmark=\"e0ae\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/67b1a09c-b702-4893-8c04-79a219e913df.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8ec7901c-a638-4972-9e71-6c937cb08d5a.jpg\" w=\"500\" h=\"500\" data-weibo=\"5\" class=\"nowebp no-alt-img\" data-vmark=\"60ae\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/f4a2418e-7177-4000-aa40-121d2d892526.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7a4fa096-50b7-46cb-8c1e-e283b7df8356.jpg\" w=\"500\" h=\"500\" data-weibo=\"6\" class=\"nowebp no-alt-img\" data-vmark=\"d39b\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/a8aa3623-ea72-49b1-85fb-08d1f13b10bb.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8e4123c3-5779-4ec7-aa5f-993e68725f02.jpg\" w=\"500\" h=\"500\" data-weibo=\"7\" class=\"nowebp no-alt-img\" data-vmark=\"ac12\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/f2fa5669-51c3-4a57-ad52-0ce3b6a57244.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b65d9b16-9514-4f02-ba2b-2913ff927a61.jpg\" w=\"500\" h=\"500\" data-weibo=\"8\" class=\"nowebp no-alt-img\" data-vmark=\"13c3\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/db717f87-b15d-4a9c-a4f2-ef5894f9f49c.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7043df84-1c8d-4cfc-91c2-e64280f9554a.jpg\" w=\"500\" h=\"500\" class=\"nowebp no-alt-img\" data-vmark=\"e493\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/539697e4-2e63-478c-b97e-2f4afacc7465.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ad38702d-ccc8-4ccb-b257-53353bbb2a7a.jpg\" w=\"500\" h=\"500\" class=\"nowebp no-alt-img\" data-vmark=\"bcdd\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/b4f5f865-8a99-4176-8540-bb1fddee14ff.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f31209c8-66d1-461c-918a-51d3b163c2ea.jpg\" w=\"500\" h=\"500\" class=\"nowebp no-alt-img\" data-vmark=\"4cca\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/9e9b8c98-3b26-439a-a1bc-f122e646809e.jpg\"></p><p data-vmark=\"dfba\">Dark Botanical 深绿渲染图如下：</p><p data-nine-grid=\"1,spread\" data-vmark=\"9ff7\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/480587f0-1799-4496-802b-ff61161d5199.jpg\" w=\"500\" h=\"500\" class=\"nowebp no-alt-img\" data-vmark=\"ae6e\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/090a3f97-5c43-4dc9-b914-43be6f2b9167.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d4d98019-6fcb-4cf4-a618-19795e1cf608.jpg\" w=\"500\" h=\"500\" class=\"nowebp no-alt-img\" data-vmark=\"af18\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/66ad2682-ab1a-414b-a889-d50d135f7039.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5de6801a-1365-4f8b-aade-98f705e0b482.jpg\" w=\"500\" h=\"500\" class=\"nowebp no-alt-img\" data-vmark=\"f189\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/66df0641-1345-42b5-9f58-db902771618f.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f125d0d1-c319-4685-a723-8dde9f93cbc3.jpg\" w=\"500\" h=\"500\" class=\"nowebp no-alt-img\" data-vmark=\"faed\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/863ca5de-3c1a-433b-9627-426456af6b3f.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e90cd49c-ffc3-4ef8-91c5-12693dc01f48.jpg\" w=\"500\" h=\"500\" class=\"nowebp no-alt-img\" data-vmark=\"4666\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/53c0ace8-0cac-41b2-a574-19f28fc5c080.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9716234e-abac-4d9d-a91d-83cbaee84cef.jpg\" w=\"500\" h=\"500\" class=\"nowebp no-alt-img\" data-vmark=\"7b58\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/f3a79e31-b612-4caa-83a4-39ea1a59dabe.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ba1622f5-2782-486e-92da-b99ca17f0c7b.jpg\" w=\"500\" h=\"500\" class=\"nowebp no-alt-img\" data-vmark=\"e8bc\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/2fa640d4-cc19-4193-9bc8-4842a6f7493d.jpg\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d11d4eb7-3a6b-4d5e-9451-1f2c272ab5c1.jpg\" w=\"500\" h=\"500\" class=\"nowebp no-alt-img\" data-vmark=\"36a5\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/21534ec3-0cb7-4f9e-941b-a2e57b73607d.jpg\"></p>",
+      "url": "https://www.ithome.com/1/042/566.htm",
+      "link": "https://www.ithome.com/1/042/566.htm",
+      "pubDate": "Wed, 16 Dec 2026 01:33:25 GMT",
+      "isoDate": "2026-12-16T01:33:25.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "tagScore": 15,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        }
+      ]
+    },
+    {
+      "title": "小米 REDMI Note 18 系列发布定档 12 月 22 日，将首次带来 Pro Max 机型",
+      "description": "IT之家 12 月 16 日消息，@REDMI红米手机 官微今天（16 日）上午宣布，REDMI Note 18 系列手机发布定档 12 月 22 日，号称将以“超国标品质”打造新一代国民手机，更抗摔、更防水、更长续航、更流畅体验。该系列机型将提供“三杯”不同配置，并首次提供 Pro Max 版本。\n\n预告图显示，该系列机型将提供 5000 万像素主摄（预计为 Pro 及以上机型），拥有白、渐变蓝等机身配色。目前官方暂未披露新机的更多信息，IT之家将持续关注。\n就在 11 月，小米一款型号为 M077CE 的 5G 新机通过国家 3C 强制性产品认证，多名博主指向 REDMI Note 18，并披露该机采用 8888mAh 电池。\n现有爆料显示，REDMI Note 18 国行版将从上代的 8000mAh 提升至 8888mAh，全球版则为 8100mAh，两个版本均保留 45W 充电。\n除此之外，其他被提及但无法确认的参数还包括 6.99 英寸 FHD+ AMOLED 屏幕、120Hz 刷新率、骁龙 4 Gen 4 平台以及 5000 万像素主摄。\n相关阅读：\n\n《小米新机通过 3C 认证：有望为 REDMI Note 18，配备 45W 充电 + 8888mAh 电池》",
+      "content": "<p data-vmark=\"2428\">IT之家 12 月 16 日消息，@REDMI红米手机 官微今天（16 日）上午宣布，REDMI Note 18 系列手机发布定档 <strong>12 月 22 日</strong>，号称将以“超国标品质”打造新一代国民手机，更抗摔、更防水、更长续航、更流畅体验。该系列机型将提供“三杯”不同配置，并首次提供 <strong>Pro Max 版本</strong>。</p><p data-vmark=\"13c9\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/331b0617-5cca-4a67-b388-87a6bb397900.png\" w=\"1440\" h=\"1920\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"5b05\"></p><p data-vmark=\"b0d6\">预告图显示，该系列机型将提供 5000 万像素主摄（预计为 Pro 及以上机型），拥有白、渐变蓝等机身配色。目前官方暂未披露新机的更多信息，IT之家将持续关注。</p><p data-vmark=\"da5c\">就在 11 月，小米一款型号为 M077CE 的 5G 新机通过国家 3C 强制性产品认证，多名博主指向 REDMI Note 18，并披露该机采用 8888mAh 电池。</p><p data-vmark=\"317a\">现有爆料显示，REDMI Note 18 国行版将从上代的 8000mAh <strong>提升至 8888mAh</strong>，全球版则为 8100mAh，两个版本均保留 45W 充电。</p><p data-vmark=\"fb31\">除此之外，其他被提及但无法确认的参数还包括 6.99 英寸 FHD+ AMOLED 屏幕、120Hz 刷新率、骁龙 4 Gen 4 平台以及 5000 万像素主摄。</p><p data-vmark=\"c9bb\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"273a\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/032/092.htm\">小米新机通过 3C 认证：有望为 REDMI Note 18，配备 45W 充电 + 8888mAh 电池</a>》</p></li></ul><p class=\"j_iframe_show ithome-content-placeholder\" data-vmark=\"6d85\" style=\"text-align: center;\"><iframe src=\"https://img.ithome.com/app/calendar/event_card.html?id=5399\" frameborder=\"no\"></iframe></p>",
+      "url": "https://www.ithome.com/1/042/560.htm",
+      "link": "https://www.ithome.com/1/042/560.htm",
+      "pubDate": "Wed, 16 Dec 2026 01:16:46 GMT",
+      "isoDate": "2026-12-16T01:16:46.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "tagScore": 8,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        }
+      ]
+    },
+    {
+      "title": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复",
+      "description": "IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是如何打造一系列全新的小型 AI 模型来解决低质量视频流这一问题的。\n\n据IT之家了解，这些模型不仅速度极快，能够完美跟上实时视频流的节奏，而且极其轻量，几乎可以在任何设备上完全依靠本地算力运行，无需依赖云端。\n微软解释说，实时流媒体超分辨率之所以特别难以解决，是因为它受到多重因素的制约：帧预算（帧到达与显示之间的时间间隔可能短至 8.3 毫秒）、功耗与资源占用（不能占用应用程序已经在使用的硬件资源），以及处理对象的多样性（人脸、屏幕、人体、游戏渲染画面等）。\n视频流质量差通常与带宽不足有关。微软并没有去要求更高的带宽，而是采取了另一种思路：让 PC 在接收低质量视频流的同时，边接收边进行画质修复。\n那么，它是如何“修复”内容的呢？微软会派遣一个紧凑的 AI 模型来执行这项工作，并且会根据适用场景自动选择最合适的模型。微软表示，其小型 AI 模型家族已从最初的 2 个扩展到了 7 个非生成式模型，覆盖了四种不同的应用场景。\n\n实时视频流的超分辨率与单纯的照片放大完全是两码事。这三个限制条件是紧密绑定的，放宽其中任何一个都会破坏用户体验。\n——Luming Liang, Nevena Ilac Raicevic, Yiqi Zhong, Aleksander Uzelac (微软)\n\n其中一种场景专门针对人脸。事实上，这款专注于人脸的模型已经应用于搭载骁龙处理器的 Copilot+ PC 上的 Teams 应用中。此外，还有针对文本的选项、针对游戏流媒体的选项，以及一个专门修复手持拍摄视频抖动的模型。\n\n微软表示，这些模型“通过从信号本身提取证据来重建分辨率，而不是凭空捏造新内容。这确保了人脸与真人保持一致，文本清晰可读，而不是仅仅看起来‘像那么回事’。”\n这里的关键词是“紧凑”。正如微软所解释的，专注于人脸的 CPU 模型大小仅约 200KB。\n更棒的是，这些模型被设计为可以在多种硬件（包括 CPU 和 GPU）上运行，因此你并不一定需要设备配备 NPU（神经网络处理单元）才能享受这项功能。\n微软估计，目前市面上已有数亿台 PC 能够利用这次升级。不过，这在很大程度上取决于开发者 —— 他们现在可以调用 Windows 视频超分辨率（VSR）API，并将其应用到自己的项目中。\n微软这套由 AI 驱动的超分辨率工具对标了 NVIDIA DLSS 和 AMD FSR，在提升帧率和画质方面表现出色，并受到了游戏玩家的广泛好评。",
+      "content": "<p data-vmark=\"a0fe\">IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是如何打造一系列全新的小型 AI 模型来解决低质量视频流这一问题的。</p><p style=\"text-align: center;\" data-vmark=\"2b49\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/585e6e66-705a-4d7b-b232-c4da75af9801.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"720\" data-weibo=\"0\" data-vmark=\"26ff\" class=\"no-alt-img\"></p><p data-vmark=\"6bb9\">据IT之家了解，这些模型不仅速度极快，能够完美跟上实时视频流的节奏，而且极其轻量，几乎可以在任何设备上完全依靠本地算力运行，无需依赖云端。</p><p data-vmark=\"3cbf\">微软解释说，实时流媒体超分辨率之所以特别难以解决，是因为它受到多重因素的制约：帧预算（帧到达与显示之间的时间间隔可能短至 8.3 毫秒）、功耗与资源占用（不能占用应用程序已经在使用的硬件资源），以及处理对象的多样性（人脸、屏幕、人体、游戏渲染画面等）。</p><p data-vmark=\"b492\">视频流质量差通常与带宽不足有关。微软并没有去要求更高的带宽，而是采取了另一种思路：<strong>让 PC 在接收低质量视频流的同时，边接收边进行画质修复。</strong></p><p data-vmark=\"e0ed\">那么，它是如何“修复”内容的呢？微软会派遣一个紧凑的 AI 模型来执行这项工作，并且会根据适用场景自动选择最合适的模型。微软表示，其小型 AI 模型家族已从最初的 2 个扩展到了 7 个非生成式模型，覆盖了四种不同的应用场景。</p><blockquote><p data-vmark=\"2c38\">实时视频流的超分辨率与单纯的照片放大完全是两码事。这三个限制条件是紧密绑定的，放宽其中任何一个都会破坏用户体验。</p><p data-vmark=\"2744\">——Luming Liang, Nevena Ilac Raicevic, Yiqi Zhong, Aleksander Uzelac (微软)</p></blockquote><p data-vmark=\"b441\">其中一种场景专门针对人脸。事实上，这款专注于人脸的模型已经应用于搭载骁龙处理器的 Copilot+ PC 上的 Teams 应用中。此外，还有针对文本的选项、针对游戏流媒体的选项，以及一个专门修复手持拍摄视频抖动的模型。</p><p style=\"text-align: center;\" data-vmark=\"a339\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/112ddb34-3346-4dc4-b668-190960f61b99.jpg?x-bce-process=image/format,f_auto\" w=\"550\" h=\"391\" data-weibo=\"1\" data-vmark=\"3483\" class=\"no-alt-img\"></p><p data-vmark=\"ab0c\">微软表示，这些模型“通过从信号本身提取证据来重建分辨率，而不是凭空捏造新内容。这确保了人脸与真人保持一致，文本清晰可读，而不是仅仅看起来‘像那么回事’。”</p><p data-vmark=\"5710\">这里的关键词是“紧凑”。正如微软所解释的，专注于人脸的 CPU 模型大小仅约 200KB。</p><p data-vmark=\"f25d\">更棒的是，这些模型被设计为可以在多种硬件（包括 CPU 和 GPU）上运行，因此你并不一定需要设备配备 NPU（神经网络处理单元）才能享受这项功能。</p><p data-vmark=\"9b2b\">微软估计，目前市面上已有数亿台 PC 能够利用这次升级。不过，这在很大程度上取决于开发者 —— 他们现在可以调用 Windows 视频超分辨率（VSR）API，并将其应用到自己的项目中。</p><p data-vmark=\"44b8\">微软这套由 AI 驱动的超分辨率工具对标了 NVIDIA DLSS 和 AMD FSR，在提升帧率和画质方面表现出色，并受到了游戏玩家的广泛好评。</p>",
+      "url": "https://www.ithome.com/1/042/549.htm",
+      "link": "https://www.ithome.com/1/042/549.htm",
+      "pubDate": "Wed, 16 Dec 2026 00:31:05 GMT",
+      "isoDate": "2026-12-16T00:31:05.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "stakeholders",
+      "subCategory": "platform-partner",
+      "tagScore": 21,
+      "crossTags": []
+    },
+    {
+      "title": "既售卖芯片又提供资金，曝英伟达为甲骨文 AI 基建提供 157 亿美元融资",
+      "description": "IT之家 12 月 16 日消息，当地时间 15 日，据 Semafor 报道，甲骨文本周披露的 157 亿美元（IT之家注：现汇率约合 1,052.17 亿元人民币）融资额度由英伟达提供。通过这笔交易，英伟达对使用其芯片的 AI 基础设施建设项目的融资参与程度将进一步加深。\n当地时间 14 日，甲骨文在第二财季财报电话会议上披露了这笔抵押融资安排，供应商的名称则未公布。甲骨文 CFO 希拉里 · 马克森透露，借款采用 5.5% 的固定利率，还款期限为五年，以通过融资购置的设备作为抵押，甲骨文可自行决定是否动用这笔融资额度。\n英伟达日益加大对芯片客户的融资支持力度，包括投资 OpenAI、向“新云（新兴云服务商）”作出承诺，以及为俄亥俄州一座数据中心园区提供最高 1,050 亿美元（现汇率约合 7,036.78 亿元人民币）的担保。这种做法引发了外界对 AI 基础设施建设中“循环融资”现象的担忧。\nSemafor 报道称，这笔交易是在黄仁勋重新出任英伟达 CEO 后敲定的。该媒体还透露，英伟达给予亚马逊近一年的芯片货款支付期限。随着美国商务部出台限制远程访问先进芯片的规定，英伟达正设法稳固订单储备。\n英伟达上周提交的季度报告显示，公司承诺向 AI 云服务合作伙伴采购价值 320 亿美元（现汇率约合 2,144.54 亿元人民币）的云服务，并披露了俄亥俄州数据中心园区的担保安排。\n英伟达称，公司应收账款增加的原因是延长了部分信用评级达到投资级的客户的付款期限。",
+      "content": "<p data-vmark=\"f8b0\">IT之家 12 月 16 日消息，当地时间 15 日，据 Semafor 报道，甲骨文本周披露的 157 亿美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 1,052.17 亿元人民币）</span>融资额度由英伟达提供。通过这笔交易，英伟达对<strong>使用其芯片的 AI 基础设施建设项目的融资参与程度</strong>将进一步加深。</p><p data-vmark=\"fa25\">当地时间 14 日，甲骨文在第二财季财报电话会议上披露了这笔抵押融资安排，供应商的名称则未公布。甲骨文 CFO 希拉里 · 马克森透露，借款采用 5.5% 的固定利率，还款期限为五年，以通过融资购置的设备作为抵押，甲骨文可自行决定是否动用这笔融资额度。</p><p data-vmark=\"6ead\">英伟达日益加大对芯片客户的融资支持力度，包括投资 OpenAI、向“新云（新兴云服务商）”作出承诺，以及为俄亥俄州一座数据中心园区提供最高 1,050 亿美元<span class=\"exch-money-value\">（现汇率约合 7,036.78 亿元人民币）</span>的担保。这种做法引发了外界对 AI 基础设施建设中“循环融资”现象的担忧。</p><p data-vmark=\"47d4\">Semafor 报道称，这笔交易是在<strong>黄仁勋重新出任英伟达 CEO</strong> 后敲定的。该媒体还透露，英伟达给予亚马逊近一年的芯片货款支付期限。随着美国商务部出台限制远程访问先进芯片的规定，英伟达正<strong>设法稳固订单储备</strong>。</p><p data-vmark=\"869a\">英伟达上周提交的季度报告显示，公司承诺向 AI 云服务合作伙伴采购价值 320 亿美元<span class=\"exch-money-value\">（现汇率约合 2,144.54 亿元人民币）</span>的云服务，并披露了俄亥俄州数据中心园区的担保安排。</p><p data-vmark=\"8920\">英伟达称，公司应收账款增加的原因是延长了部分信用评级达到投资级的客户的付款期限。</p>",
+      "url": "https://www.ithome.com/1/042/533.htm",
+      "link": "https://www.ithome.com/1/042/533.htm",
+      "pubDate": "Tue, 15 Dec 2026 23:23:51 GMT",
+      "isoDate": "2026-12-15T23:23:51.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "geopoliticalBypass": true,
+      "section": "macro-environment",
+      "subCategory": "customers-partners",
+      "tagScore": 14,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "platform-partner"
+        }
+      ]
+    },
     {
       "title": "AI改写全球密码换代时间表丨未来实验室",
       "description": "12月2日，Google、微软、苹果、亚马逊以及OpenAI、Anthropic等主要云计算与大模型企业发布联合声明，支持美国国家安全局与白宫国家网络总监办公室等三部门出台的密码迁移指引，呼吁各类机构尽快转向美国国家标准与技术研究院制定的后量子密码标准。\n12月5日，OpenAI与Anthropic再度联合发文，确认双方研究人员测试未发布模型时，各自发现了互联网部分现行加密算法固有数学弱点，并决定将内部系统后量子迁移计划从数年之后提前至2027年上半年。\n现代经济运转高度依赖密码体系，除日常通信保密外，银行间大额清算授权、主权债务登记、跨国商事契约核验与工业控制指令确认，均建立在底层密码算法之上。原本按2030年至2035年监管日程分批推进的技术换代在一周内明显提速，引起各国金融监管部门与资本市场密集反应。结合数理边界与产业实况判断，人工智能并未攻破现行主流商用加密系统，也无法绕开组合数学限制强行猜出高熵对称密钥，但它改写了沿用十余年的风险预警前提，正在重排跨行业安全更新周期与资本开支次序。\n升级时点前移分化全球金融资产定价\n政企联合通报发布后两个交易日内，全球金融市场迅速对数字资产与科技股权重新定价。加密资产普遍受挫，全球加密货币总市值24小时内缩水约2000亿美元。美股网络安全与抗量子芯片板块则大幅走高，多家头部网络安全企业12月3日单日上涨13%~14%，四个交易日累计涨幅逾25%；部分安全芯片厂商及量子计算概念股五个交易日内上涨37%~54%。\n两类资产走势背离，实质是市场资金在区分潜在密码敞口负债与安全改造订单。官方文件并未点名加密资产，现行椭圆曲线签名也未被实用化攻破，但受早期交易格式及地址重复使用影响，比特币链上逾三成流通筹码存放在公钥已公开暴露的地址中。\n资金抛售主要针对公有链升级决策迟缓。托管3770亿美元客户资产的Coinbase于12月3日启动内部最高优先级工程冲刺，抽调研发人员加快托管密钥系统抗量子改造；中心化机构可凭管理层指令在数月内更换内部签名模块，而去中心化公链替换底层签名方案需开发者、矿工与持币群体共同协商，缺乏最终裁决权威。预警时间一旦收窄，治理协调缓慢、公钥长期暴露的链上资产自然率先折价。\n安全板块走强缘于市场预期未来数年软硬件更新支出扩大，其间也夹杂着估值外溢。企业清查密码家底、更换边界网关及重签数字证书，的确会拉动网络安全与身份管理采购。不过，后量子密码算法直接运行在常规硅基芯片上，迁移过程无需购置量子计算机硬件。部分尚无商业营收支撑的量子硬件公司随消息暴涨，头部安全企业远期市盈率也被推高至百倍以上，可见短期交易资金将远期算力风险源头和当期合规改造服务商归入了同一题材交易。\n经典算法变数缩短传统硬件缓冲期\n判断现行密码体系是否稳固，关键看纯数学证明能否转化为商业预算内的低成本破译。密码工程过往经验说明，宏观数论性质证明或渐近阶数优化，与具体密钥还原之间常隔着高昂常数成本。\n11月下旬，Google团队公开大整数分解无条件亚指数证明预印本，理论指数常数高达105，远高于现行广义数域筛法约1.92的经验常数，用于2048比特商用密钥时运算开销远超既有方法；11月30日Anthropic公开四篇格密码论文，从理论上改进了两项后量子标准底层格问题量子解法，但独立密码审查专家组与Cloudflare复核确认，该算法需数十亿逻辑量子比特远期设备支持，现行标准参数下运算规模超过2的1000次方，比2的128次方安全基准慢上数百个数量级；12月5日OpenAI与Anthropic证实的未公开数学弱点则局限于部分传统互联网公钥机制，不影响新一代后量子标准。\n现代密码体系按功能分为两套机制，底层核心数据账本并未因公钥算法调整而松动。支撑过去四十年开放网络身份核验与密钥协商的RSA及椭圆曲线等传统公钥方案，为兼顾正向计算简便与逆向反推困难，建立在规整群环代数结构之上，这种规整对称性提高了运算效率，同时也给量子周期查找与自动数理化约留下了切口。而承担大批量日常通信加密与静态账本保护的256比特对称密码及长摘要哈希函数，依靠十余轮非线性替换与全局混淆扩散消除代数规律，深度神经网络黑盒测试止步于缩减至3至5轮的简化样本，即便计入远期量子无序搜索带来的平方根加速，依然留有充足安全余量。目前国际与国内标准机构均已确立多路线替代方案，由结构化格密码承载日常高频通信，并配齐纠错码与哈希函数方案作为异构备份。\n现行主流系统未遇即时威胁而后量子标准稳固，各国安全部门与科技平台仍一致催促提速，根源在于传统预警依赖的硬件制造缓冲期缩短了。过去十余年，各国依据容错量子计算机硬件研制进度，将传统公钥淘汰期限设在2030年至2035年。尽管2025年量子纠错方案已将分解RSA-2048所需物理量子比特估算值从2000万个降至100万个以内，但超低温环境维持、相干时间延长与芯片良率提升受物理工程规律限制，现有千级物理比特设备难以短期隐蔽跨越至百万级规模。自动推理进入基础数论与复杂性研究后，在硬件工程之外增加了无需等待物理制造的经典算法变量。大整数分解与离散对数的经典复杂度下界在数学上一直未获证明，机器系统能在代数几何、表示论与数论分支间大批量测试等价变换；假如未来某代模型将经典算法常数压低至实用区间，全球现成云计算中心与超算集群即可直接运行。\n落到工程代码与终端芯片环节，人工智能已经在压低攻击方寻找漏洞的边际成本。商用密码泄密历来多发于代码实现差错与旧协议降级兼容环节。2026年年中四个月集中排查期间，大模型从开源与商业软件组件中核实了逾12.9万个安全缺陷；深度学习还将金融智能卡与嵌入式芯片功耗波形提取密钥所需样本量由数万条减至数百条以内，中国国家密码管理局已在2026年初立项部署抗人工智能侧信道防护研究。上游漏洞发掘随算力投入成倍扩容，下游大型银行主机与电信网关修改密码模块却须逐一核验上百个关联系统稳定性并重新履行法定安全认证，导致过半受访机构积压大批待修复隐患。新旧协议交替阶段，上游发现快而下游修补慢拉大的时间差，比纯数学破译更值得警惕。\n激励错配同设备折旧拉大跨行业进度差\n放到全球产业层面看，密码换代主要卡在不同部门悬殊的改造激励与设备折旧周期上。金融体系同时面临历史档案回溯解密与实时验签伪造风险：主权债券承销底稿、跨国并购协议与长期信托档案保密期长达二三十年，外部收集者当下即可截留传统公钥协商密文，留待日后算力成熟再行还原。七国集团、美国标准与财政部门、英国央行及《欧盟量子法案》均在2026年明确2030年至2035年分批退出期限，美国国家安全系统抗量子采购要求更于2027年初生效。\n同紧迫的监管时间表相比，商业银行工程落地普遍滞后。欧洲银行业管理局2026年11月公布的85家欧盟银行调查显示，进入实质执行阶段的银行仅占8%，约三分之二尚未摸清内部密码资产底数；香港金融管理局同年评估银行业准备度，平均初始得分仅为2.3分（满分10分），半数持牌银行尚未立项。\n银行改造缓慢受制于历史遗留负担与商业激励不足：大型银行历经数十年信息化累加与兼并，旧加密逻辑分散硬编码在数百套异构主机中；从商业核算看，替换底层密码属于防御性公共安全投入，无法为当期财报贡献新增营收，却要持续占用跨部门预算并承担系统切换停机问责。此外，多达73%受访欧盟银行尚未从外部技术供应商处拿到正式升级计划，少数云计算与核心软件厂商一旦延期交付，便会同步拖慢多家系统重要性银行。\n传统金融机构观望之际，互联网基础设施平台开始直接借采购合同传导升级要求。Cloudflare于12月3日宣布将全线产品及身份认证证书后量子切换期限从2029年提前至2027年底，并规定所有关键第三方供应商须在2027年底前采用后量子密码保护其数据，把密码升级从行政监管要求变成了商业准入门槛。\n再看整个实体经济，软件更新快而固定资产折旧慢，两者周期差更为悬殊。软件代码迭代与金融资金流动按季度和年度演替，工业设备折旧与安全重认证则以十年为单位推进。云平台与移动操作系统依靠集中分发降低升级成本，接入Cloudflare网络的人类访问流量已有73%启用后量子混合加密。而在电网调度保护、民航航电、海底光缆中继器与轨道交通信号现场，嵌入式控制芯片服役期长达十五年至三十年，验签逻辑出厂时便固化在不可擦写的硬件存储区；毫秒级保护跳闸和制动指令，以及单帧仅数十至数百字节的窄带工业总线，也难以直接容纳体积扩大数十倍的后量子签名。全球密码迁移走完最后一程需要多久，最终取决于实体工业存量设备大修与退役的自然节奏。\n算力增长推动早期预警及密码架构转型\n11月底以来的连串动态还暴露出一处制度断档：能够开展高阶数理自动推演与十万级漏洞挖掘的模型资源集中在少数商业科技企业内部，企业单边风控与全球公共基础设施防御尚未顺畅衔接。从11月30日OpenAI管理层下达内部禁令、Anthropic将新模型初始预训练推迟六周并送交独立专家核验，到12月2日政企同步发布指引，再到12月5日两家实验室联合限制发现访问权限、收紧模型护栏并与政府协商披露节奏，公私协同机制正在快速磨合。数学规律独立于企业边界存在，单家机构自我设限挡不住其他团队沿相近路径推演出同类结果。在物理隔离前沿模型权重的前提下开展受监管防御测试，并通过各国密码管理部门、国际标准组织与中央银行网络建立常态化早期通报渠道，公共防御体系方能及早掌握现行算法折旧信号。\n回顾十九世纪跨洋电报催生近代银行密押、二十世纪后期商用互联网确立公钥基础设施的历史过程，信息处理与算力规模每次大幅跃升，都会推动经济社会底层信用核验机制相应升级。一轮密码换代能否平稳过渡，取决于信息系统更换底层算法时的调整成本与响应速度。过去四十年经典数论进展平缓，金融与工业部门由此养成了选定单一标准便硬编码沿用二三十年的静态做法。\n自动数理探索与规模化漏洞挖掘常态化之后，当前主推的结构化格密码也好，后续备选方案也罢，都需要当作会逐步折旧的技术部件来管理。在新建信息系统与长周期工业装备中落实密码敏捷性规范，用统一接口将上层业务逻辑同底层具体算法解耦，配齐清晰的密码资产台账，并在五至十年过渡期内稳步推行传统公钥与后量子算法双轨混合机制，现代经济体便能在单一算法显露折旧迹象时平滑切换至异构备份方案。当底层数学部件可以随技术进步按需更换，数字金融与实体工业赖以运转的长期契约信任方能保持稳固。\n（杨燕青系上科大CEISD中心主任、特聘教授，安叙系AI观察者）",
@@ -28,13 +161,13 @@
       ]
     },
     {
-      "title": "利通电子董事长邵树伟辞职 此前被美方指控违反芯片出口管制",
-      "description": "邵树伟仍为利通电子实际控制人之一；算力业务已成为公司主要利润来源，上半年境外算力业务收入同比增长近15倍\n\n\n     资料图：邵树伟。\n    \n   \n　　【财新网】遭美国司法部起诉一周，A股算力租赁商利通电子董事长邵树伟辞去董事长、董事等职务。12月15日盘后，利通电子（SH：603629）公告，邵树伟辞职后不再担任公司及子公司任何职务，仍为公司实际控制人之一。当地时间12月8日，美国司法部公布追加起诉书，指控邵树伟等人合谋向中国转运搭载英伟达先进芯片的服务器，涉嫌违反美国出口管制规定。利通电子未披露邵树伟此次辞职是否与上述指控有关。\n　　邵树伟于12月14日离任，原定任期至2029年5月28日。截至公告披露日，邵树伟直接持有利通电子36.23%的股份，间接持有1.22%的股份，合计持股37.45%。在新任董事长选举产生前，由非独立董事夏长征代行董事长职责。",
-      "content": "<blockquote><p>邵树伟仍为利通电子实际控制人之一；算力业务已成为公司主要利润来源，上半年境外算力业务收入同比增长近15倍</p></blockquote><br>\n    <dl class=\"media_pic\">\n     <dt><img data-src=\"https://img.caixin.com/2026-12-15/179734575773326_840_560.jpg\" class=\"cx-img-loader\" src=\"https://img.caixin.com/2026-12-15/179734575773326_840_560.jpg\" referrerpolicy=\"no-referrer\"></dt>\n     <dd>资料图：邵树伟。</dd>\n    </dl>\n   <br>\n       <p>　　<b>【财新网】</b>遭美国司法部起诉一周，<a href=\"https://stock.caixin.com/m/market?originReferrer=pcarticle\" target=\"_blank\">A股</a>算力租赁商<a href=\"https://s.ccxe.com.cn/entities/companies/200477498?originReferrer=pcarticle\" target=\"_blank\">利通电子</a>董事长<a href=\"https://s.ccxe.com.cn/entities/persons/304205369?originReferrer=pcarticle\" target=\"_blank\">邵树伟</a>辞去董事长、董事等职务。12月15日盘后，利通电子（SH：603629）公告，邵树伟辞职后不再担任公司及子公司任何职务，仍为公司实际控制人之一。当地时间12月8日，美国司法部公布追加起诉书，指控邵树伟等人合谋向中国转运搭载英伟达先进芯片的服务器，涉嫌违反美国出口管制规定。利通电子未披露邵树伟此次辞职是否与上述指控有关。</p>\n<p>　　邵树伟于12月14日离任，原定任期至2029年5月28日。截至公告披露日，邵树伟直接持有利通电子36.23%的股份，间接持有1.22%的股份，合计持股37.45%。在新任董事长选举产生前，由非独立董事<a href=\"https://s.ccxe.com.cn/entities/persons/304209343?originReferrer=pcarticle\" target=\"_blank\">夏长征</a>代行董事长职责。</p>\n      ",
-      "url": "https://www.caixin.com/2026-12-15/102515816.html",
-      "link": "https://www.caixin.com/2026-12-15/102515816.html",
-      "pubDate": "Tue, 15 Dec 2026 14:37:01 GMT",
-      "isoDate": "2026-12-15T14:37:01.000Z",
+      "title": "T早报｜宇树科技拟使用不超35亿元闲置募集资金进行现金管理；调查指企业陆续新设“AI岗”；海光信息发布AI芯片深算四号",
+      "description": "推荐：1-10月中国卖家在亚马逊新兴站点的总销售额同比增长超35%；香港电子校园平台eClass遭遇网络攻击；利通电子董事长邵树伟辞职\n\n\n     12月15日，宇树科技公告称，公司募集资金投资项目拟分二至三年投入，计划使用不超过35亿元的部分闲置募集资金(含超募资金)进行现金管理。图：视觉中国\n    \n   \n　　【财新网】\n　　利通电子董事长邵树伟辞职\n　　遭美国司法部起诉一周，A股算力租赁商利通电子董事长邵树伟辞去董事长、董事等职务。12月15日盘后，利通电子（SH：603629）公告，邵树伟辞职后不再担任公司及子公司任何职务，仍为公司实际控制人之一。当地时间12月8日，美国司法部公布追加起诉书，指控邵树伟等人合谋向中国转运搭载英伟达先进芯片的服务器，涉嫌违反美国出口管制规定。利通电子未披露邵树伟此次辞职是否与上述指控有关。\n　　海光信息发布AI芯片深算四号\n　　“未来三至五年，中国可用算力将出现极度紧张的情况”，12月15日，中科曙光（603019.SH）董事长、海光信息（688041.SH）董事长、国家先进计算产业创新中心主任历军在光合组织2026人工智能创新大会上指出，必须直面半导体工艺落后、单芯片性能和功耗受限的现实，需通过高效整合计算、存储、网络和电力资源，对冲芯片单点、应用和软件生态的短板。会上，历军宣布，海光信息发布第四代深度计算处理器（DCU）深算四号、新一代片间互联芯片HySwitch 2.0；中科曙光发布了搭载上述芯片的ScaleX系列AI服务器和超节点产品，单个超节点机柜最多可互联192颗深算四号芯片。",
+      "content": "<blockquote><p>推荐：1-10月中国卖家在亚马逊新兴站点的总销售额同比增长超35%；香港电子校园平台eClass遭遇网络攻击；利通电子董事长邵树伟辞职</p></blockquote><br>\n    <dl class=\"media_pic\">\n     <dt><img data-src=\"https://img.caixin.com/2026-12-16/179738276268363_840_560.jpg\" class=\"cx-img-loader\" src=\"https://img.caixin.com/2026-12-16/179738276268363_840_560.jpg\" referrerpolicy=\"no-referrer\"></dt>\n     <dd>12月15日，宇树科技公告称，公司募集资金投资项目拟分二至三年投入，计划使用不超过35亿元的部分闲置募集资金(含超募资金)进行现金管理。图：视觉中国</dd>\n    </dl>\n   <br>\n       <p>　　<b>【财新网】</b></p>\n<p>　　<b><a href=\"https://www.caixin.com/2026-12-15/102515816.html\" target=\"_blank\">利通电子董事长邵树伟辞职</a></b></p>\n<p>　　遭美国司法部起诉一周，<a href=\"https://search.caixin.com/search/A%E8%82%A1.html\" target=\"_blank\">A股</a>算力租赁商<a href=\"http://search.caixin.com/search/%E5%88%A9%E9%80%9A%E7%94%B5%E5%AD%90.html\" target=\"_blank\">利通电子</a>董事长<a href=\"http://search.caixin.com/search/%E9%82%B5%E6%A0%91%E4%BC%9F.html\" target=\"_blank\">邵树伟</a>辞去董事长、董事等职务。12月15日盘后，利通电子（SH：603629）公告，邵树伟辞职后不再担任公司及子公司任何职务，仍为公司实际控制人之一。当地时间12月8日，美国司法部公布追加起诉书，指控邵树伟等人合谋向中国转运搭载英伟达先进芯片的服务器，涉嫌违反美国出口管制规定。利通电子未披露邵树伟此次辞职是否与上述指控有关。</p>\n<p>　　<b><a href=\"https://www.caixin.com/2026-12-15/102515553.html\" target=\"_blank\">海光信息发布AI芯片深算四号</a></b></p>\n<p>　　“未来三至五年，中国可用算力将出现极度紧张的情况”，12月15日，<a href=\"https://search.caixin.com/search/%E4%B8%AD%E7%A7%91%E6%9B%99%E5%85%89.html\" target=\"_blank\">中科曙光</a>（603019.SH）董事长、<a href=\"http://search.caixin.com/search/%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF.html\" target=\"_blank\">海光信息</a>（688041.SH）董事长、国家先进计算产业创新中心主任<a href=\"https://search.caixin.com/search/%E5%8E%86%E5%86%9B.html\" target=\"_blank\">历军</a>在光合组织2026人工智能创新大会上指出，必须直面半导体工艺落后、单芯片性能和功耗受限的现实，需通过高效整合计算、存储、网络和电力资源，对冲芯片单点、应用和软件生态的短板。会上，历军宣布，海光信息发布第四代深度计算处理器（DCU）深算四号、新一代片间互联芯片HySwitch 2.0；中科曙光发布了搭载上述芯片的ScaleX系列AI服务器和超节点产品，单个超节点机柜最多可互联192颗深算四号芯片。</p>\n      ",
+      "url": "https://www.caixin.com/2026-12-16/102515868.html",
+      "link": "https://www.caixin.com/2026-12-16/102515868.html",
+      "pubDate": "Wed, 16 Dec 2026 00:58:48 GMT",
+      "isoDate": "2026-12-16T00:58:48.000Z",
       "author": "",
       "sourceId": "caixin",
       "sourceName": "财新网",
@@ -43,27 +176,13 @@
       "geopoliticalBypass": true,
       "section": "macro-environment",
       "subCategory": "geopolitics-export-controls",
-      "tagScore": 3,
-      "crossTags": []
-    },
-    {
-      "title": "中国商务部解除一德企业出口管制 涉及荷兰光刻机巨头供应链",
-      "description": "德国辛德豪瑟材料公司生产半导体精密光学制造所需的上游材料，高度依赖中国稀土和关键矿产供应\n\n\n     辛德豪瑟公司。辛德豪瑟公司成立于1995年，总部位于德国巴伐利亚州，生产半导体精密光学制造所需的上游材料，核心产品包括高纯度溅射靶材、陶瓷材料和难熔金属组件等。\n    \n   \n　　【财新网】中国商务部将德国辛德豪瑟材料公司移出出口管制管控名单。中国商务部12月14日发布这一公告。该德国企业涉及荷兰光刻机巨头阿斯麦（ASML）的供应链。\n　　中国商务部发言人表示，辛德豪瑟公司在被列入出口管制管控名单后，主动采取措施，消除危害后果，按要求作出并履行承诺；在此基础上，该公司向中方提出了移出出口管制管控名单的申请。根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，中方经审查评估后，决定将该公司移出出口管制管控名单。后续中国出口经营者向该实体出口两用物项，可根据出口管制相关法律法规，依法向中国商务部提出申请。",
-      "content": "<blockquote><p>德国辛德豪瑟材料公司生产半导体精密光学制造所需的上游材料，高度依赖中国稀土和关键矿产供应</p></blockquote><br>\n    <dl class=\"media_pic\">\n     <dt><img data-src=\"https://img.caixin.com/2026-12-15/179733181097725_840_560.jpg\" class=\"cx-img-loader\" src=\"https://img.caixin.com/2026-12-15/179733181097725_840_560.jpg\" referrerpolicy=\"no-referrer\"></dt>\n     <dd>辛德豪瑟公司。辛德豪瑟公司成立于1995年，总部位于德国巴伐利亚州，生产半导体精密光学制造所需的上游材料，核心产品包括高纯度溅射靶材、陶瓷材料和难熔金属组件等。</dd>\n    </dl>\n   <br>\n       <p><b>　　【财新网】</b>中国商务部将德国辛德豪瑟材料公司移出出口管制管控名单。中国商务部12月14日发布这一公告。该德国企业涉及荷兰光刻机巨头阿斯麦（ASML）的供应链。</p>\n<p>　　中国商务部发言人表示，辛德豪瑟公司在被列入出口管制管控名单后，主动采取措施，消除危害后果，按要求作出并履行承诺；在此基础上，该公司向中方提出了移出出口管制管控名单的申请。根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，中方经审查评估后，决定将该公司移出出口管制管控名单。后续中国出口经营者向该实体出口两用物项，可根据出口管制相关法律法规，依法向中国商务部提出申请。</p>\n      ",
-      "url": "https://www.caixin.com/2026-12-15/102515759.html",
-      "link": "https://www.caixin.com/2026-12-15/102515759.html",
-      "pubDate": "Tue, 15 Dec 2026 10:30:58 GMT",
-      "isoDate": "2026-12-15T10:30:58.000Z",
-      "author": "",
-      "sourceId": "caixin",
-      "sourceName": "财新网",
-      "sourceGroup": "finance",
-      "fetchStrategy": "rsshub",
-      "geopoliticalBypass": true,
-      "section": "macro-environment",
-      "subCategory": "geopolitics-export-controls",
-      "tagScore": 27,
-      "crossTags": []
+      "tagScore": 2,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "platform-partner"
+        }
+      ]
     }
   ]
 }
