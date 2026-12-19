@@ -1,27 +1,50 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T07:07:14.307Z",
+  "generatedAt": "2026-12-19T10:43:00.693Z",
   "section": "core-businesses",
   "sectionTitle": "核心业务",
-  "count": 2,
+  "count": 3,
   "articles": [
     {
-      "title": "高通宣布全球裁员，消息称涉及部分中国区员工",
-      "description": "IT之家 12 月 18 日消息，当地时间 12 月 18 日，高通（Qualcomm）通过向伦敦证券交易所提交的监管公告确认正在实施全球裁员，并预计裁减其 2025 年 12 月收购的英国芯片公司 Alphawave 约 5% 的员工（现隶属高通数据中心业务），但未披露集团整体裁员总人数。\nIT之家注意到，今年 10 月，路透社曾曝光，高通首席执行官克里斯蒂亚诺 · 安蒙（Cristiano Amon）在一份内部备忘录中告知员工，公司将在年度员工评估后，开展以绩效为重点的全球裁员。安蒙表示，此举旨在建立更强的绩效文化，并解决公司持续未能达到预期的情况。\n据第一财经消息，此次人员调整也涉及高通中国区业务。有知情人士表示，该裁员计划已经在内部进行，调整与年度绩效考核、岗位匹配度及公司业务优先级有关，持续至明年 2 月，预计涉及 7% 的员工比例。\n相关阅读：\n\n《高通被曝将全球裁员，CEO 安蒙称业务扩张改变了人才需求》\n\n《高通 2026 财年归母净利润 136.28 亿美元同比增长 146%》",
-      "content": "<p data-vmark=\"b409\">IT之家 12 月 18 日消息，当地时间 12 月 18 日，高通（Qualcomm）通过向伦敦证券交易所提交的监管公告确认正在实施全球裁员，并预计裁减其 2025 年 12 月收购的英国芯片公司 Alphawave 约 5% 的员工（现隶属高通数据中心业务），但未披露集团整体裁员总人数。</p><p data-vmark=\"1ccb\">IT之家注意到，今年 10 月，路透社曾曝光，高通首席执行官克里斯蒂亚诺 · 安蒙（Cristiano Amon）在一份内部备忘录中告知员工，公司将在年度员工评估后，<strong>开展以绩效为重点的全球裁员</strong>。安蒙表示，此举旨在建立更强的绩效文化，并解决公司持续未能达到预期的情况。</p><p data-vmark=\"5412\">据第一财经消息，<strong>此次人员调整也涉及高通中国区业务</strong>。有知情人士表示，该裁员计划已经在内部进行，调整与年度绩效考核、岗位匹配度及公司业务优先级有关，持续至明年 2 月，<strong>预计涉及 7% 的员工比例</strong>。</p><p data-vmark=\"6684\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"c834\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/015/594.htm\">高通被曝将全球裁员，CEO 安蒙称业务扩张改变了人才需求</a>》</p></li><li><p data-vmark=\"3864\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/022/473.htm\">高通 2026 财年归母净利润 136.28 亿美元同比增长 146%</a>》</p></li></ul>",
-      "url": "https://www.ithome.com/1/044/262.htm",
-      "link": "https://www.ithome.com/1/044/262.htm",
-      "pubDate": "Fri, 18 Dec 2026 11:15:23 GMT",
-      "isoDate": "2026-12-18T11:15:23.000Z",
+      "title": "Retroid 官宣 Pocket Flip 3 游戏掌机，转轴结构迎来重新设计",
+      "description": "IT之家 12 月 19 日消息，掌机厂商 Retroid 现已官宣旗下 Pocket Flip 3 游戏掌机，新机主要在转轴结构等细节上进行了重新设计，目前官方尚未公布相应产品具体硬件配置、售价及上市时间。\n\n此次外观设计中比较明显的变化是转轴结构。Pocket Flip 3 采用了全新的小型化转轴组件。除此之外，新机的按键及摇杆布局整体上与上一代 Pocket Flip 2 比较接近。\n具体来看，该机采用白色机身，配备彩色 ABXY 按键、使用左右对称布局双摇杆，摇杆区同时带有 LED 氛围灯，USB-C 接口和 3.5mm 耳机接口均位于底部边缘。\n作为参考，Retroid Pocket Flip 2 搭载高通骁龙 865 处理器，集成 Adreno 650 GPU，配备一块 5.5 英寸 1920 × 1080 分辨率 60Hz AMOLED 屏幕，分辨率为，同时支持主动散热，内置 5000mAh 电池。",
+      "content": "<p data-vmark=\"c067\">IT之家 12 月 19 日消息，掌机厂商 Retroid 现已官宣旗下 Pocket Flip 3 游戏掌机，新机主要在转轴结构等细节上进行了重新设计，目前官方尚未公布相应产品具体硬件配置、售价及上市时间。</p><p style=\"text-align: center;\" data-vmark=\"1683\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/eaae3eba-8d73-4d4b-aa89-021524b5531b.png\" w=\"800\" h=\"1418\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"6b14\"></p><p data-vmark=\"36fc\">此次外观设计中比较明显的变化是转轴结构。<strong>Pocket Flip 3 采用了全新的小型化转轴组件</strong>。除此之外，新机的按键及摇杆布局整体上与上一代 Pocket Flip 2 比较接近。</p><p data-vmark=\"284a\">具体来看，该机采用白色机身，配备彩色 ABXY 按键、使用左右对称布局双摇杆，摇杆区同时带有 LED 氛围灯，USB-C 接口和 3.5mm 耳机接口均位于底部边缘。</p><p data-vmark=\"4f3a\">作为参考，Retroid Pocket Flip 2 搭载高通骁龙 865 处理器，集成 Adreno 650 GPU，配备一块 5.5 英寸 1920 × 1080 分辨率 60Hz AMOLED 屏幕，分辨率为，同时支持主动散热，内置 5000mAh 电池。</p>",
+      "url": "https://www.ithome.com/1/044/389.htm",
+      "link": "https://www.ithome.com/1/044/389.htm",
+      "pubDate": "Sat, 19 Dec 2026 01:41:07 GMT",
+      "isoDate": "2026-12-19T01:41:07.000Z",
       "author": "",
       "sourceId": "ithome",
       "sourceName": "IT之家",
       "sourceGroup": "tech",
       "fetchStrategy": "rss",
       "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "tagScore": 2,
+      "subCategory": "",
+      "tagScore": 0,
       "crossTags": []
+    },
+    {
+      "title": "三星 16 英寸 Googlebook 安卓笔记本曝光，额定 60.6Wh 电池",
+      "description": "IT之家 12 月 19 日消息，科技媒体 SamMobile 昨日（12 月 18 日）发布博文，通过挖掘贸易清单数据，发现了三星 Googlebook 笔记本的踪迹，共有 14 英寸和 16 英寸两种规格。\nIT之家注：Googlebook 笔记本建立在安卓技术栈上，并结合了 ChromeOS 的桌面基础，应用生态同样来自安卓，大体上能叫“安卓笔记本”。\n贸易记录显示，16 英寸版本的电池额定容量为 60.6Wh，与 Galaxy Book 4 Edge（16 英寸）相同，预估上市后宣传的典型值为 61.8Wh。另有出货记录列出了型号为 XE940XSA-KV1US 的机型，暗示该机将进入美国市场。\n\n\n报道还指出 14 英寸版本已在韩国国家无线电研究院（RRA）通过认证，型号为 XE940XSA，认证日期为 12 月 17 日。\n\n认证列表未披露具体配置，但设备类别显示，该机支持 Wi-Fi 6E 和 Wi-Fi 7 所使用的 6GHz 频段。据悉，两款新机预计将推出仅支持 Wi-Fi 的版本。\n配置方面，这批尚未发布的安卓笔记本预计搭载高通骁龙 X Elite 处理器，与 Galaxy Book 4 Edge 同款。",
+      "content": "<p data-vmark=\"ee83\" style=\"text-align: left;\">IT之家 12 月 19 日消息，科技媒体 SamMobile 昨日（12 月 18 日）发布博文，通过挖掘贸易清单数据，<strong>发现了三星 Googlebook 笔记本的踪迹，共有 14 英寸和 16 英寸两种规格。</strong></p><p data-vmark=\"dcda\" style=\"text-align: left;\">IT之家注：Googlebook 笔记本建立在安卓技术栈上，并结合了 ChromeOS 的桌面基础，应用生态同样来自安卓，大体上能叫“安卓笔记本”。</p><p data-vmark=\"2e8f\" style=\"text-align: left;\">贸易记录显示，<strong>16 英寸版本的电池额定容量为 60.6Wh</strong>，与 Galaxy Book 4 Edge（16 英寸）相同，预估上市后宣传的典型值为 61.8Wh。另有出货记录列出了型号为 XE940XSA-KV1US 的机型，暗示该机将进入美国市场。</p><p data-vmark=\"3791\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ea776a79-f061-41fb-b8de-351665a94a54.png\" w=\"530\" h=\"235\" data-weibo=\"0\" data-vmark=\"06cd\" class=\"no-alt-img\"></p><p data-vmark=\"db46\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a4eb3d1d-dd78-408c-ba82-0e1937c73182.png\" w=\"551\" h=\"235\" data-weibo=\"1\" data-vmark=\"f453\" class=\"no-alt-img\"></p><p data-vmark=\"cf18\" style=\"text-align: left;\">报道还指出 14 英寸版本已在韩国国家无线电研究院（RRA）通过认证，型号为 XE940XSA，认证日期为 12 月 17 日。</p><p data-vmark=\"c663\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4dfe82aa-7681-4353-b2e2-378073b64fff.png\" w=\"1020\" h=\"1010\" data-weibo=\"2\" data-vmark=\"1370\" class=\"no-alt-img\"></p><p data-vmark=\"6a5b\">认证列表未披露具体配置，但设备类别显示，该机支持 Wi-Fi 6E 和 Wi-Fi 7 所使用的 6GHz 频段。据悉，两款新机预计将推出仅支持 Wi-Fi 的版本。</p><p data-vmark=\"2031\">配置方面，这批尚未发布的安卓笔记本预计搭载高通骁龙 X Elite 处理器，与 Galaxy Book 4 Edge 同款。</p><p data-vmark=\"1fc3\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a2e533db-91c3-48cf-ab26-34076d372b4b.png\" w=\"1200\" h=\"675\" data-weibo=\"3\" data-vmark=\"d5bc\" class=\"no-alt-img\"></p>",
+      "url": "https://www.ithome.com/1/044/368.htm",
+      "link": "https://www.ithome.com/1/044/368.htm",
+      "pubDate": "Sat, 19 Dec 2026 00:12:21 GMT",
+      "isoDate": "2026-12-19T00:12:21.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "wireless",
+      "tagScore": 8,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        }
+      ]
     },
     {
       "title": "高通全球裁员，涉及部分中国区员工",
