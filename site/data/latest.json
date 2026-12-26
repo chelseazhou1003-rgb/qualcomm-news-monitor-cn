@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T18:39:05.476Z",
-  "totalArticles": 3,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T00:40:46.988Z",
+  "totalArticles": 4,
   "sections": [
     {
       "id": "core-businesses",
       "title": "核心业务",
-      "count": 1
+      "count": 2
     },
     {
       "id": "ip-legal",
