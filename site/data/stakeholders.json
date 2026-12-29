@@ -1,34 +1,8 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T07:01:23.786Z",
+  "generatedAt": "2026-12-29T12:59:23.772Z",
   "section": "stakeholders",
   "sectionTitle": "关键利益相关方",
-  "count": 1,
-  "articles": [
-    {
-      "title": "联想 moto razr X 阔折叠手机官宣预约破万台，1 月 7 日正式开售",
-      "description": "IT之家 12 月 28 日消息，联想 moto 官方刚刚宣布，moto razr X 阔折叠手机官宣预约破万台。\n\n据介绍，这台阔折叠手机主打“一手把握”特性，将于 1 月 7 日 10:00 正式开售。\n结合此前海外流出的真机与渲染图来看，联想 moto razr X 阔折叠手机外屏边缘或采用微弧玻璃过渡，实体按键也集中排布于机身右侧，配合适中的机身高度，单手拇指触控更加顺手。\n另据IT之家今日早些时候报道，据博主 @肥威 分享，联想 moto razr X 手机“麻雀虽小五脏俱全”，新机折叠态同样支持微信平板登录。更有爆料显示，该机将搭载高通骁龙 8 Gen5 处理器，电池容量 5,000mAh，支持无线充电。",
-      "content": "<p data-vmark=\"27f9\">IT之家 12 月 28 日消息，联想 moto 官方刚刚宣布，<strong>moto razr X 阔折叠手机官宣预约破万台</strong>。</p><p style=\"text-align: center;\" data-vmark=\"19ca\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b1638821-d5e9-4c6c-8710-339e0215df4b.png?x-bce-process=image/format,f_auto\" w=\"690\" h=\"1229\" data-weibo=\"0\" data-vmark=\"799e\" class=\"no-alt-img\"></p><p data-vmark=\"69c3\">据介绍，这台阔折叠手机主打“一手把握”特性，<strong>将于 1 月 7 日 10:00 正式开售</strong>。</p><p data-vmark=\"8c28\">结合此前海外流出的真机与渲染图来看，联想 moto razr X 阔折叠手机外屏边缘或采用微弧玻璃过渡，实体按键也集中排布于机身右侧，配合适中的机身高度，单手拇指触控更加顺手。</p><p data-vmark=\"e1b2\">另据IT之家今日早些时候报道，据博主 @肥威 分享，联想 moto razr X 手机“麻雀虽小五脏俱全”，新机折叠态同样支持微信平板登录。更有爆料显示，该机将搭载高通骁龙 8 Gen5 处理器，电池容量 5,000mAh，支持无线充电。</p><p style=\"text-align: center;\" data-vmark=\"6be3\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e880b7dd-d44a-47fb-8255-66b16c6e2bf4.png\" w=\"1206\" h=\"1533\" data-vmark=\"59a6\" class=\"no-alt-img\"></p><p class=\"j_iframe_show ithome-content-placeholder\" style=\"text-align: center;\" data-vmark=\"2a46\"><iframe src=\"https://img.ithome.com/app/calendar/event_card.html?id=5402\" frameborder=\"no\"></iframe></p>",
-      "url": "https://www.ithome.com/1/048/621.htm",
-      "link": "https://www.ithome.com/1/048/621.htm",
-      "pubDate": "Mon, 28 Dec 2026 09:49:11 GMT",
-      "isoDate": "2026-12-28T09:49:11.000Z",
-      "author": "",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "sourceGroup": "tech",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "tagScore": 9,
-      "crossTags": [
-        {
-          "type": "stakeholder",
-          "id": "oem"
-        }
-      ],
-      "isCrossTag": true,
-      "crossTagId": "oem"
-    }
-  ]
+  "count": 0,
+  "articles": []
 }
