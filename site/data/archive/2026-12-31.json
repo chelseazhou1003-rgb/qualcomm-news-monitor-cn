@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T02:06:26.663Z",
+  "count": 2,
+  "articles": [
+    {
+      "title": "苹果转向自研基带 + 安卓市场疲软，分析师预测高通 2026 年手机芯片业务双重承压",
+      "description": "IT之家 12 月 30 日消息，高通的手机芯片业务正面临来自苹果和安卓市场的双重压力。\nSemiAnalysis 分析师斯拉万 · 昆多贾拉（Sravan Kundojjala）昨日在 X 平台发文称，预计高通 2026 年面向安卓智能手机的处理器收入将下降 24%，来自苹果业务（主要是基带）的收入也将下降 21%，他形容这一局面为“双重打击”。\n\n苹果此前已推出自研 C2 芯片，而 2026 年秋季发布的 iPhone 产品中，仅美国市场销售的 iPhone 18 Pro Max 仍采用高通基带。昆多贾拉预计，随着苹果进一步完成基带芯片自主替代，高通 2027 年来自苹果的业务收入还将继续大幅下降。\n据《Digital Trends》数据，高通 2025 年来自苹果的收入约为 60 亿美元（IT之家注：现汇率约合 400.93 亿元人民币），预测到 2027 年这一数字可能降至 5 亿美元（现汇率约合 33.41 亿元人民币）以下。\n苹果与高通已经续签全球专利授权协议，新协议自 2027 年 4 月 1 日起生效。即使苹果逐步停止采购高通基带芯片，仍需要根据相关协议向高通支付专利授权费用。\n相比苹果业务收缩，安卓市场的表现同样不容乐观。昆多贾拉认为，内存短缺推高智能手机价格、压低市场销量，以及高端市场竞争加剧，是高通安卓处理器收入预计下降 24% 的主要原因。\n与此同时，高通旗舰处理器的价格也给手机厂商带来成本压力。据《Digital Trends》，新一代高通旗舰芯片的单颗采购价格最高达 350 美元（现汇率约合 2,339 元人民币）。\n另外，三星正考虑让 2028 年推出的 Galaxy S28 系列全面采用自家 Exynos 芯片，以降低对高通平台的依赖。如果这一计划最终实施，高通将面临又一项重要客户业务流失风险。\n此外，内存供应紧张也在影响安卓手机市场。市场预测显示，2027 年安卓智能手机出货量可能下降 15.8%，进一步加大手机芯片供应商面临的压力。\n高通其实已经开始为手机业务增长放缓做准备。公司 CEO 克里斯蒂亚诺 · 阿蒙（Cristiano Amon）今年 7 月曾表示，公司在一定程度上已经用数据中心业务替代了苹果业务带来的收入机会。\n根据高通此前公布的目标，公司预计 2027 财年数据中心业务收入将达到 50 亿美元（现汇率约合 334.11 亿元人民币），并计划到 2029 年将数据中心业务收入提升至 150 亿美元（现汇率约合 1,002.33 亿元人民币）。公司还在积极拓展汽车、物联网及其他非手机芯片业务。\n昆多贾拉预计，随着数据中心、汽车和物联网业务持续增长，手机业务在高通芯片业务中的收入占比将降至一半以下。",
+      "content": "<p data-vmark=\"1800\">IT之家 12 月 30 日消息，高通的手机芯片业务正面临来自苹果和安卓市场的双重压力。</p><p data-vmark=\"0758\">SemiAnalysis 分析师斯拉万 · 昆多贾拉（Sravan Kundojjala）昨日在 X 平台发文称，预计高通 2026 年面向安卓智能手机的处理器收入将下降 24%，来自苹果业务（主要是基带）的收入也将下降 21%，他形容这一局面为“双重打击”。</p><p style=\"text-align: center;\" data-vmark=\"0b43\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e6a6f8cd-0f95-444a-a10d-daee9924a671.png?x-bce-process=image/format,f_auto\" w=\"898\" h=\"1264\" data-mpos=\"2,0\" data-weibo=\"0\"  data-snap-from=\"%7B%22from%22%3A%22x%22%2C%22url%22%3A%22https%3A%2F%2Fx.com%2FSKundojjala%2Fstatus%2F2137919316477833243%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"19d0\" class=\"no-alt-img\"></p><p data-vmark=\"71e8\">苹果此前已推出自研 C2 芯片，而 2026 年秋季发布的 iPhone 产品中，仅美国市场销售的 iPhone 18 Pro Max 仍采用高通基带。昆多贾拉预计，随着苹果进一步完成基带芯片自主替代，高通 2027 年来自苹果的业务收入还将继续大幅下降。</p><p data-vmark=\"b37c\">据《Digital Trends》数据，高通 2025 年来自苹果的收入约为 60 亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 400.93 亿元人民币）</span>，预测到 2027 年这一数字可能降至 5 亿美元<span class=\"exch-money-value \">（现汇率约合 33.41 亿元人民币）</span>以下。</p><p data-vmark=\"2471\">苹果与高通已经续签全球专利授权协议，新协议自 2027 年 4 月 1 日起生效。即使苹果逐步停止采购高通基带芯片，仍需要根据相关协议向高通支付专利授权费用。</p><p data-vmark=\"5c43\">相比苹果业务收缩，安卓市场的表现同样不容乐观。昆多贾拉认为，内存短缺推高智能手机价格、压低市场销量，以及高端市场竞争加剧，是高通安卓处理器收入预计下降 24% 的主要原因。</p><p data-vmark=\"205b\">与此同时，高通旗舰处理器的价格也给手机厂商带来成本压力。据《Digital Trends》，新一代高通旗舰芯片的单颗采购价格最高达 350 美元<span class=\"exch-money-value\">（现汇率约合 2,339 元人民币）</span>。</p><p data-vmark=\"364f\">另外，三星正考虑让 2028 年推出的 Galaxy S28 系列全面采用自家 Exynos 芯片，以降低对高通平台的依赖。如果这一计划最终实施，高通将面临又一项重要客户业务流失风险。</p><p data-vmark=\"8b42\">此外，内存供应紧张也在影响安卓手机市场。市场预测显示，2027 年安卓智能手机出货量可能下降 15.8%，进一步加大手机芯片供应商面临的压力。</p><p data-vmark=\"576d\">高通其实已经开始为手机业务增长放缓做准备。公司 CEO 克里斯蒂亚诺 · 阿蒙（Cristiano Amon）今年 7 月曾表示，公司在一定程度上已经用数据中心业务替代了苹果业务带来的收入机会。</p><p data-vmark=\"034b\">根据高通此前公布的目标，公司预计 2027 财年数据中心业务收入将达到 50 亿美元<span class=\"exch-money-value\">（现汇率约合 334.11 亿元人民币）</span>，并计划到 2029 年将数据中心业务收入提升至 150 亿美元<span class=\"exch-money-value\">（现汇率约合 1,002.33 亿元人民币）</span>。公司还在积极拓展汽车、物联网及其他非手机芯片业务。</p><p data-vmark=\"c97a\">昆多贾拉预计，随着数据中心、汽车和物联网业务持续增长，手机业务在高通芯片业务中的收入占比将降至一半以下。</p>",
+      "url": "https://www.ithome.com/1/050/030.htm",
+      "link": "https://www.ithome.com/1/050/030.htm",
+      "pubDate": "Wed, 30 Dec 2026 13:33:38 GMT",
+      "isoDate": "2026-12-30T13:33:38.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "tagScore": 55,
+      "crossTags": [
+        {
+          "type": "competitor",
+          "id": "apple"
+        },
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        }
+      ]
+    },
+    {
+      "title": "荣耀畅玩 90 Pro 手机上架：第四代骁龙 4、电池 8300mAh，2599 元起",
+      "description": "IT之家 12 月 30 日消息，荣耀畅玩 90 Pro 手机现已上架荣耀商城，目前显示为“到货通知”，6GB+256GB 版本售价 2599 元，8GB+256GB 版本售价 2899 元。\n\n这款手机搭载第四代骁龙 4，长 168.3mm、宽 78.54mm、厚 8.30mm、重 216.5g，有旭日橙、雪原白、幻夜黑三种颜色可选；支持 IP68/69/69K 级防尘抗水，支持全场景 NFC。\n\n这款手机搭载了一块 6.87 英寸 LCD 屏幕，刷新率 120Hz，分辨率 1592×720，亮度 860nit（Typical）/ 1020nit（HBM）；后置 5000 万像素单摄、前置摄像头 500 万像素；电池容量 8300mAh（典型值），最大支持 11V/4.1A 有线快充。\n\nIT之家附这款新品主要参数：",
+      "content": "<p data-vmark=\"cbb7\">IT之家 12 月 30 日消息，荣耀畅玩 90 Pro 手机现已上架荣耀商城，目前显示为“到货通知”，6GB+256GB 版本售价 2599 元，8GB+256GB 版本售价 2899 元。</p><p data-vmark=\"a79f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4af85bbb-9717-4c42-bdd2-2eb88f253792.jpg\" w=\"1440\" h=\"720\" data-vmark=\"2681\" data-mpos=\"0,2\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d12d99a8d93b3a34ffc6af89f75e8ee293e949936de57cc852b73c693312baa6e047213aae7f23da18\" class=\"no-alt-img\"></p><p data-vmark=\"beb6\">这款手机搭载<strong>第四代骁龙 4</strong>，长 168.3mm、宽 78.54mm、厚 8.30mm、重 216.5g，有旭日橙、雪原白、幻夜黑三种颜色可选；支持 IP68/69/69K 级防尘抗水，支持全场景 NFC。</p><p data-vmark=\"9738\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b42b0198-1ecf-4be0-9670-191988a144cd.jpg\" w=\"1440\" h=\"834\" data-vmark=\"3991\" data-weibo=\"1\" class=\"no-alt-img\"></p><p data-vmark=\"865c\">这款手机搭载了一块 6.87 英寸 LCD 屏幕，刷新率 120Hz，分辨率 1592×720，亮度 860nit（Typical）/ 1020nit（HBM）；后置 5000 万像素单摄、前置摄像头 500 万像素；电池容量 8300mAh（典型值），最大支持 11V/4.1A 有线快充。</p><p data-vmark=\"3233\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0088037f-26bf-45f6-9452-19985d180947.jpg\" w=\"1440\" h=\"807\" data-vmark=\"c04b\" data-weibo=\"2\" class=\"no-alt-img\"></p><p data-vmark=\"8d3f\">IT之家附这款新品主要参数：</p><p data-vmark=\"a2e9\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fccaa616-947c-4242-844c-998cbbafb18b.jpg\" w=\"1440\" h=\"1154\" data-vmark=\"ec3c\" data-weibo=\"3\"  class=\"no-alt-img\"></p>",
+      "url": "https://www.ithome.com/1/050/022.htm",
+      "link": "https://www.ithome.com/1/050/022.htm",
+      "pubDate": "Wed, 30 Dec 2026 12:58:36 GMT",
+      "isoDate": "2026-12-30T12:58:36.000Z",
+      "author": "",
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceGroup": "tech",
+      "fetchStrategy": "rss",
+      "section": "core-businesses",
+      "subCategory": "mobile-chips",
+      "tagScore": 9,
+      "crossTags": [
+        {
+          "type": "stakeholder",
+          "id": "oem"
+        }
+      ]
+    }
+  ]
+}
