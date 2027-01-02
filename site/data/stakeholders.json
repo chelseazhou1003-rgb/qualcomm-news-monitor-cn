@@ -1,60 +1,10 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T09:43:23.452Z",
+  "generatedAt": "2027-01-02T16:34:10.142Z",
   "section": "stakeholders",
   "sectionTitle": "关键利益相关方",
-  "count": 3,
+  "count": 1,
   "articles": [
-    {
-      "title": "让手机吃上桌面显卡：小米 Poco X3 Pro 飞线外接 GTX 1650 玩电脑游戏，《反恐精英：起源》最高 180fps",
-      "description": "IT之家 1 月 1 日消息，YouTube 博主 DZTerror 于 12 月 27 日发布视频，展示了他成功给手机外接电脑显卡的操作过程。\n这款机型是小米 2021 年发布的 POCO X3 Pro，搭载高通骁龙 860 处理器，并刷入了 Ubuntu Linux 系统。\nDZTerror 通过 OCuLink 为其外接了一张影驰 GeForce GTX 1650 桌面显卡，并用这套设备运行多款 PC 游戏，其中《反恐精英：起源》帧率最高达 180 fps。\n\n桌面显卡通常通过 PCIe 接口连接主板，而 POCO X3 Pro 机身上只有 USB-C 接口和 3.5mm 耳机孔。不过由于骁龙 860 本身也支持 PCIe，所以这点倒没有成为障碍。\nDZTerror 拆开手机后盖，通过多根细导线将手机主板与 OCuLink 接口相连，而显示器则直接连接到显卡，键盘和鼠标则通过手机的 USB 接口连接。此外，他还为手机配备了一把大型散热风扇。\nLinux 内核显示，该硬件拥有两组 PCIe 3.0 接口，分别为单通道和双通道。从博主展示的视频画面来看，其系统硬件列表中已经能够识别出 GTX 1650 显卡。\n\n由于受测游戏大多面向 x86 处理器开发，博主还借助指令转译工具 FEX，让采用 Arm 架构的骁龙 860 能够运行这些游戏。\n根据 DZTerror 公布的测试数据，这款机型在外接显卡后在《反恐精英：起源》中可以跑到 100～180 fps，《求生之路 2》为 40～80 fps，《火箭联盟》为 45～60 fps，《生化危机 2：重制版》为 30～45 fps。\n《GTA 5》的表现则因场景而异，序章可达到 30～45 fps，但在游戏内置基准测试中负载最高的城市场景，帧率跌至约 8 fps。据介绍，此时手机处理器成为性能瓶颈，GTX 1650 的性能仍未充分发挥。\n该博主还通过模拟器运行了两款 PS2 游戏，其中《生化危机 4》约为 60 fps，《极品飞车 9：最高通缉》为 50～60 fps。\n\n值得一提的是，《求生之路 2》最初只能跑到 14～17 fps。DZTerror 借助 AI 助手 Claude 调整了 Linux 系统设置和 FEX 配置，最终将帧率提升至最高 80 fps。\nIT之家注意到，他在此次改装过程中还遇到了电池鼓包的情况。在录制《GTA 5》游戏画面前，DZTerror 不得不换上一块闲置的旧电池。博主提醒观众，这项改装风险较高，不要拿自己的主力手机尝试。\nDZTerror 表示，自己尚未找到此前有人给手机外接显卡的实例，后续希望用一款更新的手机再次尝试这项改装。",
-      "content": "<p data-vmark=\"77e7\">IT之家 1 月 1 日消息，YouTube 博主 DZTerror 于 12 月 27 日发布视频，展示了他成功给手机外接电脑显卡的操作过程。</p><p data-vmark=\"9ea7\">这款机型是小米 2021 年发布的 POCO X3 Pro，搭载高通骁龙 860 处理器，并刷入了 Ubuntu Linux 系统。</p><p data-vmark=\"5c9d\">DZTerror 通过 OCuLink 为其外接了一张影驰 GeForce GTX 1650 桌面显卡，并用这套设备运行多款 PC 游戏，其中《反恐精英：起源》帧率最高达 180 fps。</p><p data-vmark=\"acee\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/1181fead-c9fe-4c49-a811-67848e3e9493.jpg\" w=\"1280\" h=\"720\" data-weibo=\"0\" data-vmark=\"d19f\" class=\"no-alt-img\"></p><p data-vmark=\"e58d\">桌面显卡通常通过 PCIe 接口连接主板，而 POCO X3 Pro 机身上只有 USB-C 接口和 3.5mm 耳机孔。不过由于骁龙 860 本身也支持 PCIe，所以这点倒没有成为障碍。</p><p data-vmark=\"0981\">DZTerror 拆开手机后盖，通过多根细导线将手机主板与 OCuLink 接口相连，而显示器则直接连接到显卡，键盘和鼠标则通过手机的 USB 接口连接。此外，他还为手机配备了一把大型散热风扇。</p><p data-vmark=\"53cb\">Linux 内核显示，该硬件拥有两组 PCIe 3.0 接口，分别为单通道和双通道。从博主展示的视频画面来看，其系统硬件列表中已经能够识别出 GTX 1650 显卡。</p><p data-vmark=\"9536\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/87a4e657-78c8-474f-a5af-c263ee47cd9f.png\" w=\"1310\" h=\"737\" data-weibo=\"1\" data-vmark=\"1406\" class=\"no-alt-img\"></p><p data-vmark=\"f405\">由于受测游戏大多面向 x86 处理器开发，博主还借助指令转译工具 FEX，让采用 Arm 架构的骁龙 860 能够运行这些游戏。</p><p data-vmark=\"e3ab\">根据 DZTerror 公布的测试数据，这款机型在外接显卡后在《反恐精英：起源》中可以跑到 100～180 fps，《求生之路 2》为 40～80 fps，《火箭联盟》为 45～60 fps，《生化危机 2：重制版》为 30～45 fps。</p><p data-vmark=\"b106\">《GTA 5》的表现则因场景而异，序章可达到 30～45 fps，但在游戏内置基准测试中负载最高的城市场景，帧率跌至约 8 fps。据介绍，此时手机处理器成为性能瓶颈，GTX 1650 的性能仍未充分发挥。</p><p data-vmark=\"f390\">该博主还通过模拟器运行了两款 PS2 游戏，其中《生化危机 4》约为 60 fps，《极品飞车 9：最高通缉》为 50～60 fps。</p><p data-vmark=\"5ed8\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/c31d8dd8-fa8f-44ad-a868-9c890fc56ac3.jpg\" w=\"1440\" h=\"810\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"6bea\"></p><p data-vmark=\"85fa\">值得一提的是，《求生之路 2》最初只能跑到 14～17 fps。DZTerror 借助 AI 助手 Claude 调整了 Linux 系统设置和 FEX 配置，最终将帧率提升至最高 80 fps。</p><p data-vmark=\"9f82\">IT之家注意到，他在此次改装过程中还遇到了电池鼓包的情况。在录制《GTA 5》游戏画面前，DZTerror 不得不换上一块闲置的旧电池。博主提醒观众，这项改装风险较高，不要拿自己的主力手机尝试。</p><p data-vmark=\"d4aa\">DZTerror 表示，自己尚未找到此前有人给手机外接显卡的实例，后续希望用一款更新的手机再次尝试这项改装。</p>",
-      "url": "https://www.ithome.com/1/050/833.htm",
-      "link": "https://www.ithome.com/1/050/833.htm",
-      "pubDate": "Fri, 01 Jan 2027 14:20:26 GMT",
-      "isoDate": "2027-01-01T14:20:26.000Z",
-      "author": "",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "sourceGroup": "tech",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "tagScore": 21,
-      "crossTags": [
-        {
-          "type": "stakeholder",
-          "id": "oem"
-        }
-      ],
-      "isCrossTag": true,
-      "crossTagId": "oem"
-    },
-    {
-      "title": "联想全新 Legion Go Bean 掌机实物图曝光，基于高通 SG6150P 芯片",
-      "description": "IT之家 1 月 1 日消息，X 平台用户 @94G8LA 今日曝光了联想尚未发布的 Legion Go Bean 掌机的实物图片。此前消息指出，该机型配备 7\" 120Hz 屏幕，运行 Android 操作系统。\n\n▲ 引自：@94G8LA\n可以看到，Legion Go Bean 实物外观与此前曝光的渲染图保持一致：采用主体-手把一体化设计和 XBOX 式非对称布局，未集成触控板，背部提供一对背键，顶部提供 USB-C、3.5mm 音频插孔、microSD 读卡器，白底点缀青柠绿色，多处设置主动散热通风开孔。\n\n▲ 引自：@94G8LA\n其电池规格标签相对模糊，似乎是 3.77V 8682mAh，对应约 32.73Whr 电量。\n\n▲ 引自：@94G8LA\nPCB 设计显示这一机型基于高通 SG6150P 100-AD 芯片，搭配高通 WCN6750 无线芯片组，配备 SK 海力士 8GB LPDDR5X 内存；嵌入式闪存丝印模糊，仅可确认来自三星。\n根据IT之家的了解，SG6150P 应该对应着骁龙 G2 Gen 1（外媒此前爆料也指向该芯片），规格类似骁龙 675 / 678。该游戏平台属于高通早期中端掌机 SoC，同时面向本地游玩和云端串流场景。而 WCN6750 支持 Wi-Fi 6E 和蓝牙 5.2。\n\n▲ 引自：@94G8LA",
-      "content": "<p data-vmark=\"6664\">IT之家 1 月 1 日消息，X 平台用户 @94G8LA 今日曝光了联想尚未发布的 Legion Go Bean 掌机的实物图片。此前消息指出，该机型配备 7\" 120Hz 屏幕，运行 Android 操作系统。</p><p data-vmark=\"5e87\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/d1358b13-39bd-4ab1-af2f-a54e4f5d99d3.jpg\" w=\"1001\" h=\"1572\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"1eaa\"></p><figcaption>▲ 引自：@94G8LA</figcaption><p data-vmark=\"cf6f\">可以看到，Legion Go Bean 实物外观与<a href=\"https://www.ithome.com/1/029/170.htm\" target=\"_blank\">此前曝光的渲染图</a>保持一致：<strong>采用主体-手把一体化设计和 XBOX 式非对称布局</strong>，未集成触控板，背部提供一对背键，顶部提供 USB-C、3.5mm 音频插孔、microSD 读卡器，白底点缀青柠绿色，多处设置主动散热通风开孔。</p><p data-vmark=\"de01\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/8351f3b2-8118-41a1-95f5-3a0134617644.jpg\" w=\"881\" h=\"1704\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"3fbe\"></p><figcaption>▲ 引自：@94G8LA</figcaption><p data-vmark=\"74cc\">其电池规格标签相对模糊，<strong>似乎是 3.77V 8682mAh</strong>，对应约 32.73Whr 电量。</p><p data-vmark=\"eec3\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/98244fdf-b2b8-4631-adba-96cffa35dac3.jpg\" w=\"1224\" h=\"1934\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"738e\"></p><figcaption>▲ 引自：@94G8LA</figcaption><p data-vmark=\"e691\">PCB 设计显示这一机型<strong>基于高通 SG6150P 100-AD 芯片</strong>，搭配高通 WCN6750 无线芯片组，配备 SK 海力士 8GB LPDDR5X 内存；嵌入式闪存丝印模糊，仅可确认来自三星。</p><p data-vmark=\"22df\">根据IT之家的了解，<strong>SG6150P 应该对应着骁龙 G2 Gen 1</strong>（<a href=\"https://www.ithome.com/1/031/906.htm\" target=\"_blank\">外媒此前爆料也指向该芯片</a>），<strong>规格类似骁龙 675 / 678</strong>。该游戏平台属于高通早期中端掌机 SoC，同时面向本地游玩和云端串流场景。而 WCN6750 支持 Wi-Fi 6E 和蓝牙 5.2。</p><p data-vmark=\"f9e1\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/24494652-a118-481b-800d-3d5e3fb1ee69.jpg\" w=\"1212\" h=\"1903\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-vmark=\"9be0\"></p><figcaption>▲ 引自：@94G8LA</figcaption>",
-      "url": "https://www.ithome.com/1/050/818.htm",
-      "link": "https://www.ithome.com/1/050/818.htm",
-      "pubDate": "Fri, 01 Jan 2027 12:58:50 GMT",
-      "isoDate": "2027-01-01T12:58:50.000Z",
-      "author": "",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "sourceGroup": "tech",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "tagScore": 11,
-      "crossTags": [
-        {
-          "type": "stakeholder",
-          "id": "oem"
-        }
-      ],
-      "isCrossTag": true,
-      "crossTagId": "oem"
-    },
     {
       "title": "美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7%",
       "description": "*标普史上首次年末四个月收跌；\n*10年期美债收益率突破5.20%；\n*中概股逆势走强。\n周四美股全线收跌，日线四连阴，地缘政治风险和AI交易波动令市场承压。道琼斯工业平均指数下跌441.73点，跌幅0.88%，报49520.78点，纳斯达克综合指数下跌0.96%，报24493.17点。标准普尔500指数下跌0.90%，报7265.61点。\n三大股指仍实现年度上涨，但涨幅低于近几年，牛市面临越来越多的阻力，包括对人工智能交易可持续性的疑问以及利率上升的压力。标普500全年上涨6.1%，纳斯达克上涨5.4%，道琼斯上涨约3%。值得注意的是，标普500在此前三年均实现两位数涨幅，该指数在今年最后四个月连续下跌，这是自1957年指数成分股扩展以来首次。\n\n【热门股表现】\n明星科技股持续低迷，仅特斯拉上涨，微软跌超1%。\n纵观全年，英伟达累计下跌27.41%，市值蒸发1.3万亿美元。特斯拉跌13.28%，谷歌母公司Alphabet跌10.02%，微软跌4.66%，Meta Platforms涨6.88%，亚马逊涨16.98%，苹果涨24.51%。\n\n费城半导体指数跌1.60%，英特尔跌1.86%，英伟达跌1.33%，高通跌1.31%。\n尽管面临逆风，费城半导体指数在2026年上涨了约32%。\n存储芯片标的，美光科技跌2.61%，闪迪跌2.09%，西部数据跌1.92%。\n光通信板块表现不佳，Lumemtum、Coherent和康宁跌逾2%。\n在特朗普宣布对精炼铜进口征收15%关税后，铜矿股股价上涨，Freeport-McMoRan飙升12.5%，南方铜业涨4.5%。\n中概股逆势走强，纳斯达克中国金龙指数涨0.36%，阿里巴巴涨0.75%，拼多多涨0.53%，京东涨0.49%，百度和网易跌逾0.2%。\n【市场概述】\n关税波动继续影响投资者情绪，特朗普政府周四宣布，对精炼铜进口征收15%的关税，将从1月1日开始，并于2028年1月1日翻倍至30%，推动美铜期货飙升10%。\n与此同时，美国正在考虑对伊朗的新一轮攻击的报道，推动布伦特原油期货重返90美元以上。\n央视新闻报道称，美国官员近期透露，特朗普正在考虑未来几天对伊朗发动新的军事行动，30日的会议引发外界猜测新打击是否迫在眉睫。两名听取会议简报的美国官员称，特朗普在会上权衡了相关选项，重点讨论了保持战备的必要性、美国对伊朗的海上封锁以及升级施压行动。与会者还讨论了伊朗是否会先发制人发动袭击，以试图打破当前僵局。分析指出，特朗普随时可能作出决定。\n基准10年期国债收益率升至5.204%，为自10月14日以来的最高水平。30年期‌美债报‌5.585%‌，涨10.0个基点。联邦基金利率期货定价显示，今年1月加息的概率维持在接近90%的高位。\n本周道指和标普500指数累计下跌超过2%，纳斯达克下跌2.8%，市场对圣诞老人行情能否实现的希望正在减弱。而据《股票交易员年鉴》称，标普500指数通常在今年最后五个交易日和明年前两个交易日上涨，平均涨幅1.2%。\nAptus Capital Advisors股票部主管David Wagner表示：“明年可能会出现大幅左尾或右尾走势，一方面看好盈利增长和估值扩张，另一方面担心美联储过度紧缩。不过，尽管近期波动剧烈，他仍然乐观，相信市场已经消化了大量对2027年的悲观预期”。\n过去一年华尔街的大部分担忧集中在人工智能热潮的可持续性上，因为对债务融资支出和投资回报不确定性的质疑日益加深。英伟达的困境加剧了担忧，这家芯片巨头市值从超过5万亿美元降至3.2万亿美元。\n【大宗表现】\n国际油价暴涨，WTI 2月原油期货收涨4.51美元，涨幅5.91%，报80.87美元/桶，2026年累计上涨超过42.07%。布伦特2月原油期货收涨6.01美元，涨幅7.13%，报90.33美元/桶，2026年累计上涨大约48%、创2021年以来最大年度涨幅。\n贵金属市场反弹，‌COMEX 2月期金收于‌3591.10美元/盎司‌，涨1.63%‌。全年‌跌约‌16%‌，为2013年以来最大年度跌幅。COMEX白银‌主力合约涨5.06%，报42.62美元/盎司，2026年全年跌约‌40.4%‌，为1981年有数据记录以来最差年度表现。",

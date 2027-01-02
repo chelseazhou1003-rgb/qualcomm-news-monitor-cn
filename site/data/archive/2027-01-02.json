@@ -1,53 +1,25 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T09:43:23.452Z",
-  "count": 4,
+  "generatedAt": "2027-01-02T16:34:10.142Z",
+  "count": 3,
   "articles": [
     {
-      "title": "让手机吃上桌面显卡：小米 Poco X3 Pro 飞线外接 GTX 1650 玩电脑游戏，《反恐精英：起源》最高 180fps",
-      "description": "IT之家 1 月 1 日消息，YouTube 博主 DZTerror 于 12 月 27 日发布视频，展示了他成功给手机外接电脑显卡的操作过程。\n这款机型是小米 2021 年发布的 POCO X3 Pro，搭载高通骁龙 860 处理器，并刷入了 Ubuntu Linux 系统。\nDZTerror 通过 OCuLink 为其外接了一张影驰 GeForce GTX 1650 桌面显卡，并用这套设备运行多款 PC 游戏，其中《反恐精英：起源》帧率最高达 180 fps。\n\n桌面显卡通常通过 PCIe 接口连接主板，而 POCO X3 Pro 机身上只有 USB-C 接口和 3.5mm 耳机孔。不过由于骁龙 860 本身也支持 PCIe，所以这点倒没有成为障碍。\nDZTerror 拆开手机后盖，通过多根细导线将手机主板与 OCuLink 接口相连，而显示器则直接连接到显卡，键盘和鼠标则通过手机的 USB 接口连接。此外，他还为手机配备了一把大型散热风扇。\nLinux 内核显示，该硬件拥有两组 PCIe 3.0 接口，分别为单通道和双通道。从博主展示的视频画面来看，其系统硬件列表中已经能够识别出 GTX 1650 显卡。\n\n由于受测游戏大多面向 x86 处理器开发，博主还借助指令转译工具 FEX，让采用 Arm 架构的骁龙 860 能够运行这些游戏。\n根据 DZTerror 公布的测试数据，这款机型在外接显卡后在《反恐精英：起源》中可以跑到 100～180 fps，《求生之路 2》为 40～80 fps，《火箭联盟》为 45～60 fps，《生化危机 2：重制版》为 30～45 fps。\n《GTA 5》的表现则因场景而异，序章可达到 30～45 fps，但在游戏内置基准测试中负载最高的城市场景，帧率跌至约 8 fps。据介绍，此时手机处理器成为性能瓶颈，GTX 1650 的性能仍未充分发挥。\n该博主还通过模拟器运行了两款 PS2 游戏，其中《生化危机 4》约为 60 fps，《极品飞车 9：最高通缉》为 50～60 fps。\n\n值得一提的是，《求生之路 2》最初只能跑到 14～17 fps。DZTerror 借助 AI 助手 Claude 调整了 Linux 系统设置和 FEX 配置，最终将帧率提升至最高 80 fps。\nIT之家注意到，他在此次改装过程中还遇到了电池鼓包的情况。在录制《GTA 5》游戏画面前，DZTerror 不得不换上一块闲置的旧电池。博主提醒观众，这项改装风险较高，不要拿自己的主力手机尝试。\nDZTerror 表示，自己尚未找到此前有人给手机外接显卡的实例，后续希望用一款更新的手机再次尝试这项改装。",
-      "content": "<p data-vmark=\"77e7\">IT之家 1 月 1 日消息，YouTube 博主 DZTerror 于 12 月 27 日发布视频，展示了他成功给手机外接电脑显卡的操作过程。</p><p data-vmark=\"9ea7\">这款机型是小米 2021 年发布的 POCO X3 Pro，搭载高通骁龙 860 处理器，并刷入了 Ubuntu Linux 系统。</p><p data-vmark=\"5c9d\">DZTerror 通过 OCuLink 为其外接了一张影驰 GeForce GTX 1650 桌面显卡，并用这套设备运行多款 PC 游戏，其中《反恐精英：起源》帧率最高达 180 fps。</p><p data-vmark=\"acee\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/1181fead-c9fe-4c49-a811-67848e3e9493.jpg\" w=\"1280\" h=\"720\" data-weibo=\"0\" data-vmark=\"d19f\" class=\"no-alt-img\"></p><p data-vmark=\"e58d\">桌面显卡通常通过 PCIe 接口连接主板，而 POCO X3 Pro 机身上只有 USB-C 接口和 3.5mm 耳机孔。不过由于骁龙 860 本身也支持 PCIe，所以这点倒没有成为障碍。</p><p data-vmark=\"0981\">DZTerror 拆开手机后盖，通过多根细导线将手机主板与 OCuLink 接口相连，而显示器则直接连接到显卡，键盘和鼠标则通过手机的 USB 接口连接。此外，他还为手机配备了一把大型散热风扇。</p><p data-vmark=\"53cb\">Linux 内核显示，该硬件拥有两组 PCIe 3.0 接口，分别为单通道和双通道。从博主展示的视频画面来看，其系统硬件列表中已经能够识别出 GTX 1650 显卡。</p><p data-vmark=\"9536\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/87a4e657-78c8-474f-a5af-c263ee47cd9f.png\" w=\"1310\" h=\"737\" data-weibo=\"1\" data-vmark=\"1406\" class=\"no-alt-img\"></p><p data-vmark=\"f405\">由于受测游戏大多面向 x86 处理器开发，博主还借助指令转译工具 FEX，让采用 Arm 架构的骁龙 860 能够运行这些游戏。</p><p data-vmark=\"e3ab\">根据 DZTerror 公布的测试数据，这款机型在外接显卡后在《反恐精英：起源》中可以跑到 100～180 fps，《求生之路 2》为 40～80 fps，《火箭联盟》为 45～60 fps，《生化危机 2：重制版》为 30～45 fps。</p><p data-vmark=\"b106\">《GTA 5》的表现则因场景而异，序章可达到 30～45 fps，但在游戏内置基准测试中负载最高的城市场景，帧率跌至约 8 fps。据介绍，此时手机处理器成为性能瓶颈，GTX 1650 的性能仍未充分发挥。</p><p data-vmark=\"f390\">该博主还通过模拟器运行了两款 PS2 游戏，其中《生化危机 4》约为 60 fps，《极品飞车 9：最高通缉》为 50～60 fps。</p><p data-vmark=\"5ed8\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/c31d8dd8-fa8f-44ad-a868-9c890fc56ac3.jpg\" w=\"1440\" h=\"810\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"6bea\"></p><p data-vmark=\"85fa\">值得一提的是，《求生之路 2》最初只能跑到 14～17 fps。DZTerror 借助 AI 助手 Claude 调整了 Linux 系统设置和 FEX 配置，最终将帧率提升至最高 80 fps。</p><p data-vmark=\"9f82\">IT之家注意到，他在此次改装过程中还遇到了电池鼓包的情况。在录制《GTA 5》游戏画面前，DZTerror 不得不换上一块闲置的旧电池。博主提醒观众，这项改装风险较高，不要拿自己的主力手机尝试。</p><p data-vmark=\"d4aa\">DZTerror 表示，自己尚未找到此前有人给手机外接显卡的实例，后续希望用一款更新的手机再次尝试这项改装。</p>",
-      "url": "https://www.ithome.com/1/050/833.htm",
-      "link": "https://www.ithome.com/1/050/833.htm",
-      "pubDate": "Fri, 01 Jan 2027 14:20:26 GMT",
-      "isoDate": "2027-01-01T14:20:26.000Z",
+      "title": "文石 Leaf5+ 电纸书新增“暮山紫”配色发售：Carta 1300 黑白墨水屏面板，1899 元",
+      "description": "IT之家 1 月 2 日消息，文石 Leaf5+ 墨水屏电纸书新增的“暮山紫”配色目前已在京东发售，零售价 1899 元。\n京东 BOOX 文石 Leaf5+ 电子书暮山紫配色 1899 元直达链接\n\nLeaf5+ 整体厚度 4mm，重量 192g，正面配备一块 7 英寸 300 PPI Carta 1300 黑白墨水屏面板（支持手写笔），外覆蚀刻钢化玻璃，配有实体翻页按钮。同时其采用了全新云光屏导光板，号称均匀性达 90%。色温范围覆盖 3000K-5500K。\n\n\n其他方面，该机搭载“高通八核处理器”，匹配 4GB LPDDR4X RAM 和 64GB 存储空间，搭载 2000mAh 电池。\nIT之家附产品参数：",
+      "content": "<p data-vmark=\"48a3\">IT之家 1 月 2 日消息，文石 Leaf5+ 墨水屏电纸书新增的“暮山紫”配色目前已在京东发售，零售价 1899 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/tYs81Pq\" target=\"_blank\" data-wapurl=\"https://u.jd.com/tys6j8N\" data-iosurl=\"https://u.jd.com/tvsuQ08\" data-androidurl=\"https://u.jd.com/t2sQF2y\" data-hosnexturl=\"https://u.jd.com/t2sy6wa\" data-hosurl=\"https://u.jd.com/tYsa8wu\" data-uwpurl=\"https://u.jd.com/tysabKa\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252ftSsb2Gh%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/tvs1Pmc\" data-lpwxurl=\"https://u.jd.com/tns2jm3\"   data-ncid=\"309380\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/607456/9/6418/36088/6b32334dFe04c408d/00833e83e8f6ca5c.png\" w=\"1000\" h=\"1000\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\"> BOOX 文石 Leaf5+ 电子书暮山紫配色</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 1899 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir><p style=\"text-align: center;\" data-vmark=\"6f54\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/d768a086-b05a-4871-82b1-7c838ef0305d.jpg\" w=\"1100\" h=\"1424\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d10c0d93a45146f9bbc003c3f390019faf7fa01c4f1af9bcdc84280cd52ba5dfc9e3d71aa2a915103c\" data-vmark=\"665f\"></p><p data-vmark=\"b6a9\">Leaf5+ 整体厚度 4mm，重量 192g，正面配备一块 7 英寸 300 PPI Carta 1300 黑白墨水屏面板（支持手写笔），外覆蚀刻钢化玻璃，配有实体翻页按钮。同时其采用了全新云光屏导光板，号称均匀性达 90%。色温范围覆盖 3000K-5500K。</p><p style=\"text-align: center;\" data-vmark=\"2679\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/e8db7a04-4131-4ea6-91a5-6bf3af544bcb.jpg\" w=\"758\" h=\"1252\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d116e7896dcd013e1c7ddcbfe7e4c9f73813e2f3722caec181aa374ce86b993eca70c157f881d3e228\" data-vmark=\"3a7f\"></p><p style=\"text-align: center;\" data-vmark=\"83a1\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/6cb3b973-0e1c-425b-b590-0beed752eaaf.jpg\" w=\"1086\" h=\"1100\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d1314cbd7fedc50f1ec350ec75361f242f23cb02e9f2e95550129a43e11739fc9cd75b4e77452131dd\" data-vmark=\"8ab8\"></p><p data-vmark=\"435f\">其他方面，该机搭载“高通八核处理器”，匹配 4GB LPDDR4X RAM 和 64GB 存储空间，搭载 2000mAh 电池。</p><p data-vmark=\"4d63\">IT之家附产品参数：</p><p data-vmark=\"8351\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/d6299236-5915-4ab7-8b26-f0a7e3799534.jpg\" w=\"742\" h=\"1134\" data-mpos=\"2,0\" data-vmark=\"87e6\" class=\"lazy nowebp no-alt-img\" title=\"文石 Leaf5+ 黑白墨水屏电纸书新增“森林绿”配色：配 7 英寸 Carta 1300 面板，1899 元\" data-weibo=\"3\" ></p>",
+      "url": "https://www.ithome.com/1/050/887.htm",
+      "link": "https://www.ithome.com/1/050/887.htm",
+      "pubDate": "Sat, 02 Jan 2027 03:18:39 GMT",
+      "isoDate": "2027-01-02T03:18:39.000Z",
       "author": "",
       "sourceId": "ithome",
       "sourceName": "IT之家",
       "sourceGroup": "tech",
       "fetchStrategy": "rss",
       "section": "core-businesses",
-      "subCategory": "mobile-chips",
-      "tagScore": 21,
-      "crossTags": [
-        {
-          "type": "stakeholder",
-          "id": "oem"
-        }
-      ]
-    },
-    {
-      "title": "联想全新 Legion Go Bean 掌机实物图曝光，基于高通 SG6150P 芯片",
-      "description": "IT之家 1 月 1 日消息，X 平台用户 @94G8LA 今日曝光了联想尚未发布的 Legion Go Bean 掌机的实物图片。此前消息指出，该机型配备 7\" 120Hz 屏幕，运行 Android 操作系统。\n\n▲ 引自：@94G8LA\n可以看到，Legion Go Bean 实物外观与此前曝光的渲染图保持一致：采用主体-手把一体化设计和 XBOX 式非对称布局，未集成触控板，背部提供一对背键，顶部提供 USB-C、3.5mm 音频插孔、microSD 读卡器，白底点缀青柠绿色，多处设置主动散热通风开孔。\n\n▲ 引自：@94G8LA\n其电池规格标签相对模糊，似乎是 3.77V 8682mAh，对应约 32.73Whr 电量。\n\n▲ 引自：@94G8LA\nPCB 设计显示这一机型基于高通 SG6150P 100-AD 芯片，搭配高通 WCN6750 无线芯片组，配备 SK 海力士 8GB LPDDR5X 内存；嵌入式闪存丝印模糊，仅可确认来自三星。\n根据IT之家的了解，SG6150P 应该对应着骁龙 G2 Gen 1（外媒此前爆料也指向该芯片），规格类似骁龙 675 / 678。该游戏平台属于高通早期中端掌机 SoC，同时面向本地游玩和云端串流场景。而 WCN6750 支持 Wi-Fi 6E 和蓝牙 5.2。\n\n▲ 引自：@94G8LA",
-      "content": "<p data-vmark=\"6664\">IT之家 1 月 1 日消息，X 平台用户 @94G8LA 今日曝光了联想尚未发布的 Legion Go Bean 掌机的实物图片。此前消息指出，该机型配备 7\" 120Hz 屏幕，运行 Android 操作系统。</p><p data-vmark=\"5e87\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/d1358b13-39bd-4ab1-af2f-a54e4f5d99d3.jpg\" w=\"1001\" h=\"1572\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"1eaa\"></p><figcaption>▲ 引自：@94G8LA</figcaption><p data-vmark=\"cf6f\">可以看到，Legion Go Bean 实物外观与<a href=\"https://www.ithome.com/1/029/170.htm\" target=\"_blank\">此前曝光的渲染图</a>保持一致：<strong>采用主体-手把一体化设计和 XBOX 式非对称布局</strong>，未集成触控板，背部提供一对背键，顶部提供 USB-C、3.5mm 音频插孔、microSD 读卡器，白底点缀青柠绿色，多处设置主动散热通风开孔。</p><p data-vmark=\"de01\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/8351f3b2-8118-41a1-95f5-3a0134617644.jpg\" w=\"881\" h=\"1704\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"3fbe\"></p><figcaption>▲ 引自：@94G8LA</figcaption><p data-vmark=\"74cc\">其电池规格标签相对模糊，<strong>似乎是 3.77V 8682mAh</strong>，对应约 32.73Whr 电量。</p><p data-vmark=\"eec3\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/98244fdf-b2b8-4631-adba-96cffa35dac3.jpg\" w=\"1224\" h=\"1934\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"738e\"></p><figcaption>▲ 引自：@94G8LA</figcaption><p data-vmark=\"e691\">PCB 设计显示这一机型<strong>基于高通 SG6150P 100-AD 芯片</strong>，搭配高通 WCN6750 无线芯片组，配备 SK 海力士 8GB LPDDR5X 内存；嵌入式闪存丝印模糊，仅可确认来自三星。</p><p data-vmark=\"22df\">根据IT之家的了解，<strong>SG6150P 应该对应着骁龙 G2 Gen 1</strong>（<a href=\"https://www.ithome.com/1/031/906.htm\" target=\"_blank\">外媒此前爆料也指向该芯片</a>），<strong>规格类似骁龙 675 / 678</strong>。该游戏平台属于高通早期中端掌机 SoC，同时面向本地游玩和云端串流场景。而 WCN6750 支持 Wi-Fi 6E 和蓝牙 5.2。</p><p data-vmark=\"f9e1\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/24494652-a118-481b-800d-3d5e3fb1ee69.jpg\" w=\"1212\" h=\"1903\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-vmark=\"9be0\"></p><figcaption>▲ 引自：@94G8LA</figcaption>",
-      "url": "https://www.ithome.com/1/050/818.htm",
-      "link": "https://www.ithome.com/1/050/818.htm",
-      "pubDate": "Fri, 01 Jan 2027 12:58:50 GMT",
-      "isoDate": "2027-01-01T12:58:50.000Z",
-      "author": "",
-      "sourceId": "ithome",
-      "sourceName": "IT之家",
-      "sourceGroup": "tech",
-      "fetchStrategy": "rss",
-      "section": "core-businesses",
-      "subCategory": "semiconductors",
-      "tagScore": 11,
-      "crossTags": [
-        {
-          "type": "stakeholder",
-          "id": "oem"
-        }
-      ]
+      "subCategory": "",
+      "tagScore": 0,
+      "crossTags": []
     },
     {
       "title": "严重冲击全球产供链稳定，美出口管制法案遭多国强烈反对",
